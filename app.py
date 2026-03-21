@@ -1,5 +1,6 @@
 # app.py
 import os
+os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
 import torch
 
 # Fix for PyTorch-Streamlit compatibility issue
@@ -112,7 +113,7 @@ def process_pdfs_and_get_index(pdf_directory, force_reindex, core_models):
                                                   core_models['embedding'],
                                                   index_name=config.DEFAULT_INDEX_NAME)
         if index and texts and metadata:
-            st.success(f"Loaded index. You can now query 2025-26 circulars like 'What preparatory activities are needed for Annual General Transfer of DPA?', 'Deputation of Programmers'")
+            st.success(f"Loaded index.")
             set_cached_index_data(pdf_directory_path_key, index, texts, metadata) # Cache in session
             return index, texts, metadata
 
@@ -158,18 +159,12 @@ def process_pdfs_and_get_index(pdf_directory, force_reindex, core_models):
 
 # --- Streamlit UI ---
 st.set_page_config(page_title="EPFO Circular Chatbot", layout="wide")
-st.title("EPFO Circular Chatbot")
+st.title("AAI Circular Chatbot")
 
 # --- Sidebar with Sample Queries ---
 st.sidebar.header("Sample Queries")
 sample_queries = [
-    "What preparatory activities are needed for Annual General Transfer of DPA?",
-    "Deputation of Programmers",
-    "What is the process for transfer of accounts?",
-    "Tell me about Revamped Appendix E",
-    "What is the latest update on EPFO interest rate?",
-    "Tell me about Examination scheme of JTO",
-    "What has been told about notional increment"
+    "Describe the seniority circular"
 ]
 for q in sample_queries:
     if st.sidebar.button(q, key=f"sample_{q}"):
