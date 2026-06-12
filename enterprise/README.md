@@ -125,22 +125,58 @@ Ensure the following variables are correctly defined:
 
 ---
 
-## 7. Automated Windows Installation (setup_enterprise_rag.bat)
+## 7. Automated Installation & Setup Scripts
 
-For Windows host systems, you can automate prerequisite checks, data cleanup, `.env` file generation, Docker container orchestration, and admin user registration using the provided batch file.
+We provide automated setup scripts for both Windows (`setup_enterprise_rag.bat`) and Linux/macOS (`setup_enterprise_rag.sh`) to streamline prerequisite checking, configuration setup, docker orchestration, health monitoring, and admin user creation.
 
-Simply run the batch file in PowerShell or Command Prompt:
+---
+
+### A. Linux & macOS Installation (`setup_enterprise_rag.sh`)
+
+For Linux, WSL2, or macOS hosts, use the interactive bash script.
+
+#### Usage
+Run the script to perform a complete interactive setup:
+```bash
+./setup_enterprise_rag.sh
+```
+
+#### CLI Administration Options
+The script also functions as a lifecycle manager for the application:
+* **Stop Services**: `./setup_enterprise_rag.sh --stop`
+* **Restart Services**: `./setup_enterprise_rag.sh --restart`
+* **View Service Logs**: `./setup_enterprise_rag.sh --logs`
+* **Check Container Status**: `./setup_enterprise_rag.sh --status`
+* **Reset Database & Config (Destructive)**: `./setup_enterprise_rag.sh --reset`
+
+#### Script Execution Steps:
+1. **Prerequisite Checks**: Verifies Docker, Docker Compose, and that the Docker daemon is running.
+2. **Environment Configuration**: Prompts for `HF_TOKEN`, hardware choice, and automatically generates a secure random `JWT_SECRET`.
+3. **Architecture Detection (for CPU Mode)**: Auto-detects system architecture (`arm64`/`aarch64` vs `x86_64`) to configure the correct Docker image tags (`vllm/vllm-openai-cpu:latest-arm64` or `vllm/vllm-openai-cpu:latest-x86_64`).
+4. **Hardware Profile Resolution**: Maps selected deployment mode (CPU, GPU, or External Ollama/LM Studio) to appropriate Docker Compose override files.
+5. **Orchestration**: Pulls the required images, builds the custom frontend/backend microservices, and starts them detached.
+6. **Health Monitoring**: Polls the health endpoints for PostgreSQL, Backend API (`http://localhost:8000/health`), and Weaviate (`http://localhost:8085/v1/.well-known/ready`) to ensure they are fully ready.
+7. **Admin Creation**: Prompts for credentials to register the initial Admin user via a backend API callback.
+
+---
+
+### B. Windows Installation (`setup_enterprise_rag.bat`)
+
+For native Windows host environments, use the interactive Command Prompt/PowerShell batch file.
+
+#### Usage
+Run the batch file to perform a complete interactive setup:
 ```powershell
 .\setup_enterprise_rag.bat
 ```
 
-The script will:
-1. **Verify Prerequisites**: Check for Docker, Python, Node, and Ollama installations, and verify if the Docker Daemon is running.
-2. **Fresh Start Prompt**: If an existing setup is found, it prompts to completely delete older containers, volumes, configuration, local python virtual environments (`venv`), and `node_modules` for a clean install.
-3. **Configure Environment**: Prompt for your `HF_TOKEN`, hardware setup choice (CPU, GPU, or External Ollama), and generate a `.env` file with a secure random JWT secret.
-4. **Deploy & Orchestrate**: Run appropriate Docker Compose commands, build images, and start the microservices.
-5. **Monitor Health**: Poll the FastAPI healthcheck endpoint until the service is active and healthy.
-6. **Register Admin**: Prompt and send a registration request for your initial Admin user account.
+#### Script Execution Steps:
+1. **Prerequisite Verification**: Checks for Docker CLI, running Docker daemon, local Python (for local dev warning), Node.js (for local dev warning), and local Ollama (for external mode helper).
+2. **Fresh Start / Clean Prompt**: If existing configuration (`.env`), database volumes, or dependency directories (`venv`, `node_modules`, `uploads/`) are detected, it prompts to delete them for a clean install.
+3. **Environment Setup**: Prompts for the `HF_TOKEN`, selects the Hardware Deployment mode, and generates a `.env` file using PowerShell to generate a secure random GUID for the `JWT_SECRET`.
+4. **Hardware profiles & Orchestration**: Configures correct Docker compose files (`docker-compose.yml`, `docker-compose.gpu.yml`, or `docker-compose.external.yml`) and starts services (`docker compose up -d --build`).
+5. **Healthcheck Loop**: Polls the FastAPI health endpoint using PowerShell `Invoke-RestMethod` until it reports `healthy`.
+6. **Admin Creation**: Prompts for Admin details and automatically provisions the user account via PowerShell REST invocation to the backend.
 
 ---
 
