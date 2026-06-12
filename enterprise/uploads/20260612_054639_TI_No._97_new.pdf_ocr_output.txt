@@ -1,0 +1,3951 @@
+=== OCR EXTRACTION LOGS ===
+File: 20260612_054639_TI_No._97_new.pdf
+Total Pages: 43
+
+--- Page 1 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+\ 
+I
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+AIRPORTS AUTHORITY OF INDIA
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+0/o MEMBER PLANNING
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+Ref No. MI/Member (Pig.)ffech-lnst./2022/f-J 91/<f S 
+Date: 24th August, 2022 
+__.,.. 
+,.,
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+Technical Instruction No. 97
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+Subject: Modification/ Amendment in standard formats of Notice Inviting Tender (NIT)
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+available in Engineering Works Manual and Adoption of uniform Pre-
+Qualification Criteria of Work Experience for Tenders.
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+1. 
+Technical Instruction no 38 dt 03.03.2020 was issued comprising modified NIT formats 
+for: 
+i) 
+Appendix -4A {Amended): For works estimated cost upto Rs. 5 Cr.
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+ii) 
+Appendix -4B (Amended): For works estimated cost more than Rs. 5 Cr. Upto 
+50Cr.
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+iii) 
+Appendix -4C (Amended): - For works estimated cost Above Rs. 50 Cr.
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+2. 
+Further above standard formats of NIT need to be amended for Systemic improvement 
+suggested by Vigilance Dept., implementation of OM issued from MoF, Department of 
+Public Enterprises regarding acceptance of Insurance Surety Bonds against Bid 
+Security (EMD)/ Performance security and Til TC issued detailed as:
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+(i) 
+Systemic improvement suggested by Vigilance Dept. regarding considering 
+experience gained as Sub-Contractor, BG issued from Gramin Banks listed in the 
+Scheduled Banks of RBI and eligibility criteria for AMC.
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+(ii) 
+Acceptance of Bid Security/ EMD in the form of Insurance Surety Bonds as per 
+OM No. DEP/7(4)/2007-Fin. Dated 08.02.2022 Issued from MoF, Department of · 
+Public Enterprises.
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+(iii) Tl No.10(Revised)-
+Payment gateway integration on CPP Portal for 
+collection/refund/ settlement of tender processing fee and EMD. 
+(iv) TC No. 01/2022- Implementation of DSR-2021 (Civil). 
+(v) 
+Tl No. 66- Verification of CA certified financial documents and Bank Guarantees 
+submitted by bidders/ contractors.
+
+[Block #15] Type: Text, Confidence: 1.00
+Text:
+3. 
+In addition, following amendment shall also be applicable to Appendix 4A, 4B & 4C:
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+Sr. 
+Existing Provisions 
+Modified Provisions 
+No. 
+1. 
+'Similar work to be specified by NIT 'Similar work to be specified by NIT 
+approving authority.' 
+approving 
+authority.' 
+In 
+line 
+with 
+Annexure-I.
+
+[Block #17] Type: Text, Confidence: 1.00
+Text:
+Due to this provision varying similar works 
+are being specified by NIT approving 
+authorities in different work. There is no 
+uniformity w.r.t similar works criteria.
+
+[Block #18] Type: Text, Confidence: 1.00
+Text:
+2. 
+Para- 2C (i) 
+Para- 2C (i)
+
+[Block #19] Type: Text, Confidence: 1.00
+Text:
+Should have satisfactorily completed (# Should have satisfactorily completed (# 
+Phase/Part completion of the scope of Phase/Part completion of the scope of 
+work in a contract shall not be considered, work in a contract shall not be
+
+
+--- Page 2 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+Sr. 
+No. 
+Existing Provisions
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+however pre-determined phasing of 
+the work will be accepted) three works, 
+each 
+of 
+............ (q) ......... ... or 
+two 
+works, each of ............ (r).. . . . . . . . . . . or 
+one work of ............ ( s) ............ in single 
+contract of similar nature of (**Nature of 
+the job to be defined by NIT approving 
+authority) during last seven years ending 
+on .... (m) ......
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+Modified Provisions
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+considered, however pre-determined 
+phasing of the work will be accepted) 
+three 
+works, 
+each 
+of
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+~ .......... ... (q) ......... .. . or two 
+works,
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+each of ~ ............. (r).. . . . . . . .. . . or one 
+work of ~ ............ (s) ......... ... in single 
+contract of similar nature of (**Nature of 
+the job to be defined by NIT approving 
+authority) during last seven years 
+ending last day of month previous to the 
+one in which tenders are invited.
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+(Ref: CPWD OM No. OG/SOP/13 dt 
+04.09.2020 
+To meet out CVC
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+guideline}
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+6. 
+The modified NIT formats for Appendix - 4A, 48, 4C including Annexure-! (Guidelines 
+on definition of similar work), standard format of Acceptance of Terms & Conditions of 
+Tender, Undertaking regarding Debarment/ Blacklisting are enclosed.
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+7. 
+It is enjoined upon all engineers to strictly follow the above guidelines while inviting 
+tenders.
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+8. 
+This will supersede earlier Technical Instruction No. 38, dt. 03.03.2020.
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+9. 
+All Technical Circulars/ Technical Instructions issued are available at AAI website under 
+following path: 
+www.aai.aero/en => Emp. Login => Circular & Orders => Dept. {Engineering) => 
+Circular Types (Technical Instructions) => Search
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+Encl: Appendix - 4A, 48, 4C
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+Distribution: As per standard list.
+
+
+--- Page 3 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+APPENDIX-4A
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+(STANDARD FORMAT OF TENDER NOTICE TO DISPLAY ON AAI WEBSITE FOR
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+WORKS COSTING UPTO 5.00 CRORES FOR ALL WORKS)
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+NOTICE INVITING e-TENDER (2 BOT – 2 Envelope Open Tender)
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+(Above portion not to be published in AAI Website/ CPP Portal)
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+__________________________________________________________________
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+NOTICE INVITING e-TENDER (2 BOT - 2 Envelope Open Tender)
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+1. 
+Item Rate/ Percentage rate/ EPC (Strike off whichever is not applicable) e-tenders are 
+invited through the e-tendering CPP Portal by …………(a)…………, (Bid Manager) on 
+behalf of Chairman, AAI from the eligible contractors for the work/composite work (delete 
+whichever is not applicable) of “…………(b)…………” at an estimated cost of 
+₹…………(c)…………excluding GST with completion period of …………(d)………… 
+months [including …………(e)………… month(s) considered for rains.
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+The 
+tendering 
+process 
+is 
+online 
+at 
+CPP-portal 
+URL 
+address
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+https://etenders.gov.in/eprocure/app or www.aai.aero. Prospective Tenderers may 
+download and go through the tender document.
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+Prospective Tenderers are advised to register themselves at CPP-portal, obtain ‘Login 
+ID’ and ‘Password’ and go through the instructions available in the Home Page after log 
+in to the CPP-portal https://etenders.gov.in/eprocure/app or www.aai.aero. They 
+should also obtain Digital Signature Certificate (DSC) in parallel which is essentially 
+required for submission of their application. The process normally takes 03 days’ time. 
+The tenderer may also take guidance from AAI Help Desk Support through path 
+aai.aero/tender/e-tender/help desk support.
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+(i) 
+For any technical related queries please call the Helpdesk. The 24 x 7 Help Desk 
+details are as below: - 
+ Tel: 0120-4001002, 0120-4001005, 0120-6277787 
+ E-mail: support-eproc@nic.in
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+Tenderers are requested to mention the URL of the Portal and Tender ID in the subject 
+while emailing any issue along with the contact details.
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+(ii) 
+For any further technical assistance with regard to functioning of CPP portal the 
+tenderer may contact to the following AAI help desk numbers on all working days 
+only between
+
+[Block #15] Type: Text, Confidence: 1.00
+Text:
+ 08.00 hrs to 20.00 hrs (Mon-Sat)-
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+011-24632950, Ext-3512 (Six Lines), E-Mail: -eprochelp@aai.aero
+
+[Block #17] Type: Text, Confidence: 1.00
+Text:
+ 
+09.30 hrs to 18.00 hrs (Mon-Fri)-
+
+[Block #18] Type: Text, Confidence: 1.00
+Text:
+011-24632950Ext-3523,E-Mail:-etendersupport@aai.aero, 
+sanjeevkumar@aai.aero
+
+[Block #19] Type: Text, Confidence: 1.00
+Text:
+ 
+09.30 hrs to 18.00 hrs (Mon-Fri)-
+
+[Block #20] Type: Text, Confidence: 1.00
+Text:
+011-24657900, E-Mail: -  gmitchq@aai.aero
+
+
+--- Page 4 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+Tender processing fee of ₹. …………(f)…………/- (i/c GST), non-refundable will be 
+required to be paid online on CPP portal only.
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+Earnest Money Deposit (EMD) of ₹.…………(g)…………/- will be required to be paid 
+online on CPP portal only.
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+2. 
+Following 2 envelopes shall be submitted through online at CPP-portal by the tenderer 
+as per the following schedule: -
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+CRITICAL DATA SHEET
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+Publishing Date 
+Date-----(h)---- from ....hrs.
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+Bid Document Download / Sale Start Date  
+Date--(i)--- from ..........hrs.
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+Clarification Start Date 
+Date--(j)--- from ..........hrs.
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+*Clarification End Date 
+Date--(k)--- upto .........hrs.
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+Bid Submission Start Date 
+Date--(l)--- from ..........hrs.
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+**Bid Submission End Date 
+Date--(m)-- upto ........ hrs.
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+Bid Opening Date (Envelope- I) 
+Date---(o)--- at ….........hrs.
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+Bid Opening Date (Envelope- II) 
+Date---(p)--- at .............hrs.
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+Envelope-I (Technical Bid and Pre-qualification): -  Bid containing following:
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+A. Technical Bid containing the following: - 
+ 
+i) 
+Scanned copy of Tender Acceptance Letter on Bidder’s Letter Head.
+
+[Block #15] Type: Text, Confidence: 1.00
+Text:
+ii) 
+Scanned copy of Permanent Account Number (PAN) and GST Registration 
+Number.
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+iii) 
+Scanned copy of ‘Undertaking’ regarding Blacklisting/ Debarment on Bidder’s Letter 
+Head.
+
+[Block #17] Type: Text, Confidence: 1.00
+Text:
+iv) 
+Scanned copy of Form- A - details of similar works completed during last seven with 
+completion certificate issued by client.
+
+[Block #18] Type: Text, Confidence: 1.00
+Text:
+v) 
+ Scanned copy of Form- B - Financial Information.
+
+[Block #19] Type: Text, Confidence: 1.00
+Text:
+vi) 
+Scanned copy of Form- C – Net Worth.
+
+[Block #20] Type: Text, Confidence: 1.00
+Text:
+vii) Bidder shall submit scanned copy of ‘Undertaking’ on Company’s Letter Head that
+
+[Block #21] Type: Text, Confidence: 1.00
+Text:
+I/ We will deploy sufficient plant and machinery as per the requirement of work in 
+consultation with the Engineer-in-Charge (E-I-C) to achieve the milestones/targets 
+and overall completion within the time period.
+
+[Block #22] Type: Text, Confidence: 1.00
+Text:
+viii) Bidders other than propriety firm shall submit, scanned copy of Authorization
+
+[Block #23] Type: Text, Confidence: 1.00
+Text:
+Letter/Power of Attorney along with copy of Certificate of Incorporation of the 
+Company under Companies Act showing CIN/LLPIN/Name of Directors of the
+
+
+--- Page 5 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+Company & Copy of Board Resolution regarding Authority to assign Power of 
+Attorney.  
+Proprietary firm shall submit scanned copy of Authorization Letter/Power of 
+Attorney only if the tender is processed by a person other than proprietor.
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+ix) 
+PQ Performa duly filled.
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+B. Qualifying requirements of contractors / tenderers containing the following:
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+(Applicable for tenders other than EPC, delete for EPC tenders).
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+i) 
+Should have satisfactorily completed (# Phase/Part completion of the scope of 
+work in a contract shall not be considered, however pre-determined phasing of 
+the work will be accepted) three works, each of ₹…………(q)…………or two 
+works, each of ₹…………(r)………… or one work of ₹…………(s)………… in 
+single contract of similar nature of (***Nature of the job to be defined by NIT 
+approving authority) during last seven years ending last day of month previous to 
+the one in which tenders are invited.  
+The details of similar works completed during last seven years in the given format- 
+Form-A with supporting documents issued by client. 
+  
+Note: 
+ 
+1. The Experience Certificates of works completed pre GST era, Completion
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+amount will be divided by 1.12 (to exclude pre GST taxes) to make it at par with 
+experience certificates of post GST era but excluding GST.
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+2. The Tenders invited for Annual Rate Contracts for O&M/ AMC/ CMC works, the
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+works experience may be counted for the value of work for a completed one 
+year on pro-rata basis to prequalify agency that has completed one year of AMC 
+but work is still not completed due to longer period of AMC.
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+3. Experience gained by executing work on back-to-back contract/ Sub-contract
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+basis is acceptable in the following conditions:
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+(a) Work should be actually executed by the second agency (sub-contractor)
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+with due concurrence of the owner as tripartite agreement/ written approval. 
+It should be backed by valid agreement and experience certificate.
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+(b) Payments received by second agency should be reflected in TDS
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+certificates.
+
+[Block #15] Type: Text, Confidence: 1.00
+Text:
+4. Experience gained in composite works for the specialized nature of works (List
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+of Specialized Items / Jobs/ Works are mentioned at Para 35.3 of AAI Works 
+Manual) were executed by main contractor either by in-house expertize & 
+experience or by engaging the specialized agencies with the approval of main 
+client as per contract conditions. In such cases, main contractor as well as 
+specialized agency both get the experience certificate for the same work from 
+their respective client(s) i.e. main contractor for composite work along with 
+specialized works from owner and specialized agency for specialized work(s) 
+from the main contractor.
+
+
+--- Page 6 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+In this situation, the experience certificate of either specialized agency or main 
+agency having in-house expertise & experience, who has actually executed the 
+specialized work(s), shall be considered for Technical /Pre-qualifying criteria in 
+similar specialized nature of work(s).
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+“The value of executed works shall be brought to current costing level by 
+enhancing the actual value of work at simple rate of 7% per annum, calculated 
+from the date of completion to previous day of last day of submission of bids. 
+ 
+Client certificate for experience should show the nature of work done, the value of 
+work, date of start, date of completion as per agreement, actual date of completion 
+and satisfactory completion of work. Tenderers showing work experience 
+certificate from non-government/non-PSU organizations should submit copy 
+of tax deduction at sources (TDS) certificate(s) alongwith a certificate issued 
+by registered Chartered Accountant, clearly specifying the name of work, 
+total payment received against the work and TDS amount for the work. 
+ 
+(Applicable for EPC tenders only, delete for tenders other than EPC).  
+ 
+Should have satisfactorily completed (# Phase/Part completion of the scope of 
+work in a contract shall not be considered, however pre-determined phasing of 
+the work will be accepted) three works, each of ₹…………(q)…………or two 
+works, each of ₹…………(r)………… or one work of ₹…………(s)………… in 
+single contract of similar nature of (***Nature of the job to be defined by NIT 
+approving authority) on EPC Mode/Turn Key (Design & Build) Basis during last 
+seven years ending last day of month previous to the one in which tenders are 
+invited. 
+The details of similar works completed during last seven years in the given format- 
+Form-A with supporting documents issued by client. 
+ 
+Tenderers not having the work experience on EPC Mode/Turn Key (Design & 
+Build) Basis as above but having requisite work experience as stated above in 
+other modes of tenders, shall also be allowed to participate if they meet the 
+following conditions:  
+ 
+Tenderers should have either in-house facility of design/drawing or should 
+associate architect/designer firm. The in-house facility of design / drawing or 
+associate architect/designer firm should have satisfactorily completed (# 
+Phase/Part completion of the scope of work in a contract shall not be considered, 
+however pre-determined phasing of the work will be accepted) three works, 
+each of ₹…………(q)…………or two works, each of ₹…………(r)………… or one 
+work of ₹…………(s)………… in single contract of similar nature of (***Nature of 
+the job to be defined by NIT approving authority) during last seven years ending 
+last day of month previous to the one in which tenders are invited. 
+ 
+Note: 
+  
+1. The Experience Certificates of works completed pre GST era, Completion
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+amount will be divided by 1.12 (to exclude pre GST taxes) to make it at par with 
+experience certificates of post GST era but excluding GST.
+
+
+--- Page 7 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+2. Experience gained by executing work on back-to-back contract/ Sub-contract
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+basis is acceptable in the following conditions:
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+(a) Work should be actually executed by the second agency (sub-contractor)
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+with due concurrence of the owner as tripartite agreement/ written approval. 
+It should be backed by valid agreement and experience certificate.
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+(b) Payments received by second agency should be reflected in TDS
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+certificates.
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+3. Experience gained in composite works for the specialized nature of works (List
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+of Specialized Items / Jobs/ Works are mentioned at Para 35.3 of AAI Works 
+Manual) were executed by main contractor either by in-house expertize & 
+experience or by engaging the specialized agencies with the approval of main 
+client as per contract conditions. In such cases, main contractor as well as 
+specialized agency both get the experience certificate for the same work from 
+their respective client(s) i.e. main contractor for composite work along with 
+specialized works from owner and specialized agency for specialized work(s) 
+from the main contractor.
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+In this situation, the experience certificate of either specialized agency or main 
+agency having in-house expertise & experience, who has actually executed the 
+specialized work(s), shall be considered for Technical /Pre-qualifying criteria in 
+similar specialized nature of work(s).
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+In case the tender is being invited on EPC Mode/Turn Key (Design & Build) 
+Basis after engagement of PMC by AAI, the tenderer cannot associate the same 
+PMC and their sub-consultants associated with the project as architect/designer 
+firm/consultants. 
+Change of the associated architect/designer firm will normally be allowed only 
+once, that too under exceptional circumstances with the prior approval of AAI. The 
+architect/designer firm can be substituted subject to the condition that the new 
+architect/designer firm meets the qualification and experience criteria. A 
+compensation of 0.1% of the contract amount or Rs. 10.00 Lacs whichever is 
+higher shall be imposed for any such change to act as deterrent. No extension of 
+time shall be considered for change of architect/designer firm.  
+ “The value of executed works and consultancy (design/drawing) shall be 
+brought to current costing level by enhancing the actual value of work at 
+simple rate of 7% per annum, calculated from the date of completion to 
+previous day of last day of submission of bids.
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+Client certificate for experience should show the nature of work done, the value of 
+work, date of start, date of completion as per agreement, actual date of completion 
+and satisfactory completion of work. Tenderers showing work experience 
+certificate from non-government/non-PSU organizations should submit copy 
+of tax deduction at sources (TDS) certificate(s) along with a certificate issued 
+by registered Chartered Accountant, clearly specifying the name of work, 
+total payment received against the work and TDS amount for the work.
+
+
+--- Page 8 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+ii) 
+Should have Average Annual Financial Turnover of  ₹.…………(t)………… on 
+construction works during last three years ending 31st March of the previous 
+financial year. The Financial Information shall be submitted in the given format – 
+Form-B. Tenderers showing continuous losses during the last three years in the 
+balance sheet shall be summarily rejected.
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+iii) 
+The tenderer should have a minimum net worth of ₹……. (w)……, issued by 
+certified Chartered Accountants. The Certificate should be submitted in the given 
+format- Form-C.
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+Envelope-II: - The Financial e-Bid through CPP portal.  
+ 
+All rates shall be quoted in the format provided and no other format is acceptable. If the 
+price bid has been given as a standard BOQ format with the tender document, then the 
+same is to be downloaded and to be filled by all the tenderers. Tenderers are required 
+to download the BOQ file, open it and complete the blue coloured (unprotected) cells 
+with their respective financial quotes and other details (such as name of the tenderer). 
+No other cells should be changed. Once the details have been completed, the tenderer 
+should save it and submit it online, without changing the filename. If the BOQ file is found 
+to be modified by the tenderer, the bid will be rejected.
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+3. 
+Refund of EMD
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+EMD amount of the rejected bidders will be refunded to their source account after 
+submission of Technical / Financial evaluation report on CPP portal by bid Manager.
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+4. 
+Bid Submission: -
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+The 
+tenderer 
+shall 
+submit 
+their 
+application 
+only 
+at 
+CPP 
+Portal:
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+https://etenders.gov.in/eprocure/app. Tenderer/Contractor are advised to follow the 
+instructions provided in the tender document for online submission of bids. Tenderers 
+are required to upload the digitally signed file of scanned documents as per Para 2. Bid 
+documents may be scanned with 100 dpi with black and white option which helps in 
+reducing size of the scanned document.
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+Uploading of application in location other than specified above shall not be considered. 
+Hard copy of application shall not be entertained.
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+5. 
+Not more than one tender shall be submitted by one tenderer or tenderers having 
+business relationship. Under no circumstance will father and his son(s) or other close 
+relations who have business relationship with one another (i.e. when one or more 
+partner(s)/director(s) are common) be allowed to tender for the same contract as 
+separate competitors. A breach of this condition will render the tenders of both parties 
+liable to rejection.
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+6. 
+Tenderer who has downloaded the tender from Central Public Procurement Portal 
+(CPPP) website http://etenders.gov.in/eprocure/app, shall not tamper/modify the tender 
+form including downloaded price bid template in any manner.  In case if the same is 
+found to be tampered/modified in any manner, tender will be completely rejected and 
+EMD would be forfeited and tenderer is liable to be banned from doing business with 
+AAI.
+
+
+--- Page 9 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+7. 
+Bids Opening Process is as below: - 
+ 
+Envelope-I (Technical bid and Pre-qualification):
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+Envelope-I containing documents as per Para 2 (A) and (B) (uploaded by the tenderers) 
+shall be opened on date & time mentioned in CRITICAL DATA SHEET.
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+If the bidder has any query related to the Bid Document of the work, they should use 
+‘Seek Clarification’ on CPP portal to seek clarifications. No other means of 
+communication in this regards shall be entertained.
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+If any clarification is needed from the tenderer about the deficiency in his uploaded 
+documents in Envelope – I, he will be asked to provide it through CPP portal, if required. 
+The tenderer shall upload the requisite clarification/documents within time specified by 
+AAI, failing which it shall be presumed that bidder does not have anything to submit and 
+bid shall be evaluated accordingly.
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+The intimation regarding acceptance/rejection of their bids will be intimated to the 
+tenderers through CPP portal.
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+Envelope-II (Financial Bid):
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+Envelope-II containing financial bid of the tenderers found to be meeting the technical 
+criteria and qualifying requirements shall be opened on date & time mentioned in 
+CRITICAL DATA SHEET. (In case the date and time for opening of Envelope-II 
+(Financial bid) is required to be changed, the same shall be intimated through CPP 
+Portal).
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+8. 
+AAI reserves the right to accept or reject any or all applications without assigning any 
+reasons. AAI also reserves the right to call off tender process at any stage without 
+assigning any reason.
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+9. 
+AAI reserves the right to disallow the working agencies whose performance at ongoing 
+project (s) is below par and usually poor and has been issued letter of restrain/Temporary 
+or Permanent debarment/black listing by any department of AAI or Central /State Govt. 
+Depts./PSUs/World Bank/ ADB etc. AAI reserves the right to verify the credential 
+submitted by the tenderer at any stage (before or after the award the work). If at 
+any stage, any information /documents submitted by the applicant is found to be 
+incorrect/false or have some discrepancy which disqualifies the tenderer then AAI 
+shall take the following action:
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+a) 
+Forfeit the entire amount of EMD submitted by the tenderer.
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+b) 
+The tenderer shall be liable for debarment from tendering in AAI, including 
+termination of the contract apart from any other appropriate contractual/legal 
+action.
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+10. Consortium/JV companies shall not be permitted.
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+11. Purchase preference to Central Public Sector Undertaking shall be applicable as per the
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+directive of Govt. of India prevalent on the date of acceptance.
+
+
+--- Page 10 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+12. Concessions to Indian Micro & Small Enterprises (MSEs) units registered with
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+DIC/NSIC/KVIC/KVIB/Directorate of Handicraft and Handloom etc., to be given as per 
+the provisions of Public Procurement Policy for MSEs order 2012 with up to date 
+amendments, shall be applicable for tenders of supply/services and shall not be 
+extended to construction work.
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+13. Tenderers have to submit Unique Document Identification Number (UDIN) generated
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+documents like Balance Sheet / Turnover certificate, Working Capital Certificate (works 
+done during last 5 financial years & works in hand), Net worth Certificate, Tax Deduction 
+at Source (TDS) Certificates for Non- Govt. works etc. as per NIT conditions duly certified 
+by CA and having UDIN. The documents submitted by bidders without UDIN shall not 
+be entertained.
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+-------Sd------
+
+
+--- Page 11 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+APPENDIX-4B
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+(STANDARD FORMAT OF TENDER NOTICE TO DISPLAY ON AAI WEBSITE)
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+i. 
+WORKS COSTING MORE THAN  ₹ 5.00 CRORES AND UPTO  ₹ 50.00 CRORES 
+FOR BUILDING WORKS
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+ii. 
+WORKS COSTING MORE THAN  ₹ 5.00 CRORES AND UPTO ₹ 200 CRORES 
+FOR PAVEMENT WORKS
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+NOTICE INVITING e-TENDER (2 BOT – 2 Envelope Open Tender)
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+(Above portion not to be published in AAI Website/ CPP Portal)
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+___________________________________________________________
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+NOTICE INVITING e-TENDER (2 BOT - 2 Envelope Open Tender)
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+1. 
+Item Rate/ Percentage rate/ EPC (Strike off whichever is not applicable) e-tenders are 
+invited through the e-tendering CPP Portal by …………(a)…………, (Bid Manager) on 
+behalf of Chairman, AAI from the eligible contractors for the work/composite work (delete 
+whichever is not applicable) of…………(b)………… at an estimated cost of 
+…………(c)…………excluding GST with completion period of…………(d)………… 
+months [including …………(e)………… month(s) considered for rains.
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+The 
+tendering 
+process 
+is 
+online 
+at 
+CPP-portal 
+URL 
+address
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+https://etenders.gov.in/eprocure/app or www.aai.aero. Prospective Tenderers may 
+download and go through the tender document.
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+Prospective Tenderers are advised to register themselves at CPP-portal, obtain ‘Login 
+ID’ and ‘Password’ and go through the instructions available in the Home Page after log 
+in to the CPP-portal https://etenders.gov.in/eprocure/app or www.aai.aero. They 
+should also obtain Digital Signature Certificate (DSC) in parallel which is essentially 
+required for submission of their application. The process normally takes 03 days’ time. 
+The tenderer may also take guidance from AAI Help Desk Support through path 
+aai.aero/tender/e-tender/help desk support.
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+(i) 
+For any technical related queries please call the Helpdesk. The 24 x 7 Help Desk 
+details are as below: - 
+Tel: 0120-4200462, 0120-4001005, 0120-6277787  
+E-mail: support-eproc@nic.in
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+Tenderers are requested to mention the URL of the Portal and Tender ID in the subject 
+while emailing any issue along with the contact details.
+
+[Block #15] Type: Text, Confidence: 1.00
+Text:
+(ii) 
+For any further technical assistance with regard to functioning of CPP portal the 
+tenderer may contact to the following AAI help desk numbers on all working days 
+only between
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+ 
+08.00 hrs to 20.00 hrs (Mon-Sat)-
+
+[Block #17] Type: Text, Confidence: 1.00
+Text:
+011-24632950, Ext-3512 (Six Lines), E-Mail: -eprochelp@aai.aero
+
+[Block #18] Type: Text, Confidence: 1.00
+Text:
+ 
+09.30 hrs to 18.00 hrs (Mon-Fri)-
+
+[Block #19] Type: Text, Confidence: 1.00
+Text:
+011-24632950Ext-3523,E-Mail:-etendersupport@aai.aero, 
+sanjeevkumar@aai.aero.
+
+[Block #20] Type: Text, Confidence: 1.00
+Text:
+ 
+09.30 hrs to 18.00 hrs (Mon-Fri)-
+
+
+--- Page 12 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+011-24657900, E-Mail: -  gmitchq@aai.aero
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+Tender processing fee of  ₹. …………(f)…………/- (i/c GST), non-refundable will be 
+required to be paid online on CPP portal only.
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+Earnest Money Deposit (EMD) of ₹ …………(g)…………/- will be required to be paid 
+online on CPP portal. Contractors may have the option to submit EMD in the form of 
+Insurance Surety Bonds or Bank Guarantee (BG) -paper form from a Nationalized or 
+any scheduled bank but not from Co-Operative or Gramin/ Rural bank (scheduled or 
+Non-scheduled banks), if EMD amount is more than 10.00 lacs. 
+ 
+The Bank Guarantee (PBG/BG-SD/FBG) in accordance with the bank details as: 
+CORPORATE NAME  
+ 
+: 
+AIRPORTS AUTHORITY OF INDIA
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+BANK NAME  
+ 
+ 
+: 
+ICICI BANK
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+IFSC CODE 
+ 
+ 
+ 
+: 
+ICIC0000007
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+BG ADVISING MESSAGE  
+: 
+IFN760COV (BG ISSUE)
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+: 
+IFN767COV (BG AMENDMENT)
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+UNIQUE IDENTIFIER CODE (7037):  
+(To be filled by bid Manager as per 
+Annexure-I of TI No.66)
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+Please note that under no circumstances bid procedure related queries shall be 
+referred to the Independent External Monitors (IEMs).
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+2. 
+Following 2 envelopes shall be submitted through online at CPP-portal by the tenderer 
+as per the following schedule: -
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+CRITICAL DATA SHEET
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+Publishing Date 
+Date-----(h)----from ……. hrs.
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+Bid Document Download / Sale Start Date  
+Date-----(i)---- from ……. hrs.
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+Clarification Start Date 
+Date--(j)--- from ………...hrs.
+
+[Block #15] Type: Text, Confidence: 1.00
+Text:
+*Clarification End Date 
+Date--(k)--- upto ………. hrs.
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+Bid Submission Start Date 
+Date--(l)--- from ………...hrs.
+
+[Block #17] Type: Text, Confidence: 1.00
+Text:
+**Bid Submission End Date 
+Date--(m)-- upto ………. hrs.
+
+[Block #18] Type: Text, Confidence: 1.00
+Text:
+Last date and time of submission of Original 
+Insurance Surety Bond or BG against EMD, if not 
+paid online on CPP Portal
+
+[Block #19] Type: Text, Confidence: 1.00
+Text:
+Date--(n)--- upto ………. hrs.
+
+[Block #20] Type: Text, Confidence: 1.00
+Text:
+Bid Opening Date (Envelope- I) 
+Date---(o)--- at ………… hrs.
+
+[Block #21] Type: Text, Confidence: 1.00
+Text:
+Bid Opening Date (Envelope- II) 
+Date---(p)--- at ............... hrs.
+
+[Block #22] Type: Text, Confidence: 1.00
+Text:
+Envelope-I (EMD, if not paid online on CPP Portal, Technical Bid and Pre-
+qualification): -  Bid containing following:
+
+[Block #23] Type: Text, Confidence: 1.00
+Text:
+A. 
+EMD, if not paid online on CPP Portal:
+
+[Block #24] Type: Text, Confidence: 1.00
+Text:
+i) 
+Scanned copy of Insurance Surety Bond/ BG against EMD with copy of the SFMS 
+(Structured Financial Messaging System) BG confirmation message sent by the BG 
+issuing bank to ICICI bank, if EMD not paid online on CPP Portal (as per 
+Appendix-IA) along with letter of undertaking (as per Appendix- XIA).
+
+
+--- Page 13 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+B. 
+Technical Bid containing the following: -
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+i) 
+Scanned copy of Tender Acceptance Letter on Bidder’s Letter Head.
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+ii) 
+Scanned copy of Permanent Account Number (PAN) and GST Registration 
+Number.
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+iii) 
+Scanned copy of ‘Undertaking’ regarding Blacklisting/ Debarment on Bidder’s 
+Letter Head.
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+iv) Scanned copy of Form- A - details of similar works completed during last seven
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+years with completion certificate issued by client.
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+v) 
+ Scanned copy of Form- B - Financial Information (Turnover).
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+vi) 
+Scanned copy of Form- C – Net Worth.
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+vii) 
+Scanned copy of Form- D- Financial Data (Work done during last 5 years)
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+viii) Scanned copy of Form- E- Work in Hand.
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+ix) Scanned copy of Signed Integrity Pact as per Appendix-XVIII of GCC.
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+x) 
+Bid 
+Capacity (to be deleted in case of work costing less than
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+Rs. 10.00 Crores): Financial bids of the tenderer will only be opened if their 
+available bid capacity is more than ……(c)…… Available bid capacity will be 
+calculated based on the following formula.
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+Available Bid Capacity B =2NT-A 
+ 
+Where,
+
+[Block #15] Type: Text, Confidence: 1.00
+Text:
+B = is the bidding capacity
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+N = Maximum value of works executed in any one year during the last 5 (five) years 
+(updated the completed works to current costing level of enhancing at a simple rate 
+of interest @7% per annum).
+
+[Block #17] Type: Text, Confidence: 1.00
+Text:
+T = is the numbers of years prescribed for completion of the work in question.
+
+[Block #18] Type: Text, Confidence: 1.00
+Text:
+A = is the value of the existing commitments and ongoing works to be completed in 
+the next ‘T’ years.
+
+[Block #19] Type: Text, Confidence: 1.00
+Text:
+Note: Bid capacity of the tenderer and value of existing commitments for on-going 
+works during period of.……(d)……. months w.e.f.  ……(m)….…. has to be 
+submitted by the tenderer as per the prescribed Performa. These data shall be 
+certified by the Chartered Accountant/ Company Auditor with his stamp and 
+signature in original with membership number.
+
+[Block #20] Type: Text, Confidence: 1.00
+Text:
+xi) 
+Bidder shall submit scanned copy of ‘Undertaking’ on Company’s Letter Head that 
+I/ We will deploy sufficient plant and machinery as per the requirement of work in
+
+
+--- Page 14 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+consultation with the Engineer-in-Charge (E-I-C) to achieve the milestones/targets 
+and overall completion within the time period.
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+x) 
+Bidders other than propriety firm shall submit, scanned copy of Authorization 
+Letter/Power of Attorney along with copy of Certificate of Incorporation of the 
+Company under Companies Act showing CIN/LLPIN/Name of Directors of the 
+Company & Copy of Board Resolution regarding Authority to assign Power of 
+Attorney.  
+Proprietary firm shall submit scanned copy of Authorization Letter/Power of     
+Attorney only if the tender is processed by a person other than proprietor.
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+xii) 
+PQ Performa duly filled.
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+C. 
+Qualifying requirements of contractors / tenderers containing the following: -
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+(Applicable for tenders other than EPC, delete for EPC tenders).
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+i) 
+Should have satisfactorily completed (# Phase/Part completion of the scope of 
+work in a contract shall not be considered, however pre-determined phasing of 
+the work will be accepted) three works, each of ₹…………(q)…………or two 
+works, each of ₹…………(r)………… or one work of ₹…………(s)………… in 
+single contract of similar nature of (***Nature of the job to be defined by NIT 
+approving authority) during last seven years ending last day of month previous to 
+the one in which tenders are invited. 
+The details of similar works completed during last seven years in the given format-  
+Form-A with supporting documents issued by client.  
+ 
+Note: 
+ 
+1. The Experience Certificates of works completed pre GST era, Completion
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+amount will be divided by 1.12 (to exclude pre GST taxes) to make it at par with 
+experience certificates of post GST era but excluding GST.
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+2. Experience gained by executing work on back-to-back contract/ Sub-contract
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+basis is acceptable in the following conditions:
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+(a) Work should be actually executed by the second agency (sub-contractor)
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+with due concurrence of the owner as tripartite agreement/ written approval. 
+It should be backed by valid agreement and experience certificate.
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+(b) Payments received by second agency should be reflected in TDS
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+certificates.
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+3. Experience gained in composite works for the specialized nature of works (List
+
+[Block #15] Type: Text, Confidence: 1.00
+Text:
+of Specialized Items / Jobs/ Works are mentioned at Para 35.3 of AAI Works 
+Manual) were executed by main contractor either by in-house expertize & 
+experience or by engaging the specialized agencies with the approval of main 
+client as per contract conditions. In such cases, main contractor as well as 
+specialized agency both get the experience certificate for the same work from 
+their respective client(s) i.e. main contractor for composite work along with 
+specialized works from owner and specialized agency for specialized work(s) 
+from the main contractor.
+
+
+--- Page 15 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+In this situation, the experience certificate of either specialized agency or main 
+agency having in-house expertise & experience, who has actually executed the 
+specialized work(s), shall be considered for Technical /Pre-qualifying criteria in 
+similar specialized nature of work(s).
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+“The value of executed works shall be brought to current costing level by 
+enhancing the actual value of work at simple rate of 7% per annum, 
+calculated from the date of completion to previous day of last day of 
+submission of bids.
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+Client certificate for experience should show the nature of work done, the value of 
+work, date of start, date of completion as per agreement, actual date of completion 
+and satisfactory completion of work. Tenderers showing work experience 
+certificate from non-government/non-PSU organizations should submit copy 
+of tax deduction at sources (TDS) certificate(s) along with a certificate issued 
+by registered Chartered Accountant, clearly specifying the name of work, 
+total payment received against the work and TDS amount for the work. 
+ 
+(Applicable for EPC tenders only, delete for tenders other than EPC).  
+ 
+Should have satisfactorily completed (# Phase/Part completion of the scope of 
+work in a contract shall not be considered, however pre-determined phasing of 
+the work will be accepted) three works, each of ₹…………(q)…………or two 
+works, each of ₹…………(r)………… or one work of ₹…………(s)………… in 
+single contract of similar nature of (***Nature of the job to be defined by NIT 
+approving authority) on EPC Mode/Turn Key (Design & Build) Basis during last 
+seven years ending last day of month previous to the one in which tenders are 
+invited. 
+The details of similar works completed during last seven years shall be submitted 
+in the given format- Form-A with supporting documents issued by client.  
+ 
+Tenderers not having the work experience on EPC Mode/Turn Key (Design & 
+Build) Basis as above but having requisite work experience as stated above in 
+other modes of tenders, shall also be allowed to participate if they meet the 
+following conditions:  
+ 
+Tenderers should have either in-house facility of design/drawing or should 
+associate architect/designer firm. The in-house facility of design / drawing or 
+associate architect/designer firm should have satisfactorily completed (# 
+Phase/Part completion of the scope of work in a contract shall not be considered, 
+however pre-determined phasing of the work will be accepted) three works, each 
+of …………(q)…………or two works, each of …………(r)………… or one work of 
+…………(s)………… in single contract of similar nature of (***Nature of the job to 
+be defined by NIT approving authority) during last seven years ending last day of 
+month previous to the one in which tenders are invited.
+
+
+--- Page 16 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+Note: 
+  
+1. The Experience Certificates of works completed pre GST era, Completion
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+amount will be divided by 1.12 (to exclude pre GST taxes) to make it at par with 
+experience certificates of post GST era but excluding GST.
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+2. Experience gained by executing work on back-to-back contract/ Sub-contract
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+basis is acceptable in the following conditions:
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+(a) Work should be actually executed by the second agency (sub-contractor)
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+with due concurrence of the owner as tripartite agreement/ written approval. 
+It should be backed by valid agreement and experience certificate.
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+(b) Payments received by second agency should be reflected in TDS
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+certificates.
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+3 Experience gained in composite works for the specialized nature of works (List
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+of Specialized Items / Jobs/ Works are mentioned at Para 35.3 of AAI Works 
+Manual) were executed by main contractor either by in-house expertize & 
+experience or by engaging the specialized agencies with the approval of main 
+client as per contract conditions. In such cases, main contractor as well as 
+specialized agency both get the experience certificate for the same work from 
+their respective client(s) i.e. main contractor for composite work along with 
+specialized works from owner and specialized agency for specialized work(s) 
+from the main contractor.
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+In this situation, the experience certificate of either specialized agency or main 
+agency having in-house expertise & experience, who has actually executed the 
+specialized work(s), shall be considered for Technical /Pre-qualifying criteria in 
+similar specialized nature of work(s).
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+In case the tender is being invited on EPC Mode/Turn Key (Design & Build) 
+Basis after engagement of PMC by AAI, the tenderer cannot associate the same 
+PMC and their sub-consultants associated with the project as architect/designer 
+firm/consultants. 
+ 
+Change of the associated architect/designer firm will normally be allowed only 
+once, that too under exceptional circumstances with the prior approval of AAI. The 
+architect/designer firm can be substituted subject to the condition that the new 
+architect/designer firm meets the qualification and experience criteria. A 
+compensation of 0.1% of the contract amount or Rs. 10.00 Lacs whichever is 
+higher shall be imposed for any such change to act as deterrent. No extension of 
+time shall be considered for change of architect/designer firm.  
+  
+“The value of executed works and consultancy (design/drawing) shall be 
+brought to current costing level by enhancing the actual value of work at 
+simple rate of 7% per annum, calculated from the date of completion to 
+previous day of last day of submission of bids. 
+ 
+Client certificate for experience should show the nature of work done, the value of 
+work, date of start, date of completion as per agreement, actual date of completion 
+and satisfactory completion of work. Tenderers showing work experience
+
+
+--- Page 17 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+certificate from non-government/non-PSU organizations should submit copy 
+of tax deduction at sources (TDS) certificate(s) along with a certificate issued 
+by registered Chartered Accountant, clearly specifying the name of work, 
+total payment received against the work and TDS amount for the work.
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+ii) 
+Should have Average Annual Financial Turnover of ₹…………(t)………… on 
+construction works during last three years ending 31st March of the previous 
+financial year. The Financial Information should be submitted in the given format – 
+Form-B. 
+Tenderers showing continuous losses during the last three years in the balance 
+sheet shall be summarily rejected.
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+iii) 
+The Tenderer should have a minimum net worth of ……..(w)……, issued by 
+certified Chartered Accountant. The Certificate should be submitted in the given 
+format- Form-C.  
+  
+(In case of tenders invited on EPC Mode/Turn Key (Design & Build) Basis, 
+financial turnover and net worth of Associated Architect/Designer Firm is not 
+required).
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+Scanned copy of all the Documents of Envelope–I mentioned above shall be submitted 
+on the CPP portal. If EMD not paid online on CPP Portal, Original/Hard Copies of 
+Insurance Surety Bond/ BG against EMD is required to be submitted/sent to the 
+…………(a)…………… (Bid Manager) on or before date & time mentioned in CRITICAL 
+DATA SHEET. The bidder, whose Insurance Surety Bond/ BG against EMD are not 
+received by the date & time mentioned in critical data sheet, then their tenders will be 
+liable to be rejected. Any postal delay will not be entertained.
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+Envelope-II: - The Financial e-Bid through CPP portal.  
+ 
+All rates shall be quoted in the format provided and no other format is acceptable. If the 
+price bid has been given as a standard BOQ format with the tender document, then the 
+same is to be downloaded and to be filled by all the tenderers. Tenderers are required 
+to download the BOQ file, open it and complete the blue coloured (unprotected) cells 
+with their respective financial quotes and other details (such as name of the tenderer). 
+No other cells should be changed. Once the details have been completed, the tenderer 
+should save it and submit it online, without changing the filename. If the BOQ file is found 
+to be modified by the tenderer, the bid will be rejected.
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+3. 
+Refund of EMD 
+ 
+EMD amount of the rejected/unsuccessful bidders will be refunded to their source 
+account after submission of Technical / Financial evaluation report on CPP portal by bid 
+Manager. If EMD submitted in the form of Insurance Surety Bond / BG shall be returned 
+by post.
+
+
+--- Page 18 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+4. 
+Bid Submission: -
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+The 
+tenderer 
+shall 
+submit 
+their 
+application 
+only 
+at 
+CPP 
+Portal:
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+https://etenders.gov.in/eprocure/app. Tenderer/Contractor are advised to follow the 
+instructions provided in the tender document for online submission of bids. Tenderers 
+are required to upload the digitally signed file of scanned documents as per Para 2. Bid 
+documents may be scanned with 100 dpi with black and white option which helps in 
+reducing size of the scanned document.
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+Uploading of application in location other than specified above shall not be considered. 
+Hard copy of application shall not be entertained.
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+5. 
+Not more than one tender shall be submitted by one tenderer or tenderers having 
+business relationship. Under no circumstance will father and his son(s) or other close 
+relations who have business relationship with one another (i.e. when one or more 
+partner(s)/director(s) are common) be allowed to tender for the same contract as 
+separate competitors. A breach of this condition will render the tenders of both parties 
+liable to rejection.
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+6. 
+Tenderer who has downloaded the tender from Central Public Procurement Portal 
+(CPPP) website http://etenders.gov.in/eprocure/app, shall not tamper/modify the tender 
+form including downloaded price bid template in any manner.  In case if the same is 
+found to be tampered/modified in any manner, tender will be completely rejected and 
+EMD would be forfeited and tenderer is liable to be banned from doing business with 
+AAI.
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+7. 
+Bids Opening Process is as below: -
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+Envelope-I [EMD, Technical bid and Pre-qualification]:
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+Envelope-I containing documents as per Para 2 (A), (B) and (C) (uploaded by the 
+tenderers) shall be opened on date & time mentioned in CRITICAL DATA SHEET.
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+If the bidder has any query related to the Bid Document of the work, they should use 
+‘Seek Clarification’ on CPP portal to seek clarifications. No other means of 
+communication in this regards shall be entertained.  
+If any clarification is needed from the tenderer about the deficiency in his uploaded 
+documents in Envelope – I, he will be asked to provide it through CPP portal, if required. 
+The tenderer shall upload the requisite clarification/documents within time specified by 
+AAI, failing which it shall be presumed that bidder does not have anything to submit and 
+ bid shall be evaluated accordingly.  
+The intimation regarding acceptance/rejection of their bids will be intimated to the 
+tenderers through CPP portal. 
+ 
+Envelope-II (Financial Bid):
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+Envelope-II containing financial bid of the tenderers found to be meeting the technical 
+criteria and qualifying requirements shall be opened on date & time mentioned in 
+CRITICAL DATA SHEET. (In case the date and time for opening of Envelope-II 
+(Financial bid) is required to be changed, the same shall be intimated through CPP 
+Portal).
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+8. 
+AAI reserves the right to accept or reject any or all applications without assigning any 
+reasons. AAI also reserves the right to call off tender process at any stage without 
+assigning any reason.
+
+
+--- Page 19 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+9. 
+AAI reserves the right to disallow the working agencies whose performance at ongoing 
+project (s) is below par and usually poor and has been issued letter of 
+restrain/Temporary or Permanent debarment/black listing by any department of AAI or 
+Central /State Govt. Depts./PSUs/World Bank/ ADB etc. AAI reserves the right to 
+verify the credential submitted by the Tenderer at any stage (before or after the 
+award the work). If at any stage, any information /documents submitted by the 
+applicant is found to be incorrect/false or have some discrepancy which 
+disqualifies the tenderer then AAI shall take the following action:
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+a) 
+Forfeit the entire amount of EMD submitted by the tenderer.
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+b) 
+The Tenderer shall be liable for debarment from tendering in AAI, including 
+termination of the contract apart from any other appropriate contractual/legal 
+action.
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+10. Consortium/JV companies shall not be permitted.  
+ 
+11. Purchase preference to Central Public Sector Undertaking shall be applicable as per the
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+directive of Govt. of India prevalent on the date of acceptance.
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+12. Concessions to Indian Micro & Small Enterprises (MSEs) units registered with
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+DIC/NSIC/KVIC/KVIB/Directorate of Handicraft and Handloom etc., to be given as per 
+the provisions of Public Procurement Policy for MSEs order 2012 with up to date 
+amendments, shall be applicable for tenders of supply/services and shall not be 
+extended to construction work.
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+13. Tenderers have to submit Unique Document Identification Number (UDIN) generated
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+documents like Balance Sheet / Turnover certificate, Working Capital Certificate (works 
+done during last 5 financial years & works in hand), Net worth Certificate, Tax Deduction 
+at Source (TDS) Certificates for Non- Govt. works etc. as per NIT conditions duly certified 
+by CA and having UDIN. The documents submitted by bidders without UDIN shall not 
+be entertained.
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+-------Sd------
+
+
+--- Page 20 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+APPENDIX-4C
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+(STANDARD FORMAT OF TENDER NOTICE TO DISPLAY ON AAI WEBSITE FOR
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+WORKS COSTING MORE THAN RS. 50.00 CRORES BUILDING WORKS AND MORE
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+THAN 200.00 CRORES FOR PAVEMENT WORKS)
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+NOTICE INVITING e-TENDER (2 BOT – 2 Envelope Open Tender)
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+(Above portion not to be published in AAI Website/ CPP Portal)
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+____________________________________________________________________
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+NOTICE INVITING e-TENDER (2 BOT - 2 Envelope Open Tender)
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+1. 
+Item Rate/ Percentage rate/ EPC (Strike off whichever is not applicable) e-tenders are 
+invited through the e-tendering CPP Portal by …………(a)…………, (Bid Manager) on 
+behalf of Chairman, AAI from the eligible contractors for the work/composite work (delete 
+whichever is not applicable) of “…………(b)…………” at an estimated cost of 
+₹…………(c)………… excluding GST with completion period of …………(d)………… 
+months [including …………(e)………… month(s) considered for rains.
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+The 
+tendering 
+process 
+is 
+online 
+at 
+CPP-portal 
+URL 
+address
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+https://etenders.gov.in/eprocure/app or www.aai.aero. Prospective Tenderers may 
+download and go through the tender document.
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+Prospective Tenderers are advised to register themselves at CPP-portal, obtain ‘Login 
+ID’ and ‘Password’ and go through the instructions available in the Home Page after 
+log in to the CPP-portal https://etenders.gov.in/eprocure/app or www.aai.aero. They 
+should also obtain Digital Signature Certificate (DSC) in parallel which is essentially 
+required for submission of their application. The process normally takes 03 days’ time. 
+The tenderer may also take guidance from AAI Help Desk Support through path 
+aai.aero/tender/e-tender/help desk support.
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+(i) 
+For any technical related queries please call the Helpdesk. The 24 x 7 Help Desk 
+details are as below: -
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+Tel: 0120-4200462, 0120-4001005, 0120-6277787
+
+[Block #15] Type: Text, Confidence: 1.00
+Text:
+E-mail: support-eproc@nic.in
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+Tenderers are requested to mention the URL of the Portal and Tender ID in the subject 
+while emailing any issue along with the contact details.
+
+[Block #17] Type: Text, Confidence: 1.00
+Text:
+(ii) 
+For any further technical assistance with regard to functioning of CPP portal the 
+tenderer may contact to the following AAI help desk numbers on all working days 
+only between
+
+[Block #18] Type: Text, Confidence: 1.00
+Text:
+ 08.00 hrs to 20.00 hrs (Mon-Sat)-
+
+[Block #19] Type: Text, Confidence: 1.00
+Text:
+011-24632950, Ext-3512 (Six Lines), E-Mail: -eprochelp@aai.aero
+
+[Block #20] Type: Text, Confidence: 1.00
+Text:
+ 09.30 hrs to 18.00 hrs (Mon-Fri)-
+
+[Block #21] Type: Text, Confidence: 1.00
+Text:
+011-24632950Ext-3523,E-Mail:-etendersupport@aai.aero,
+
+[Block #22] Type: Text, Confidence: 1.00
+Text:
+sanjeevkumar@aai.aero
+
+[Block #23] Type: Text, Confidence: 1.00
+Text:
+ 09.30 hrs to 18.00 hrs (Mon-Fri)-
+
+[Block #24] Type: Text, Confidence: 1.00
+Text:
+011-24657900, E-Mail: -  gmitchq@aai.aero
+
+
+--- Page 21 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+Tender processing fee of ₹ …………(f)…………/- (i/c GST), non-refundable will be 
+required to be paid online on CPP portal only.
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+Earnest Money Deposit (EMD) of ₹ …………(g)…………/- will be required to be paid 
+online on CPP portal. Contractors may have the option to submit EMD in the form of 
+Insurance Surety Bonds or Bank Guarantee (BG) -paper form from a Nationalized or 
+any scheduled bank but not from Co-Operative or Gramin/ Rural bank (scheduled or 
+Non-scheduled banks), if EMD amount is more than 10.00 lacs. 
+ 
+The Bank Guarantee (PBG/BG-SD/FBG) in accordance with the bank details as: 
+CORPORATE NAME  
+ 
+: 
+AIRPORTS AUTHORITY OF INDIA
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+BANK NAME  
+ 
+ 
+: 
+ICICI BANK
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+IFSC CODE 
+ 
+ 
+ 
+: 
+ICIC0000007
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+BG ADVISING MESSAGE  
+: 
+IFN760COV (BG ISSUE)
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+: 
+IFN767COV (BG AMENDMENT)
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+UNIQUE IDENTIFIER CODE (7037):  
+(To be filled by bid Manager as per 
+Annexure-I of TI No.66)
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+Please note that under no circumstances bid procedure related queries shall be 
+referred to the Independent External Monitors (IEMs).
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+2. 
+Following 2 envelopes shall be submitted through online at CPP-portal by the tenderer 
+as per the following schedule: -
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+CRITICAL DATA SHEET
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+Publishing Date 
+Date-----(h)----from ….hrs.
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+Bid Document Download / Sale Start Date  
+Date--(i)--- from …….. hrs.
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+Clarification Start Date 
+Date--(j)--- from …….. hrs.
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+*Clarification End Date 
+Date--(k)--- upto ……. hrs.
+
+[Block #15] Type: Text, Confidence: 1.00
+Text:
+Bid Submission Start Date 
+Date--(l)--- from ……...hrs.
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+**Bid Submission End Date 
+Date--(m)-- upto ……..hrs.
+
+[Block #17] Type: Text, Confidence: 1.00
+Text:
+Last date and time of submission of Original Insurance 
+Surety Bond/ BG against EMD, if not paid online on 
+CPP Portal
+
+[Block #18] Type: Text, Confidence: 1.00
+Text:
+Date--(n)--- upto ……..hrs.
+
+[Block #19] Type: Text, Confidence: 1.00
+Text:
+Bid Opening Date (Envelope- I) 
+Date---(o)--- at ……….hrs.
+
+[Block #20] Type: Text, Confidence: 1.00
+Text:
+Bid Opening Date (Envelope- II) 
+Date---(p)--- at ……….hrs.
+
+[Block #21] Type: Text, Confidence: 1.00
+Text:
+Envelope-I (EMD, if not paid online on CPP Portal, Technical Bid and Pre-
+qualification): -  Bid containing following:
+
+[Block #22] Type: Text, Confidence: 1.00
+Text:
+A. 
+EMD, if not paid online on CPP Portal:
+
+[Block #23] Type: Text, Confidence: 1.00
+Text:
+i) Scanned copy of Insurance Surety Bond/ BG against EMD with copy of the SFMS
+
+[Block #24] Type: Text, Confidence: 1.00
+Text:
+(Structured Financial Messaging System) BG confirmation message sent by the BG 
+issuing bank to ICICI bank, if EMD not paid online on CPP Portal (as per 
+Appendix-IA) along with letter of undertaking (as per Appendix XIA).
+
+
+--- Page 22 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+B. 
+Technical Bid containing the following: -
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+i) 
+Scanned copy of Tender Acceptance Letter on Bidder’s Letter Head.
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+ii) 
+Scanned copy of Permanent Account Number (PAN) and GST Registration 
+Number.
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+iii) 
+Scanned copy of ‘Undertaking’ regarding Blacklisting/ Debarment on Bidder’s 
+Letter Head.
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+iv) 
+Scanned copy of Form- A - details of similar works completed during last seven 
+with completion certificate issued by client.
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+v) 
+ Scanned copy of Form- B - Financial Information (Turnover).
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+vi) 
+Scanned copy of Form- C – Net Worth.
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+vii) 
+Scanned copy of Form- D- Financial Data (Work done during last 5 years)
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+viii) Scanned copy of Form- E- Work in Hand.
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+ix) 
+Scanned copy of Signed Integrity Pact as per Appendix-XVIII of GCC.
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+x) 
+Bid Capacity: Financial bids of the tenderer will only be opened if their available 
+bid capacity is more than ……(c)…… Available bid capacity will be calculated 
+based on the following formula.
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+Available Bid Capacity: - B =2NT-A
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+Where,
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+B = is the bidding capacity
+
+[Block #15] Type: Text, Confidence: 1.00
+Text:
+N = Maximum value of works executed in any one year during the last 5 (five) years 
+(updated the completed works to current costing level of enhancing at a simple rate 
+of interest @7% per annum).
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+T = is the numbers of years prescribed for completion of the work in question.
+
+[Block #17] Type: Text, Confidence: 1.00
+Text:
+A = is the value of the existing commitments and ongoing works to be completed in 
+the next ‘T’ years.
+
+[Block #18] Type: Text, Confidence: 1.00
+Text:
+Note: Bid capacity of the tenderer and value of existing commitments for on-
+going works during period of.……(d)……. months w.e.f.  ……(m)….…. has to be 
+submitted by the tenderer as per the prescribed Performa. These data shall be 
+certified by the Chartered Accountant/ Company Auditor with his stamp and 
+signature in original with membership number.
+
+[Block #19] Type: Text, Confidence: 1.00
+Text:
+xi) 
+Bidder shall submit scanned copy of ‘Undertaking’ on Company’s Letter Head that 
+I/ We will deploy sufficient plant and machinery as per the requirement of work in 
+consultation with the Engineer-in-Charge (E-I-C) to achieve the milestones/targets 
+and overall completion within the time period.
+
+
+--- Page 23 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+xii) 
+Bidders other than propriety firm shall submit, scanned copy of Authorization 
+Letter/Power of Attorney along with copy of Certificate of Incorporation of the 
+Company under Companies Act showing CIN/LLPIN/Name of Directors of the 
+Company & Copy of Board Resolution regarding Authority to assign Power of 
+Attorney.  
+Proprietary firm shall submit scanned copy of Authorization Letter/Power of     
+Attorney only if the tender is processed by a person other than proprietor.
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+xiii) PQ Performa duly filled.
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+C. 
+Qualifying requirements of contractors / tenderers containing the following: -
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+(Applicable for tenders other than EPC, delete for EPC tenders).
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+i) 
+Tenderer should have satisfactorily completed (# Phase/Part completion of the 
+scope of work in a contract shall not be considered, however pre-determined 
+phasing 
+of 
+the 
+work 
+will 
+be 
+accepted) 
+three 
+works, 
+each 
+of
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+₹…………(q)…………or two works, each of ₹…………(r)………… or one work of 
+₹…………(s)………… in single contract of similar nature of (***Nature of the job to 
+be defined by NIT approving authority) during last seven years ending last day of 
+month previous to the one in which tenders are invited.  
+The details of similar works completed during last seven years shall be submitted 
+in the given format- Form-A with supporting documents issued by client.
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+Note: 
+  
+1. The Experience Certificates of works completed pre GST era, Completion
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+amount will be divided by 1.12 (to exclude pre GST taxes) to make it at par with 
+experience certificates of post GST era but excluding GST.
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+2. Experience gained by executing work on back-to-back contract/ Sub-contract
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+basis is acceptable in the following conditions:
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+(a) 
+Work should be actually executed by the second agency (sub-contractor) 
+with due concurrence of the owner as tripartite agreement/ written approval. 
+It should be backed by valid agreement and experience certificate.
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+(b) 
+Payments received by second agency should be reflected in TDS 
+certificates.
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+3. Experience gained in composite works for the specialized nature of works (List
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+of Specialized Items / Jobs/ Works are mentioned at Para 35.3 of AAI Works 
+Manual) were executed by main contractor either by in-house expertize & 
+experience or by engaging the specialized agencies with the approval of main 
+client as per contract conditions. In such cases, main contractor as well as 
+specialized agency both get the experience certificate for the same work from 
+their respective client(s) i.e. main contractor for composite work along with 
+specialized works from owner and specialized agency for specialized work(s) 
+from the main contractor.
+
+
+--- Page 24 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+In this situation, the experience certificate of either specialized agency or main 
+agency having in-house expertise & experience, who has actually executed the 
+specialized work(s), shall be considered for Technical /Pre-qualifying criteria in 
+similar specialized nature of work(s).
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+“The value of executed works shall be brought to current costing level by 
+enhancing the actual value of work at simple rate of 7% per annum, 
+calculated from the date of completion to previous day of last day of 
+submission of bids.
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+Client certificate for experience should show the nature of work done, the value of 
+work, date of start, date of completion as per agreement, actual date of completion 
+and satisfactory completion of work. Tenderers showing work experience 
+certificate from non-government/non-PSU organizations should submit copy 
+of tax deduction at sources (TDS) certificate(s) along with a certificate issued 
+by registered Chartered Accountant, clearly specifying the name of work, 
+total payment received against the work and TDS amount for the work.
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+(Applicable for EPC tenders only, delete for tenders other than EPC).  
+ 
+Should have satisfactorily completed (# Phase/Part completion of the scope of 
+work in a contract shall not be considered, however pre-determined phasing of 
+the work will be accepted) three works, each of ₹…………(q)…………or two 
+works, each of ₹…………(r)………… or one work of ₹…………(s)………… in 
+single contract of similar nature of (***Nature of the job to be defined by NIT 
+approving authority) on EPC Mode/Turn Key (Design & Build) Basis during last 
+seven years ending last day of month previous to the one in which tenders are 
+invited. 
+ 
+Tenderers not having the work experience on EPC Mode/Turn Key (Design & 
+Build) Basis as above but having requisite work experience as stated above in 
+other modes of tenders, shall also be allowed to participate if they meet the 
+following conditions:  
+ 
+Tenderers should have either in-house facility of design/drawing or should 
+associate architect/designer firm. The in-house facility of design / drawing or 
+associate architect/designer firm should have satisfactorily completed (# 
+Phase/Part completion of the scope of work in a contract shall not be considered, 
+however pre-determined phasing of the work will be accepted) three works, 
+each of ₹…………(q)…………or two works, each of ₹…………(r)………… or one 
+work of ₹…………(s)………… in single contract of similar nature of (***Nature of 
+the job to be defined by NIT approving authority) during last seven years ending 
+last day of month previous to the one in which tenders are invited. 
+ 
+Note: 
+  
+1. The Experience Certificates of works completed pre GST era, Completion
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+amount will be divided by 1.12 (to exclude pre GST taxes) to make it at par with 
+experience certificates of post GST era but excluding GST.
+
+
+--- Page 25 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+2. Experience gained by executing work on back-to-back contract/ Sub-contract
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+basis is acceptable in the following conditions:
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+(c) Work should be actually executed by the second agency (sub-contractor)
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+with due concurrence of the owner as tripartite agreement/ written approval. 
+It should be backed by valid agreement and experience certificate.
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+(d) Payments received by second agency should be reflected in TDS
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+certificates.
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+3. Experience gained in composite works for the specialized nature of works (List
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+of Specialized Items / Jobs/ Works are mentioned at Para 35.3 of AAI Works 
+Manual) were executed by main contractor either by in-house expertize & 
+experience or by engaging the specialized agencies with the approval of main 
+client as per contract conditions. In such cases, main contractor as well as 
+specialized agency both get the experience certificate for the same work from 
+their respective client(s) i.e. main contractor for composite work along with 
+specialized works from owner and specialized agency for specialized work(s) 
+from the main contractor.
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+In this situation, the experience certificate of either specialized agency or main 
+agency having in-house expertise & experience, who has actually executed the 
+specialized work(s), shall be considered for Technical /Pre-qualifying criteria in 
+similar specialized nature of work(s).
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+In case the tender is being invited on EPC Mode/Turn Key (Design & Build) 
+Basis after engagement of PMC by AAI, the tenderer cannot associate the same 
+PMC and their sub-consultants associated with the project as architect/designer 
+firm/consultants. 
+Change of the associated architect/designer firm will normally be allowed only 
+once, that too under exceptional circumstances with the prior approval of AAI. The 
+architect/designer firm can be substituted subject to the condition that the new 
+architect/designer firm meets the qualification and experience criteria. A 
+compensation of 0.1% of the contract amount or Rs. 10.00 Lacs whichever is 
+higher shall be imposed for any such change to act as deterrent. No extension of 
+time shall be considered for change of architect/designer firm.  
+ “The value of executed works and consultancy (design/drawing) shall be 
+brought to current costing level by enhancing the actual value of work at 
+simple rate of 7% per annum, calculated from the date of completion to 
+previous day of last day of submission of bids.
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+Client certificate for experience should show the nature of work done, the value of 
+work, date of start, date of completion as per agreement, actual date of completion 
+and satisfactory completion of work. Tenderers showing work experience 
+certificate from non-government/non-PSU organizations should submit copy 
+of tax deduction at sources (TDS) certificate(s) along with a certificate issued 
+by registered Chartered Accountant, clearly specifying the name of work, 
+total payment received against the work and TDS amount for the work.
+
+
+--- Page 26 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+ii) 
+Should have annualized average financial turnover of ₹…………(t)………… on 
+construction works during last three years ending 31st March of the previous 
+financial year. The Financial Information shall be submitted in the given format – 
+Form-B. 
+Tenderers showing continuous losses during the last three years in the balance 
+sheet shall be summarily rejected.
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+iii) 
+The tenderer should have a minimum net worth of ₹……..(w)……, issued by 
+certified Chartered Accountants. The Certificate should be submitted in the given 
+format- Form-C.  
+ 
+(In case of tenders invited on EPC Mode/Turn Key (Design & Build) Basis, 
+financial turnover and net worth of Associated Architect/Designer Firm is not 
+required).
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+iv) 
+Consortium of firms / JV Company Agreement, if any.
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+D. 
+Applications from Joint Venture Company duly registered/Consortium of firms / 
+companies should be considered subject to following conditions: -
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+i) 
+Consortium of firms should not comprise more than two firms and none of them 
+should be part of any other JV/consortium.
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+ii) 
+Joint Venture firm as a single unit or each member of the consortium should have 
+Permanent Account Number (PAN) and Goods and Service Tax (GST) 
+Registration Number.
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+iii) 
+A detailed and valid agreement exists between the consortium members defining 
+clearly the role, responsibility and scope of work of each member, percentage share 
+of each member along with nomination of leader for the purpose of this work 
+commensurate with their experiences and capabilities and a confirmation that the 
+members of the consortium assume joint and several responsibilities. It shall be 
+mandatory for lead partner to attend all progress review meetings and answerable 
+to all issues relating to project.
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+iv) 
+The leader of the Consortium of firm shall meet 80% of the qualification criteria as 
+defined in paras 2-C(i) to 2-C(iii) and 2-B(x) above and shall accept overall 
+responsibilities of contract obligations for the total scope of work during execution 
+and upto defects liability period. Second partner of the consortium shall meet 40% 
+of the qualification criteria as defined in para 2-C(i) to 2-C(iii) and 2-B(x) above.
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+v) 
+Consortium of firms / JV company should deploy sufficient plant and machinery as 
+per the requirement of work in consultation with the Engineer-in-Charge (EIC) to 
+achieve the milestones/targets and overall completion within the time period.  
+Consortium of firms / JV company shall submit scanned copy of ‘Undertaking’ in 
+this regard.
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+vi) 
+In addition to 2-D(i) to 2-D(iv) above, qualification criteria defined in           
+Para 2 (A), (B) & (C) shall be met fully/ jointly by both the members of Consortium 
+or as a single unit of joint venture.
+
+
+--- Page 27 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+E. 
+(i) Accredited Agent of foreign firms can purchase & upload Tender document on 
+behalf of their Principal firm on submission of accreditation certificate in addition to 
+required qualifying documents. However, the scanned copies of documents to be 
+uploaded as per NIT shall be signed by the principal firm before uploading the 
+scanned copies of the same by accredited agent on CPP e-tendering portal. 
+Principal firm shall give an undertaking to the effect as under:
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+a) 
+Name & Address of Accredited Agent whom Principal firm has hired for 
+purchase & uploading of tender document on their behalf.
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+b) 
+Foreign Principal firm is solely responsible for the Financial bid (Quote) 
+submitted by Accredited Agent.
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+c) 
+Those Foreign Principal firm(s) not having registered office in India shall be 
+required to establish office in India and comply with all statutory requirements 
+as per Indian Law and also to obtain registration certificate, Permanent 
+Account Number (PAN) from Income-Tax Authority, GSTIN, and other 
+required documents/ certification within one month of issue of Letter of Intent 
+(LoI), if becomes successful tenderer. This shall also be applicable for foreign 
+firm(s) participating as Joint Venture (JV).
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+ii) 
+Indian firm as a part of Joint Venture shall be required to comply all statutory 
+requirements for incorporation of JV firm as per Indian Law and also to obtain 
+Permanent Account Number (PAN) from Income-Tax Authority, GSTIN, and other 
+required documents/ certification in the name of JV, within one month of issue of 
+Letter of Intent (LoI), in case JV firms becomes successful tenderer. In case Indian 
+firms are participating as Joint Venture (JV), the submission of tender shall be as 
+follows:
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+a) 
+In case of Joint Venture firm already registered, the e-tender submission shall 
+be made in the name of Joint Venture firm only by obtaining digital signature 
+certificate (DSC) in the name of authorized signatory of Joint Venture.
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+b) 
+In case of Joint Venture firm not registered so far, the e-tender submission 
+shall be made in the name of Joint Venture firm only by using credentials of 
+any member of JV with digital signature certificate (DSC) of authorized 
+signatory of Joint Venture (JV).
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+iii) 
+Foreign eligible firms, shall submit their self-attested turnover and work experience 
+certificates as a proof of authenticity. However, in case of becoming successful 
+tenderer/ partner of successful JV firm, the self-attested work experience certificate 
+and turnover shall be verified by Airports Authority of India independently from 
+issuing authority before acceptance of bid.
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+iv) 
+Conversion of Foreign Currency: The following procedure shall be adopted:
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+a) 
+The value of completion cost of the work (other than INR) shall be calculated 
+by considering the Exchange rate (as notified by Reserve Bank of India / 
+International currency conversion sources) of foreign currency in INR on the 
+date of completion of the work.
+
+
+--- Page 28 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+b) 
+The value of executed works shall be brought to current costing level by 
+enhancing the actual value of work at simple rate of 7% per annum, calculated 
+from the date of completion to the last date or extended date of submission 
+of bid.
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+c) 
+Turnover of foreign firms shall also be calculated by considering the 
+Exchange rate (as notified by Reserve Bank of India/International currency 
+conversion sources) of foreign currency in INR on the date of ending of 
+particular financial year of that country.
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+v) 
+All tenderers to quote their rates only in INR and may note that all contract payment 
+shall be made in INR only. All relevant taxation law of India shall also apply during 
+release of payment and necessary deduction as per tender conditions and relevant 
+laws shall be made.
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+vi) 
+Certificates of Subsidiary/Group Companies:
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+a) 
+lf an Indian company/firm claims the experience in specific field on the basis 
+of experience of his foreign principals, the firm can be issued tender 
+documents subject to his submitting documentary evidence to prove that 
+Indian company/ Firm is indeed a 100% subsidiary or branch of a foreign 
+company. They shall submit balance sheet showing equity holdings or 
+certificate by the company Chartered accountants/auditors showing equity 
+holding patterns between the Foreign principal company and its Indian 
+subsidiary / branch or a certificate by the Foreign principal company that the 
+Indian company is their wholly owned subsidiary (which should be duly 
+notarized) and the Indian subsidiary company/ branch may be allowed to 
+participate in the AAI tenders.
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+The foreign principal must submit an undertaking to provide all required 
+technical knowhow to Indian firm for successful completion of the project (as 
+per prescribed Performa).
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+Note: No foreign firm are eligible for participating in the Indian tenders, neither
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+individual through subsidiary/Accredited Indian agent nor in joint venture 
+(JV) with Indian firm up to Rs. 200 Crores.
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+Scanned copy of all the Documents of Envelope–I mentioned above shall be submitted 
+on the CPP portal. If EMD not paid online on CPP Portal, Original/Hard Copies of 
+Insurance Surety Bond/ BG against EMD is required to be submitted/sent to the 
+…………(a)…………… (Bid Manager) on or before date & time mentioned in CRITICAL 
+DATA SHEET. The tenderer, whose Insurance Surety Bond/ BG against EMD are not 
+received by the date & time mentioned in critical data sheet, then their tenders will be 
+liable to be rejected. Any postal delay will not be entertained.
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+Envelope-II: - The Financial e-Bid through CPP portal.
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+All rates shall be quoted in the format provided and no other format is acceptable. If the 
+price bid has been given as a standard BOQ format with the tender document, then the 
+same is to be downloaded and to be filled by all the tenderers. Tenderers are required 
+to download the BOQ file, open it and complete the blue coloured (unprotected) cells 
+with their respective financial quotes and other details (such as name of the tenderer).
+
+
+--- Page 29 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+No other cells should be changed. Once the details have been completed, the tenderer 
+should save it and submit it online, without changing the filename. If the BOQ file is found 
+to be modified by the tenderer, the bid will be rejected.
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+3. 
+Refund of EMD
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+EMD amount of the rejected/unsuccessful bidders will be refunded to their source 
+account after submission of Technical / Financial evaluation report on CPP portal by bid 
+Manager. If EMD submitted in the form of BG shall be returned by post.
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+4. 
+Bid Submission: -
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+The 
+tenderer 
+shall 
+submit 
+their 
+application 
+only 
+at 
+CPP 
+Portal:
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+https://etenders.gov.in/eprocure/app. Tenderer/Contractor are advised to follow the 
+instructions provided in the tender document for online submission of bids. Tenderers 
+are required to upload the digitally signed file of scanned documents as per Para 2. Bid 
+documents may be scanned with 100 dpi with black and white option which helps in 
+reducing size of the scanned document.
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+Uploading of application in location other than specified above shall not be considered. 
+Hard copy of application shall not be entertained.
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+5. 
+Not more than one tender shall be submitted by one tenderer or tenderers having 
+business relationship. Under no circumstance will father and his son(s) or other close 
+relations who have business relationship with one another (i.e. when one or more 
+partner(s)/director(s) are common) be allowed to tender for the same contract as 
+separate competitors. A breach of this condition will render the tenders of both parties 
+liable to rejection.
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+6. 
+Tenderer who has downloaded the tender from Central Public Procurement Portal 
+(CPPP) website http://etenders.gov.in/eprocure/app, shall not tamper/modify the tender 
+form including downloaded price bid template in any manner.  In case if the same is 
+found to be tampered/modified in any manner, tender will be completely rejected and 
+EMD would be forfeited and tenderer is liable to be banned from doing business with 
+AAI.
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+7. 
+Bids Opening Process is as below: - 
+ 
+Envelope-I [EMD (if not paid on line on CPP Portal), Technical bid and Pre-
+qualification]:
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+Envelope-I containing documents as per Para 2 (A), (B), (C), (D) & (E) as applicable 
+(uploaded by the tenderers) shall be opened on date & time mentioned in CRITICAL 
+ DATA SHEET.  
+If the bidder has any query related to the Bid Document of the work, they should use 
+‘Seek Clarification’ on CPP portal to seek clarifications. No other means of 
+communication in this regards shall be entertained.
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+If any clarification is needed from the tenderer about the deficiency in his uploaded 
+documents in Envelope – I, he will be asked to provide it through CPP portal, if required. 
+The tenderer shall upload the requisite clarification/documents within time specified by 
+AAI, failing which it shall be presumed that bidder does not have anything to submit and 
+bid shall be evaluated accordingly.
+
+
+--- Page 30 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+The intimation regarding acceptance/rejection of their bids will be intimated to the 
+tenderers through CPP portal. 
+ 
+Envelope-II (Financial Bid):
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+Envelope-II containing financial bid of the tenderers found to be meeting the technical 
+criteria and qualifying requirements shall be opened on date & time mentioned in 
+CRITICAL DATA SHEET. (In case the date and time for opening of Envelope-II 
+(Financial bid) is required to be changed, the same shall be intimated through CPP 
+Portal).
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+8. 
+AAI reserves the right to accept or reject any or all applications without assigning any 
+reasons. AAI also reserves the right to call off tender process at any stage without 
+assigning any reason.
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+9. 
+AAI reserves the right to disallow the working agencies whose performance at ongoing 
+project (s) is below par and usually poor and has been issued letter of 
+restrain/Temporary or Permanent debarment/black listing by any department of AAI or 
+Central /State Govt. Depts./PSUs/World Bank/ ADB etc. AAI reserves the right to 
+verify the credential submitted by the tenderer at any stage (before or after the 
+award the work). If at any stage, any information /documents submitted by the 
+applicant is found to be incorrect/false or have some discrepancy which 
+disqualifies the tenderer then AAI shall take the following action:
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+a) 
+Forfeit the entire amount of EMD submitted by the tenderer.
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+b) 
+The tenderer shall be liable for debarment from tendering in AAI, including 
+termination of the contract apart from any other appropriate contractual/legal 
+action.
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+10. Consortium/JV companies if any, shall be permitted.
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+11. Purchase preference to Central Public Sector Undertaking shall be applicable as per the
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+directive of Govt. of India prevalent on the date of acceptance.
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+12. Concessions to Indian Micro & Small Enterprises (MSEs) units registered with
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+DIC/NSIC/KVIC/KVIB/Directorate of Handicraft and Handloom etc., to be given as per 
+the provisions of Public Procurement Policy for MSEs order 2012 with up to date 
+amendments, shall be applicable for tenders of supply/services and shall not be 
+extended to construction work.
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+13. Tenderers have to submit Unique Document Identification Number (UDIN) generated
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+documents like Balance Sheet / Turnover certificate, Working Capital Certificate (works 
+done during last 5 financial years & works in hand), Net worth Certificate, Tax Deduction 
+at Source (TDS) Certificates for Non- Govt. works etc. as per NIT conditions duly certified 
+by CA and having UDIN. The documents submitted by bidders without UDIN shall not 
+be entertained.
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+-------Sd------
+
+
+--- Page 31 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+The following content not to be published on website: -
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+NOTE FOR FILLING UP VACANT SPACES
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+i) 
+Designation and address including telephone no. of officer (Bid Manager) Authorized by 
+NIT approving authority at (a).
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+ii) 
+Details at (b), (c), (d), (e), (f), (g), (h), (i), (j), (k), (l), (m), (n), (o) & (p) shall be filled by 
+the NIT approving authority
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+iii) 
+*Two weeks minimum time period between Clarification End Date to Bid Submission 
+End Date should be kept.  
+ 
+**The minimum time period between Bid Document Download/ Sale start Date and Bid 
+Submission End Date should be kept three weeks. Where the obtaining bids from 
+abroad is contemplated, the minimum period should be kept as four weeks for both 
+domestic and foreign bidders.
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+iv) 
+Values at (q), (r) &(s) shall be 40%, 50% and 80% of value at (c) respectively for all type 
+of works except O&M/AMC/CMC.
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+v) 
+Value of (t) & (w) shall be 30% & 15% respectively of value at (c) for all types of works 
+except of O & M/AMC/CMC.
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+vi) 
+The Tenders for Annual Rate Contracts for O&M/AMC/CMC works values at (q), (r), 
+(s), (t) & (w) shall be 40%, 50%, 80%, 30% & 15% of value at (c) equivalent to one year 
+estimated cost, even if tender are being invited for a period of two or more years.
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+vii) 
+Prequalification evaluation criteria parameters should be pre-decided by NIT approving 
+authority and made explicit in the bid document at the time of inviting tender. Decision 
+for award of contract for goods and services should be based on detailed evaluation 
+/exclusion criteria stipulated in bid document.
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+viii) Technical requirement in the tender document should be unambiguous.
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+ix) 
+If tenders having cost less than Rs. 100 Crores are to be called on EPC mode then 
+specific approval by the competent authority is mandatory.
+
+
+--- Page 32 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+FORM “A”
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+DETAILS OF SIMILAR WORKS COMPLETED DURING THE LAST SEVEN YEARS 
+ENDING ON …
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+Sl.  
+No.
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+Name of work/ 
+project 
+and
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+Location
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+Name and 
+Address of 
+client
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+Awarded 
+Cost 
+of
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+work  
+(in 
+Rs.
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+Lakhs)
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+Date 
+of
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+commence
+-ment 
+as
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+per 
+contract
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+Stipulated 
+date 
+of
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+completion
+
+[Block #15] Type: Text, Confidence: 1.00
+Text:
+Actual date 
+of 
+completion
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+Whether 
+the work 
+was done 
+on 
+back
+
+[Block #17] Type: Text, Confidence: 1.00
+Text:
+to 
+back
+
+[Block #18] Type: Text, Confidence: 1.00
+Text:
+basis  
+Yes/No
+
+[Block #19] Type: Text, Confidence: 1.00
+Text:
+1 
+ 1111 
+ 2 
+ 3 
+4 
+ 
+5 
+ 
+6 
+7
+
+[Block #20] Type: Text, Confidence: 1.00
+Text:
+8
+
+[Block #21] Type: Text, Confidence: 1.00
+Text:
+SIGNATURE (S) OF BIDDER (S)
+
+[Block #22] Type: Text, Confidence: 1.00
+Text:
+(WITH STAMP)
+
+[Block #23] Type: Text, Confidence: 1.00
+Text:
+Note: The contractor should give list of only of eligible category works of requisite
+
+[Block #24] Type: Text, Confidence: 1.00
+Text:
+amount with supporting documents issued from client.
+
+
+--- Page 33 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+FORM-B
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+FINANCIAL INFORMATION
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+1. 
+Financial Analysis - Details to be furnished profit and loss account for the last five years 
+duly certified by the Chartered Accountant as submitted by the applicant to the Income 
+- Tax Department
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+Fig in lakhs Rs.
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+Sl. 
+No.
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+Particulars
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+Financial Year (Last five years)
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+1.  Gross 
+Annual
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+Turnover
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+2.  Turn-Over 
+on
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+Construction 
+Works
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+3.  Profit/loss after
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+Taxes  
+(consolidated)
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+4.  Profit/loss after
+
+[Block #15] Type: Text, Confidence: 1.00
+Text:
+Taxes  
+(standalone)
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+The bidder should give information strictly in above format.
+
+[Block #17] Type: Text, Confidence: 1.00
+Text:
+2. 
+Financial arrangements for carrying out the proposed work.
+
+[Block #18] Type: Text, Confidence: 1.00
+Text:
+Unique Document Identification Number(UDIN)……………………………..
+
+[Block #19] Type: Text, Confidence: 1.00
+Text:
+Signature of Chartered Accountant with Seal
+
+[Block #20] Type: Text, Confidence: 1.00
+Text:
+SIGNATURE (S) OF BIDDER (S)
+
+
+--- Page 34 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+Form ‘C’
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+FORM FOR CERTIFICATE OF NET WORTH FROM CHARTED ACCOUNTANT
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+This is to certify that as per audited balance sheet and profit & loss account during the financial
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+year..............................., the Net Worth of M/S. …………………………………………………
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+(Name 
+& 
+registered 
+address 
+of 
+Individual/Firm/Company), 
+as 
+on
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+………………………………(the 
+relevant 
+date 
+) 
+is 
+Rs
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+……………………………………………after considering all liabilities. It is further certified that
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+Net Worth of the company has not eroded by more than 30 % in last three years ending on
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+………...
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+Unique Document Identification Number(UDIN)……………………………..
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+Signature of Charted Accountant
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+…………………………….
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+Name of Charted Accountant
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+………………………….
+
+[Block #15] Type: Text, Confidence: 1.00
+Text:
+Membership of ICAI
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+Date and Seal
+
+
+--- Page 35 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+FORM-D
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+FINANCIAL DATA
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+(WORK DONE DURING LAST FIVE FINANCIAL YEARS)
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+Name of the Bidder: -
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+Sl. 
+No.
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+Description
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+Financial Data for Last Five Audited Financial years
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+FY….. 
+FY….. 
+FY….. 
+FY….. 
+FY…..
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+1. Maximum 
+value 
+of 
+Civil
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+Engineering Works executed 
+in any one year during the last 
+5 (five) years (updated the 
+completed works to current 
+costing level of enhancing at a 
+simple rate of interest @ 7% 
+per annum.)
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+Note: 
+ 
+a. All such documents reflect the financial data of the tenderer or member in case of JV/
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+Consortium, and not that of sister or parent company.
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+b. The financial data in above prescribed format shall be certified by Chartered
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+Accountant/ Company Auditor under his signature and stamp in original along with 
+membership no.
+
+[Block #15] Type: Text, Confidence: 1.00
+Text:
+Unique Document Identification Number(UDIN)……………………………..
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+Signature of Chartered Accountant with Seal
+
+[Block #17] Type: Text, Confidence: 1.00
+Text:
+SIGNATURE (S) OF BIDDER (S)
+
+
+--- Page 36 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+FORM-E
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+WORKS IN HAND
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+(At the time of submission of bid)
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+Name of the Bidder: -
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+Name and Brief 
+contract (Clearly 
+indicate the part 
+of 
+the 
+work
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+assigned to the 
+bidder (s))
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+Name of client 
+with 
+telephone 
+Number 
+and
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+fax number
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+Contract Value 
+in Rupees (Give 
+only the value of 
+Work assigned 
+to the bidder (s)
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+Value 
+of
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+balance 
+work yet to 
+be done in 
+Rupee 
+as
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+on 
+….(m)…..
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+Value of work to 
+be done in ‘T’ i.e. 
+……(d)……….. 
+(Completion 
+Period 
+of 
+the
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+Project) 
+w.e.f.
+
+[Block #15] Type: Text, Confidence: 1.00
+Text:
+……….(m)……… 
+(Submission End 
+date).
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+From 
+………
+
+[Block #17] Type: Text, Confidence: 1.00
+Text:
+To
+
+[Block #18] Type: Text, Confidence: 1.00
+Text:
+………
+
+[Block #19] Type: Text, Confidence: 1.00
+Text:
+From 
+………
+
+[Block #20] Type: Text, Confidence: 1.00
+Text:
+To
+
+[Block #21] Type: Text, Confidence: 1.00
+Text:
+………
+
+[Block #22] Type: Text, Confidence: 1.00
+Text:
+Unique Document Identification Number(UDIN)……………………………..
+
+[Block #23] Type: Text, Confidence: 1.00
+Text:
+Signature of Chartered Accountant with Seal
+
+[Block #24] Type: Text, Confidence: 1.00
+Text:
+SIGNATURE (S) OF BIDDER (S)
+
+
+--- Page 37 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+TENDER ACCEPTANCE LETTER
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+(To be given on Contractor’s Letter Head)  
+  
+ 
+                                                                                               Date: 
+To, 
+  
+(Bid Manager)  
+Address  
+______________________  
+______________________  
+                                                                                                       
+______________________  
+  
+Sub: Acceptance of Terms & Conditions of Tender.  
+  
+ (Tender ID No: ________________________)  
+  
+ 
+ 
+Name of Work: -  
+_________________________________________________________________________ 
+_________________________________________________________________________  
+ 
+  
+Dear Sir,
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+1. 
+I/ We have downloaded / obtained the tender document(s) for the above mentioned 
+‘Tender/Work’ 
+from 
+CPP 
+Portal 
+web 
+site(s) 
+namely:
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+https://etenders.gov.in/eprocure/app as per your advertisement, given in the above 
+mentioned website(s).    
+  
+2. 
+I / We hereby certify that I / we have inspected the site and read the entire terms and 
+conditions of the tender documents, corrigendum(s) and reply to query if any made 
+available to me/ us which shall form part of the contract agreement and I / we shall 
+abide hereby by the terms / conditions / clauses contained therein.  
+  
+3. 
+I / We hereby unconditionally accept the tender conditions of AAI’s tender documents 
+in its totality / entirety for above mentioned work.   
+  
+4. 
+I/We declare that I/We have not paid and will not pay any bribe to any officer of AAI for 
+awarding this contract at any stage during its execution or at the time of payment of 
+bills, and further if any officer of AAI asks for bribe/gratification, I will immediately report 
+it to the Appropriate Authority in AAI’.
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+5. 
+I/ We hereby submitted that I/ We paid/ submitted the required earnest money as per 
+NIT conditions.
+
+
+--- Page 38 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+6. 
+I / We certify that all information/ documents furnished by our Firm is true & correct and 
+in the event at any stage, the information/ documents is found to be incorrect/ untrue 
+or found violated, then we shall be liable for debarment from tendering in AAI without 
+giving any notice or reason therefore or summarily reject the bid or terminate the 
+contract, without prejudice to any other rights or remedy including the forfeiture of the 
+full said earnest money deposit absolutely.  
+  
+  
+Yours Faithfully,  
+  
+ 
+ 
+(Signature of the Bidder, with Official Seal)
+
+
+--- Page 39 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+6. 
+I / We certify that all information/ documents furnished by our Firm is true & correct and 
+in the event at any stage, the information/ documents is found to be incorrect/ untrue 
+or found violated, then we shall be liable for debarment from tendering in AAI without 
+giving any notice or reason therefore or summarily reject the bid or terminate the 
+contract, without prejudice to any other rights or remedy including the forfeiture of the 
+full said earnest money deposit absolutely.
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+Yours Faithfully,
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+(Signature of the Bidder, with Official Seal)
+
+
+--- Page 40 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+UNDERTAKING REGARDING DEBARMENT/BLACKLISTING
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+(To be given on Contractor’s Letter Head)
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+Name of Work: -  
+_________________________________________________________________________ 
+_________________________________________________________________________
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+(Tender ID No: ________________________)
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+I/We  
+………………………… (name  
+and  post  of  
+authorized  signatory)
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+on behalf  of ………………………. (Name of firm) do here by solemnly affirm and declare 
+as follows:
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+(i) 
+Our firm is not restrained/ debarred/ blacklisted by AAI or Central /State Govt. 
+Depts./PSUs/World Bank/ ADB etc. and the debarment is not in force as on last 
+date of submission of proposal.
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+(ii) 
+None of Proprietor /Partners /Board Members /Directors of M/s……………………… 
+(Name of firm) has remained Proprietor /Partner /Board Member /Director in any 
+firm which stands debarred /blacklisted by AAI or Central /State Govt. 
+Depts./PSUs/World Bank/ ADB etc. and the debarment is not in force as on last 
+date of submission of proposal.
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+(iii) Our firm understands that at any stage, if above statements are found to be false,
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+our firm shall be liable for debarment from bidding in AAI, apart from any other 
+appropriate contractual legal action including debarment/ blacklisting, termination of 
+the contract etc. as deemed fit.
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+Date:                                                                          [Signature and name of the
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+authorized signatory of the firm]
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+Place:
+
+
+--- Page 41 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+Annexure –I
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+***GUIDELINES ON DEFINITION OF NATURE OF SIMILAR WORKS
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+The definition of Nature of Similar works is to be spelt out clearly in the NIT by NIT 
+approving authority.
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+The definition of Nature of Similar work should be decided considering the following 
+guidelines: 
+ 
+S. 
+No.
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+Type of work 
+Definition of nature of similar works
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+1 
+Airfield pavement works 
+Experience in completion of Rigid / Flexible 
+Pavement works in Airfield, National Highways/ 
+Expressways, Harbour pavements, State Highways 
+with MORTH specifications
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+2 
+Terminal building 
+Composite 
+work 
+of 
+Centrally 
+Air-conditioned
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+Buildings through Chillers/ VRF/ VRV (to be selected 
+by NIT approving authority) like Airport Terminal 
+Buildings, 5 Star Hotels, Metro Stations, Institutional 
+Buildings, Shopping Malls, Business / Commercial 
+Complexes, Hospitals, Sports Complex with indoor 
+stadium, Corporate Office Buildings (Component of 
+office/control 
+room 
+constructed 
+with 
+similar
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+specification in other infrastructure projects shall 
+also be considered). (The composite work include 
+components of civil building works, Electrification 
+and E&M services like Fire Alarm / Fire Fighting (to 
+be selected by the NIT approval authority), HVAC 
+through Chillers/ VRF/ VRV (to be selected by the 
+NIT approval authority), Sub-Station equipments.)
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+3 
+ATC tower cum 
+technical block/High-rise 
+Residential Complex
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+Composite 
+work 
+of 
+residential/non-residential
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+Buildings like multi-storied High-rise (5 & more 
+storey or 15m & above height). (The composite work 
+include components of civil building 
+works,
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+Electrification and E&M services like Fire Alarm / 
+Fire Fighting (to be selected by the NIT approval 
+authority), HVAC through Chillers/ VRF/ VRV (to be 
+selected by the NIT approval authority), Sub-Station 
+equipments.)
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+4 
+Fire Station /Low-rise 
+Residential 
+Quarters/Other Misc. 
+Buildings
+
+[Block #15] Type: Text, Confidence: 1.00
+Text:
+Building works with RCC framed structure including 
+electrification, water supply & sanitary installation, 
+drainage work, water proofing works, Fire Fighting/ 
+Fire Alarm.
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+5 
+For any civil work other 
+than building work
+
+[Block #17] Type: Text, Confidence: 1.00
+Text:
+If there is a significant component in the work other 
+than normal building work, then this component 
+should be considered as main component of the 
+work for the purpose of definition of similar work. The 
+amount of such component can be mentioned in the 
+definition of similar work.
+
+
+--- Page 42 ---
+[Block #1] Type: Text, Confidence: 0.70
+Text:
+Distribution List
+
+[Block #2] Type: Text, Confidence: 0.76
+Text:
+Member (Finance), AAI, CHQ
+
+[Block #3] Type: Text, Confidence: 0.56
+Text:
+Member (Ops ), AAI, CHQ
+
+[Block #4] Type: Text, Confidence: 0.59
+Text:
+Member {HR); AAI, CHQ
+
+[Block #5] Type: Text, Confidence: 0.73
+Text:
+Member (ANS); AAI; CHQ
+
+[Block #6] Type: Text, Confidence: 0.89
+Text:
+Chief Vigilance Officer, AAI, CHQ
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+8-12
+
+[Block #8] Type: Text, Confidence: 0.69
+Text:
+Executive Director (Enggl, AAI, Northern Region/ Western Region/ Eastern
+
+[Block #9] Type: Text, Confidence: 0.62
+Text:
+North Eastern Region/Southern
+
+[Block #10] Type: Text, Confidence: 0.75
+Text:
+Region/ MIS
+
+[Block #11] Type: Text, Confidence: 0.87
+Text:
+Standardization, CHQ
+
+[Block #12] Type: Text, Confidence: 0.60
+Text:
+Executive Director (Land Management); AAI; CHQ
+
+[Block #13] Type: Text, Confidence: 0.77
+Text:
+Executive Director (PMQA) AAI; CHQ
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+15-19
+
+[Block #15] Type: Text, Confidence: 1.00
+Text:
+Regiona
+
+[Block #16] Type: Text, Confidence: 0.62
+Text:
+Executive Director, AAI, Northern Region/Western Region/ Eastern Region/ Southern Region/ North
+
+[Block #17] Type: Text, Confidence: 1.00
+Text:
+Eastern Region
+
+[Block #18] Type: Text, Confidence: 0.98
+Text:
+20-21
+
+[Block #19] Type: Text, Confidence: 0.57
+Text:
+Executive Director (CNS-Plg )-VII; AAI, CHQ
+
+[Block #20] Type: Text, Confidence: 0.54
+Text:
+Executive Director (CNS-OM); AAI; CHQ
+
+[Block #21] Type: Text, Confidence: 0.99
+Text:
+Executive Dlrector (FIU
+
+[Block #22] Type: Text, Confidence: 0.64
+Text:
+RCDU); AAI; CHQ
+
+[Block #23] Type: Text, Confidence: 0.73
+Text:
+24-27.
+
+[Block #24] Type: Text, Confidence: 0.56
+Text:
+Executive Director (ATM)/ ATM-ASM/ ATM-AFTM/ ATM CAP, AAI; CHQ
+
+[Block #25] Type: Text, Confidence: 0.58
+Text:
+Executive Director (Plg;
+
+[Block #26] Type: Text, Confidence: 0.59
+Text:
+Executive Director (Ops:) AAI; CHQ
+
+[Block #27] Type: Text, Confidence: 0.58
+Text:
+Executive Director (JVCJAAI; CHQ
+
+[Block #28] Type: Text, Confidence: 0.71
+Text:
+Executive Director (Avn. Safety}, AAI, CHQ
+
+[Block #29] Type: Text, Confidence: 0.60
+Text:
+Executive Director(Admin), AAI, CHQ
+
+[Block #30] Type: Text, Confidence: 1.00
+Text:
+34-35_
+
+[Block #31] Type: Text, Confidence: 0.80
+Text:
+Executive Director(Commercial}, AAI CHQ
+
+[Block #32] Type: Text, Confidence: 0.65
+Text:
+Executive Director (Airport System), AAI, CHQ
+
+[Block #33] Type: Text, Confidence: 0.61
+Text:
+Director(Security), AAI, CHQ
+
+[Block #34] Type: Text, Confidence: 0.52
+Text:
+Executive Director(Tech |, AAI, CHQ
+
+[Block #35] Type: Text, Confidence: 0.57
+Text:
+Executive Director(Cargo), AAI; CHQ
+
+[Block #36] Type: Text, Confidence: 0.70
+Text:
+Executive Director(RCS), AAI; CHQ
+
+[Block #37] Type: Text, Confidence: 0.89
+Text:
+Principal (C.A.T.CI, Allahabad
+
+[Block #38] Type: Text, Confidence: 1.00
+Text:
+45-47
+
+[Block #39] Type: Text, Confidence: 0.70
+Text:
+Airport Director, AAI, Kolkata/Chennai /Trivandrum Airports
+
+[Block #40] Type: Text, Confidence: 0.95
+Text:
+GM (Vigilance) AAI; CHQ
+
+[Block #41] Type: Text, Confidence: 0.81
+Text:
+GM (Law) AAI, CHQ
+
+[Block #42] Type: Text, Confidence: 0.99
+Text:
+52-53.
+
+[Block #43] Type: Text, Confidence: 0.63
+Text:
+GM Engg (project) AAI, Kolkata Project/ Chennai Project
+
+[Block #44] Type: Text, Confidence: 1.00
+Text:
+54-61
+
+[Block #45] Type: Text, Confidence: 1.00
+Text:
+GM
+
+[Block #46] Type: Text, Confidence: 0.91
+Text:
+Region, CHQ
+
+[Block #47] Type: Text, Confidence: 0.96
+Text:
+62-73
+
+[Block #48] Type: Text, Confidence: 1.00
+Text:
+GM
+
+[Block #49] Type: Text, Confidence: 0.53
+Text:
+(Project)/ project in-charge, AAI, Port Blair/ Patna/ Hollongi/ Leh/ Dehradun/ Vijayawada/ Trichy/
+
+[Block #50] Type: Text, Confidence: 0.79
+Text:
+Rajahmundry/ Guwahati/Rajkot/ Punel Jabalpur Airport:
+
+[Block #51] Type: Text, Confidence: 1.00
+Text:
+74-77
+
+[Block #52] Type: Text, Confidence: 0.98
+Text:
+GM: PMQA
+
+[Block #53] Type: Text, Confidence: 1.00
+Text:
+Planning
+
+[Block #54] Type: Text, Confidence: 0.99
+Text:
+RCS
+
+[Block #55] Type: Text, Confidence: 0.67
+Text:
+Airport Svstem, CHQ
+
+[Block #56] Type: Text, Confidence: 1.00
+Text:
+78-82
+
+[Block #57] Type: Text, Confidence: 0.52
+Text:
+GM Engs AAI; Northern Region /Western Region/ Eastern Region/ Southern Region/ North Eastern, RHQ:
+
+[Block #58] Type: Text, Confidence: 0.71
+Text:
+GM (IT); Safdarjung Airport
+
+[Block #59] Type: Text, Confidence: 1.00
+Text:
+84-89
+
+[Block #60] Type: Table, Confidence: 0.98
+Bounding Box: [95.0, 131.0, 737.0, 1004.0]
+Table Content: [Empty or not parsed]
+
+
+--- Page 43 ---
+[Block #1] Type: Text, Confidence: 0.90
+Text:
+8-12
+
+[Block #2] Type: Text, Confidence: 0.96
+Text:
+15-19
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+20-21
+
+[Block #4] Type: Text, Confidence: 0.83
+Text:
+24-27
+
+[Block #5] Type: Text, Confidence: 0.97
+Text:
+34-35
+
+[Block #6] Type: Text, Confidence: 0.59
+Text:
+45 47
+
+[Block #7] Type: Text, Confidence: 0.85
+Text:
+52-53
+
+[Block #8] Type: Text, Confidence: 0.75
+Text:
+54-61
+
+[Block #9] Type: Text, Confidence: 0.66
+Text:
+62-73
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+78-82
+
+[Block #11] Type: Text, Confidence: 0.95
+Text:
+84-89
+
+[Block #12] Type: Table, Confidence: 0.99
+Bounding Box: [91.0, 114.0, 770.0, 1047.0]
+Table Content: [Empty or not parsed]
+
+

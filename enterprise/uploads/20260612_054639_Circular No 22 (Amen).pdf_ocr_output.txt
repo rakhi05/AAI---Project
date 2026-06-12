@@ -1,0 +1,166 @@
+=== OCR EXTRACTION LOGS ===
+File: 20260612_054639_Circular No 22 (Amen).pdf
+Total Pages: 1
+
+--- Page 1 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+::5. r#t*
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+qnfrq frqrE[flq sTfuog. r
+Arnponrs AUTHORITY OF INDIA
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+No. AAI/C HQ/LM/C I R/RENT REVTS I ON/202 Z/ 3% - 3 gt
+October 17,2022
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+The Regional Executive Directo(s),
+Eastern Region/ Southern Region/ North East Region
+KolkataiChennai/ Guwahati
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+Sub: -
+Revision of License Fee/Lease Rental effective firom.01.04.2022 -
+Benqaluru. Behala & Hollonqi Airports
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+3r 
+The other terms and.conditions of.Circular No. 22 dated 04th June, 2022 shall
+remain the same.
+4. 
+Please acknowledge the receipt and ensure compliance thereof.
+. 
+This issues with the approval of Competent Authority.
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+Co
+to
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+1. ED(Finance )-Rgv./ED(Finance )-lnternal Audit ./ED(Commercial
+SR/ER/NER/ED(Ops)
+2. OSD to Ghairman
+3. PS to Member. (Ops)/(Flg.)/(Finance) /(ANS)/(CVO)
+4. GM(lT)-with a request to upload the same on AAI website
+5. AAI/LM/Lease-Admin Team: for necessary aqtion please.
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+Yours faithfully, '.
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+'( a- \, 
+.. . \.r-n v*
+(V. Ramanathan)
+General Manager (LM)
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+LAND RENTAL CiIARTS (in Rs. PSMPA with FSI=One)
+Southem Reoion. Eastern Reqion, North East Reoion
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+s.No.
+Airport
+0'l .04.22 to 31.03.25
+01.04.25 to 31.03.28
+Non - operationalArea
+Operational Area
+Non - operationalArca
+OperationalArea
+Unpaved
+Paved
+Unpaved
+Paved
+Unpaved
+PaYed
+Unpaved
+Paved
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+1
+Bengaluru
+8,010.00
+9,610.00
+6,010.00
+7 ,210.OO
+9,210.00
+'1'1,050.00
+6,910.00
+8,290.00
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+2
+Rehala
+1.040.00
+1.250.00
+780.00
+940.00
+1,200.00
+1,440.00
+900.00
+1,080.00
+
+[Block #15] Type: Text, Confidence: 1.00
+Text:
+3
+Hollongi
+(New
+Airport)
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+500.00
+600.00
+450.00
+s80.00
+700.00
+440.00
+530.00
+
+[Block #17] Type: Text, Confidence: 1.00
+Text:
+{ffq {i{ rr+c
+Rajiv Gandhi Bhawa0
+B5{ci1 ffi ,rqsr r{ Eeil-rrOoos
+Safdariung Ahpor.t, New Oe.lhi-110003 -
+6lIFr :24632950
+Phone : 24632950
+
+[Block #18] Type: Text, Confidence: 1.00
+Text:
+Sir,
+' 
+This is further to CHQ Circular No. 22 dated 04th June, 20)2, wherein inter-
+alia the revised Lease RentaUlicense Fee applicable at. AAI Airports/ AAI land
+
+[Block #19] Type: Text, Confidence: 1.00
+Text:
+2. 
+Based on the C'lrcle/RR/Market rates provided to CHQ by the concerned
+Regions/Airports, the land rental effective f.ron U.A4.2022 in respect of following 03
+Airports have been determined as per the norms approved by AAI Board in its 208th
+meeting held on 13.05.2022: -
+
+[Block #20] Type: Text, Confidence: 1.00
+Text:
+380.00
+
+[Block #21] Type: Text, Confidence: 1.00
+Text:
+I
+
+

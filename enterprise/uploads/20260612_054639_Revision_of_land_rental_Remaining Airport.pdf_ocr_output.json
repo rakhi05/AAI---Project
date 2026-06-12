@@ -1,0 +1,514 @@
+[
+  {
+    "page_number": 1,
+    "source_pdf": "./uploads/20260612_054639_Revision_of_land_rental_Remaining Airport.pdf",
+    "content": [
+      {
+        "type": "plain_text",
+        "text": "o\n-?Et$ l\"'$\nV\nqrfiq frtqrrrfl{ vrfufiEr\n\"AIRPORTS AUTHORITJ OF INDIA",
+        "confidence": 1.0,
+        "bbox": [
+          [
+            70.55999755859375,
+            4.05497932434082
+          ],
+          [
+            566.4739990234375,
+            4.05497932434082
+          ],
+          [
+            566.4739990234375,
+            93.31646728515625
+          ],
+          [
+            70.55999755859375,
+            93.31646728515625
+          ]
+        ]
+      },
+      {
+        "type": "plain_text",
+        "text": "No.AAIiCHQ/LM/CIRyRENTREVtStON/2O224ZSq-Ztp August12,2022",
+        "confidence": 1.0,
+        "bbox": [
+          [
+            98.63999938964844,
+            108.60749816894531
+          ],
+          [
+            506.8406066894531,
+            108.60749816894531
+          ],
+          [
+            506.8406066894531,
+            128.71847534179688
+          ],
+          [
+            98.63999938964844,
+            128.71847534179688
+          ]
+        ]
+      },
+      {
+        "type": "plain_text",
+        "text": "The Regional Executive Director(s),\nEastern Region/ Western Region\nKolkata/Mumbai.",
+        "confidence": 1.0,
+        "bbox": [
+          [
+            97.19999694824219,
+            133.07247924804688
+          ],
+          [
+            268.99200439453125,
+            133.07247924804688
+          ],
+          [
+            268.99200439453125,
+            175.21945190429688
+          ],
+          [
+            97.19999694824219,
+            175.21945190429688
+          ]
+        ]
+      },
+      {
+        "type": "plain_text",
+        "text": "This is further to CHQ Circular No. 22 dated 04th Ju e, 2022 ori the above\nsubject wherein inter-alia the revised Lease Rental/License Fee applicable at AAI\nAirports /AAl land effective from 01.O4.2022 were circulated.\n2. \nHowever, due to non- receipt of the Circle/RR rates, revision of Lease Rental\n/license fee in respect of some of the airports were lefl out. Now, based on the Circle\n/RR rates provided to CHQ by the concerned Regions iAirports, the Licence\nFee/Lease Rental effective lrom 01.04.2022 in respect of following 04 Airports has\nbeen determined as per the norms approved by AAI Board in its 208th meeting held\non 13.05.2022:",
+        "confidence": 1.0,
+        "bbox": [
+          [
+            97.19999694824219,
+            242.8824462890625
+          ],
+          [
+            509.0460205078125,
+            242.8824462890625
+          ],
+          [
+            509.0460205078125,
+            376.75848388671875
+          ],
+          [
+            97.19999694824219,
+            376.75848388671875
+          ]
+        ]
+      },
+      {
+        "type": "plain_text",
+        "text": "IAND RENTAT CHARTS (in Rs. PSMPA with FSI=One)\nEastern Re ton",
+        "confidence": 1.0,
+        "bbox": [
+          [
+            182.52000427246094,
+            384.89495849609375
+          ],
+          [
+            418.70703125,
+            384.89495849609375
+          ],
+          [
+            418.70703125,
+            413.6004638671875
+          ],
+          [
+            182.52000427246094,
+            413.6004638671875
+          ]
+        ]
+      },
+      {
+        "type": "plain_text",
+        "text": "3. \nThe other terms and conditions of Circular No. '22 dated 04th June, 2022 shall\nremain the same. \n:\n4. \nPlease acknowledge the receipt and ensure compliance thereof.",
+        "confidence": 1.0,
+        "bbox": [
+          [
+            96.83999633789062,
+            496.1699523925781
+          ],
+          [
+            510.05596923828125,
+            496.1699523925781
+          ],
+          [
+            510.05596923828125,
+            555.8219604492188
+          ],
+          [
+            96.83999633789062,
+            555.8219604492188
+          ]
+        ]
+      },
+      {
+        "type": "plain_text",
+        "text": "Yours faithfully,",
+        "confidence": 1.0,
+        "bbox": [
+          [
+            434.1600036621094,
+            560.7525024414062
+          ],
+          [
+            506.9130554199219,
+            560.7525024414062
+          ],
+          [
+            506.9130554199219,
+            575.1795043945312
+          ],
+          [
+            434.1600036621094,
+            575.1795043945312
+          ]
+        ]
+      },
+      {
+        "type": "plain_text",
+        "text": "{)=*\n\" \n(V. hamanathan)\n- Gerieral Manager (LM)\n\\a\\ ? \\ !t.u r--",
+        "confidence": 1.0,
+        "bbox": [
+          [
+            387.0,
+            585.4349365234375
+          ],
+          [
+            585.1664428710938,
+            585.4349365234375
+          ],
+          [
+            585.1664428710938,
+            629.8995361328125
+          ],
+          [
+            387.0,
+            629.8995361328125
+          ]
+        ]
+      },
+      {
+        "type": "plain_text",
+        "text": "Copy to:",
+        "confidence": 1.0,
+        "bbox": [
+          [
+            129.60000610351562,
+            629.5125122070312
+          ],
+          [
+            169.1599884033203,
+            629.5125122070312
+          ],
+          [
+            169.1599884033203,
+            643.9395141601562
+          ],
+          [
+            129.60000610351562,
+            643.9395141601562
+          ]
+        ]
+      },
+      {
+        "type": "plain_text",
+        "text": "1 . ED(Finance)-Rev. /ED(Finance)-lnternal Audit. /ED (Commercial) /ED(Engg)-\nWR/ER/ED(OPS)\n2. OSD to Chairman\n3. PS to Member (Ops) /(Plg.) / (Finance) / (ANS) / CVO\n4. GM(|T)- with a request to uploadthe same on AAI website\n5. AAULM/Lease-Admin Team: For n.a. please.",
+        "confidence": 1.0,
+        "bbox": [
+          [
+            113.4000015258789,
+            642.3300170898438
+          ],
+          [
+            504.2909851074219,
+            642.3300170898438
+          ],
+          [
+            504.2909851074219,
+            729.25341796875
+          ],
+          [
+            113.4000015258789,
+            729.25341796875
+          ]
+        ]
+      },
+      {
+        "type": "plain_text",
+        "text": "01.04.22 to 31.o1.25\n01.04.25 to 31.03.28",
+        "confidence": 1.0,
+        "bbox": [
+          [
+            216.0,
+            414.03997802734375
+          ],
+          [
+            452.4040222167969,
+            414.03997802734375
+          ],
+          [
+            452.4040222167969,
+            425.7519836425781
+          ],
+          [
+            216.0,
+            425.7519836425781
+          ]
+        ]
+      },
+      {
+        "type": "plain_text",
+        "text": "Non - operational Area\nOperationalArea\nNon - operdtional Area\nOperationalArea\ns.No.\nAirpg.t",
+        "confidence": 1.0,
+        "bbox": [
+          [
+            105.12000274658203,
+            424.3024597167969
+          ],
+          [
+            487.36798095703125,
+            424.3024597167969
+          ],
+          [
+            487.36798095703125,
+            437.6319580078125
+          ],
+          [
+            105.12000274658203,
+            437.6319580078125
+          ]
+        ]
+      },
+      {
+        "type": "plain_text",
+        "text": "Unpaved\nPaved\nUnpaved\nPaved\nUnpaved\nPaved\nUnpeved\nPaved",
+        "confidence": 1.0,
+        "bbox": [
+          [
+            173.8800048828125,
+            437.6174621582031
+          ],
+          [
+            488.56500244140625,
+            437.6174621582031
+          ],
+          [
+            488.56500244140625,
+            449.0024719238281
+          ],
+          [
+            173.8800048828125,
+            449.0024719238281
+          ]
+        ]
+      },
+      {
+        "type": "plain_text",
+        "text": "1\nAkola\n910.m\n1,090. m\n680.00\n820.00\n1,050.m , 7,2fi.6\n790.00\n9s0.@",
+        "confidence": 1.0,
+        "bbox": [
+          [
+            114.12000274658203,
+            445.0199890136719
+          ],
+          [
+            505.26751708984375,
+            445.0199890136719
+          ],
+          [
+            505.26751708984375,
+            462.5879821777344
+          ],
+          [
+            114.12000274658203,
+            462.5879821777344
+          ]
+        ]
+      },
+      {
+        "type": "plain_text",
+        "text": "2\nHirasar\n5m.00\n380.m\n450.00\n580.m\n700.00\n440.00\n530.00",
+        "confidence": 1.0,
+        "bbox": [
+          [
+            114.12000274658203,
+            461.1999816894531
+          ],
+          [
+            504.8860168457031,
+            461.1999816894531
+          ],
+          [
+            504.8860168457031,
+            472.6129455566406
+          ],
+          [
+            114.12000274658203,
+            472.6129455566406
+          ]
+        ]
+      },
+      {
+        "type": "plain_text",
+        "text": "3\nBagdogra\n1,170.m\n1,400. m\n880.00\n1,050.00\n1,350.m\n1,620.00\n1,010.00\n7,220.fi\n4\nPort Blair\n1,0@.m\n1,2m.m\n7s0.00\n900.00.\n1,150.m\n1,380.00\n860.00\n1,040.00",
+        "confidence": 1.0,
+        "bbox": [
+          [
+            113.76000213623047,
+            471.46746826171875
+          ],
+          [
+            505.24005126953125,
+            471.46746826171875
+          ],
+          [
+            505.24005126953125,
+            496.3729553222656
+          ],
+          [
+            113.76000213623047,
+            496.3729553222656
+          ]
+        ]
+      },
+      {
+        "type": "plain_text",
+        "text": "(Etri{ Er{ qu T{ Fd- 110m3 6trn:011-24632950,\nSaftlarjurUAirpott, l.hy0€lhl-tlfilO3 \nPhone : 011-24ff12950",
+        "confidence": 1.0,
+        "bbox": [
+          [
+            195.83999633789062,
+            766.5599975585938
+          ],
+          [
+            560.9879760742188,
+            766.5599975585938
+          ],
+          [
+            560.9879760742188,
+            812.1419677734375
+          ],
+          [
+            195.83999633789062,
+            812.1419677734375
+          ]
+        ]
+      },
+      {
+        "type": "plain_text",
+        "text": "tl-",
+        "confidence": 1.0,
+        "bbox": [
+          [
+            166.67999267578125,
+            29.249975204467773
+          ],
+          [
+            181.6739959716797,
+            29.249975204467773
+          ],
+          [
+            181.6739959716797,
+            53.98197555541992
+          ],
+          [
+            166.67999267578125,
+            53.98197555541992
+          ]
+        ]
+      },
+      {
+        "type": "plain_text",
+        "text": "Sub:- Revision of License Fee/Lease Rental effective from 01.4.2022 of leftout\nairDorts as requested. bv concerned Reoions.",
+        "confidence": 1.0,
+        "bbox": [
+          [
+            97.91999816894531,
+            186.54000854492188
+          ],
+          [
+            505.2120056152344,
+            186.54000854492188
+          ],
+          [
+            505.2120056152344,
+            217.99850463867188
+          ],
+          [
+            97.91999816894531,
+            217.99850463867188
+          ]
+        ]
+      },
+      {
+        "type": "plain_text",
+        "text": "Sir,",
+        "confidence": 1.0,
+        "bbox": [
+          [
+            97.91999816894531,
+            223.969970703125
+          ],
+          [
+            112.91999816894531,
+            223.969970703125
+          ],
+          [
+            112.91999816894531,
+            237.70997619628906
+          ],
+          [
+            97.91999816894531,
+            237.70997619628906
+          ]
+        ]
+      },
+      {
+        "type": "plain_text",
+        "text": "600.00",
+        "confidence": 1.0,
+        "bbox": [
+          [
+            224.63999938964844,
+            462.2749938964844
+          ],
+          [
+            246.04598999023438,
+            462.2749938964844
+          ],
+          [
+            246.04598999023438,
+            471.8929748535156
+          ],
+          [
+            224.63999938964844,
+            471.8929748535156
+          ]
+        ]
+      },
+      {
+        "type": "plain_text",
+        "text": "rft tlift r+t\nRdiYGandhl Bhsmn",
+        "confidence": 1.0,
+        "bbox": [
+          [
+            29.8799991607666,
+            767.294921875
+          ],
+          [
+            130.2239990234375,
+            767.294921875
+          ],
+          [
+            130.2239990234375,
+            812.928955078125
+          ],
+          [
+            29.8799991607666,
+            812.928955078125
+          ]
+        ]
+      }
+    ]
+  }
+]

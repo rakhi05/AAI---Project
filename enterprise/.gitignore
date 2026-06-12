@@ -1,0 +1,15 @@
+# Local environment variables
+.env
+
+# Node.js dependencies
+node_modules/
+
+# Local data directories
+data/
+
+# Temporary directories
+temp_repo/
+
+# OS metadata
+.DS_Store
+Thumbs.db

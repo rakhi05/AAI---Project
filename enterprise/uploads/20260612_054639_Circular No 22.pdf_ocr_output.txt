@@ -1,0 +1,1996 @@
+=== OCR EXTRACTION LOGS ===
+File: 20260612_054639_Circular No 22.pdf
+Total Pages: 14
+
+--- Page 1 ---
+[Block #1] Type: Text, Confidence: 0.95
+Text:
+AIRPORTS AUTHORITY OF INDIA
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+Regiona
+
+[Block #3] Type: Text, Confidence: 0.93
+Text:
+Executive Director(s),
+
+[Block #4] Type: Text, Confidence: 0.75
+Text:
+Airport Director(s
+
+[Block #5] Type: Text, Confidence: 0.99
+Text:
+SRIRINRIERINER
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+Chennai
+
+[Block #7] Type: Text, Confidence: 0.79
+Text:
+AirportINSCBI Airport,
+
+[Block #8] Type: Text, Confidence: 0.55
+Text:
+ChennailMumbailDelhiikolkatalGuwahati
+
+[Block #9] Type: Text, Confidence: 0.85
+Text:
+ChennailKolkata
+
+[Block #10] Type: Text, Confidence: 0.66
+Text:
+Land Management Dte: Circular
+
+[Block #11] Type: Text, Confidence: 0.98
+Text:
+Sub:
+
+[Block #12] Type: Text, Confidence: 0.52
+Text:
+Revision of License FeelLease Rental effective from 01.4.2022 and Related Policies
+
+[Block #13] Type: Text, Confidence: 0.97
+Text:
+Worms
+
+[Block #14] Type: Text, Confidence: 0.53
+Text:
+This is further to CHQ letter No. AV.21012/58/2016-LM440-677 dated 04.12.2017 and
+
+[Block #15] Type: Text, Confidence: 0.70
+Text:
+Land Dte
+
+[Block #16] Type: Text, Confidence: 0.57
+Text:
+Circular No:
+
+[Block #17] Type: Text, Confidence: 1.00
+Text:
+issued
+
+[Block #18] Type: Text, Confidence: 0.67
+Text:
+vide
+
+[Block #19] Type: Text, Confidence: 1.00
+Text:
+communication
+
+[Block #20] Type: Text, Confidence: 0.77
+Text:
+20.3.2020 regarding applicability of Licence FeelLease Rental in respect of AAI AirportsIAAI land:
+
+[Block #21] Type: Text, Confidence: 0.75
+Text:
+The revision of Land RentallLicense Fee was due from 01.04.2022.
+
+[Block #22] Type: Text, Confidence: 0.66
+Text:
+meeling held o 13.05.2022 approved the revision of Licence Feellease Rental effective from
+
+[Block #23] Type: Text, Confidence: 0.68
+Text:
+01,04.2022 as well as related PoliciesINorms, wich are given as hereunder:
+
+[Block #24] Type: Text, Confidence: 0.79
+Text:
+A. Land Rentals
+
+[Block #25] Type: Text, Confidence: 0.78
+Text:
+The revised Iand rental rates, as applicable for
+
+[Block #26] Type: Text, Confidence: 0.91
+Text:
+period of 03
+
+[Block #27] Type: Text, Confidence: 0.83
+Text:
+03 years from 01.04.2022
+
+[Block #28] Type: Text, Confidence: 0.81
+Text:
+The rental rate for land leased in operational area shall continue to be 75% of the normal
+
+[Block #29] Type: Text, Confidence: 0.99
+Text:
+rates
+
+[Block #30] Type: Text, Confidence: 0.58
+Text:
+Paved land rate shall continue to be 20% higher Ihan the normal rental rale at respective
+
+[Block #31] Type: Text, Confidence: 1.00
+Text:
+airports
+
+[Block #32] Type: Text, Confidence: 0.86
+Text:
+Hangar Rentals:
+
+[Block #33] Type: Text, Confidence: 0.65
+Text:
+The rental rate for the built-up hangar space and Annexe buildings etc. for the period of
+
+[Block #34] Type: Text, Confidence: 1.00
+Text:
+03+03 years
+
+[Block #35] Type: Text, Confidence: 0.59
+Text:
+from 01.04.2022 to 31.03.2025 and from 01.04.2025 t0 31.03.2028 are
+
+[Block #36] Type: Text, Confidence: 0.57
+Text:
+attached at Annexure-F to J.
+
+[Block #37] Type: Text, Confidence: 0.92
+Text:
+Other terms:
+
+[Block #38] Type: Text, Confidence: 1.00
+Text:
+The
+
+[Block #39] Type: Text, Confidence: 1.00
+Text:
+discount
+
+[Block #40] Type: Text, Confidence: 0.95
+Text:
+concession)
+
+[Block #41] Type: Text, Confidence: 1.00
+Text:
+space
+
+[Block #42] Type: Text, Confidence: 0.99
+Text:
+rental
+
+[Block #43] Type: Text, Confidence: 1.00
+Text:
+for
+
+[Block #44] Type: Text, Confidence: 1.00
+Text:
+allotment
+
+[Block #45] Type: Text, Confidence: 0.54
+Text:
+closedlabandoned airports (e g: Begumpet
+
+[Block #46] Type: Text, Confidence: 0.56
+Text:
+Hyderabad, HAL Bangalore, old
+
+[Block #47] Type: Text, Confidence: 0.81
+Text:
+Terminal Chandigarh Airport or ay other such airport in future) earlier granted
+
+[Block #48] Type: Text, Confidence: 0.67
+Text:
+vide CHQ, Circular dated 26.09.2018 stand discontinued from 01.04.2022 &d
+
+[Block #49] Type: Text, Confidence: 0.54
+Text:
+these cases are to be dealt on merits as per approval of the Competent Authonity:
+
+[Block #50] Type: Text, Confidence: 1.00
+Text:
+24632950
+
+[Block #51] Type: Text, Confidence: 1.00
+Text:
+Phone
+
+[Block #52] Type: Text, Confidence: 0.84
+Text:
+24632950
+
+[Block #53] Type: Text, Confidence: 0.55
+Text:
+Rajiv Gandhi Bhawan
+
+[Block #54] Type: Text, Confidence: 0.62
+Text:
+Saldarjung Airport; New Delhi-110003
+
+[Block #55] Type: Text, Confidence: 0.69
+Text:
+No:
+
+
+--- Page 2 ---
+[Block #1] Type: Text, Confidence: 0.76
+Text:
+The above rental rates ad escalations shall not be applicable on those leases or
+
+[Block #2] Type: Text, Confidence: 0.86
+Text:
+licenses which are allotted through the tendering process or with specific approval
+
+[Block #3] Type: Text, Confidence: 0.72
+Text:
+Board or Competent Authority. Those contracts shall continue t0 be governed
+
+[Block #4] Type: Text, Confidence: 0.99
+Text:
+a3 per such
+
+[Block #5] Type: Text, Confidence: 0.66
+Text:
+specific agreementlUmbrella Agreements terms drd cridiliuns
+
+[Block #6] Type: Text, Confidence: 0.69
+Text:
+The land allotted to Central Govt Departments, State Govt Departments, Regulatory
+
+[Block #7] Type: Text, Confidence: 0.52
+Text:
+Statutory Agencies; (i.e. wholly owned by Central Govt /State Govt) for performing
+
+[Block #8] Type: Text, Confidence: 0.70
+Text:
+normal license fee Iland rental. This concession will not apply in favour of the Public
+
+[Block #9] Type: Text, Confidence: 0.57
+Text:
+Sector Undertakings of Central /State Govt working on commercial
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+basis and
+
+[Block #11] Type: Text, Confidence: 0.98
+Text:
+MET
+
+[Block #12] Type: Text, Confidence: 0.88
+Text:
+Dept: whose terms are being governed as per MoU executed
+
+[Block #13] Type: Text, Confidence: 0.70
+Text:
+The Security Deposit of value equal to twelve months licensellease fee in the form
+
+[Block #14] Type: Text, Confidence: 0.60
+Text:
+of Bank Guarantcc/FDRI Deposita ctc. shall be required to be maintained Ideposited
+
+[Block #15] Type: Text, Confidence: 0.72
+Text:
+by the agency on the revised license fee as applicable. BG shall be valid for
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+period
+
+[Block #17] Type: Text, Confidence: 0.89
+Text:
+of six months from the expiry of the license Ilease
+
+[Block #18] Type: Text, Confidence: 0.76
+Text:
+INTEREST RATE - The penal Interest Rate for delayed payment on renewal
+
+[Block #19] Type: Text, Confidence: 1.00
+Text:
+fresh
+
+[Block #20] Type: Text, Confidence: 0.75
+Text:
+allotment shall be @12% per annum (simple interest) instead of earlier 18% p.a
+
+[Block #21] Type: Text, Confidence: 0.69
+Text:
+However; where AAI Board has already approved penal interest lower than 12% p.a
+
+[Block #22] Type: Text, Confidence: 0.71
+Text:
+cases, the same shall continue:
+
+[Block #23] Type: Text, Confidence: 0.81
+Text:
+The revised rates are also applicable on Carved out IAAI land at JVIPPP Airports
+
+[Block #24] Type: Text, Confidence: 0.52
+Text:
+(i.e. land not being demised t0 the JVIPPP operators).
+
+[Block #25] Type: Text, Confidence: 0.62
+Text:
+VIL
+
+[Block #26] Type: Text, Confidence: 0.78
+Text:
+In the eventuality of AAI formulating ay specific policy ad decides separate
+
+[Block #27] Type: Text, Confidence: 0.77
+Text:
+different rental rates for any specific airports Ipurposes Iservices, the same shall be
+
+[Block #28] Type: Text, Confidence: 0.78
+Text:
+applicable irrespective of the above decision.
+
+[Block #29] Type: Text, Confidence: 0.57
+Text:
+In case any agency opted Iproposed t0 AAI for surrendering the land
+
+[Block #30] Type: Text, Confidence: 0.99
+Text:
+IHangar IBuilt
+
+[Block #31] Type: Text, Confidence: 0.63
+Text:
+up space etc: pending settlement of disputes loutstanding dues, the agency may be
+
+[Block #32] Type: Text, Confidence: 0.65
+Text:
+allowed t0 surrender subject to the condition Ihat AAI will continue to take actions
+
+[Block #33] Type: Text, Confidence: 0.68
+Text:
+appropriate for recovery of dues in order to utilize the said land Ihangar Ibuilt up
+
+[Block #34] Type: Text, Confidence: 0.60
+Text:
+space for allotment to other agency for generating revenue. Further, any pipeline or
+
+[Block #35] Type: Text, Confidence: 0.73
+Text:
+other structure which are surrendered or abandoned, may be removed by AAI and
+
+[Block #36] Type: Text, Confidence: 0.85
+Text:
+the cost of such removals will be recovered from
+
+[Block #37] Type: Text, Confidence: 0.98
+Text:
+essee Ilicensee_
+
+[Block #38] Type: Text, Confidence: 0.70
+Text:
+The followng other normslparameters as already conveyed vide CHQ Circular No.17
+
+[Block #39] Type: Text, Confidence: 0.52
+Text:
+dated '2U.3.2U2U, stated above, shall continue I0 be followed;
+
+[Block #40] Type: Text, Confidence: 0.76
+Text:
+raising land bills on monthly basis shall be discontinued.
+
+
+--- Page 3 ---
+[Block #1] Type: Text, Confidence: 0.55
+Text:
+The bills in respect of built hangar Ispace shall continue to be raised on monthly
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+basis
+
+[Block #3] Type: Text, Confidence: 0.96
+Text:
+In case the period of allotment
+
+[Block #4] Type: Text, Confidence: 0.59
+Text:
+Agreement is less than one year; the land rental
+
+[Block #5] Type: Text, Confidence: 0.73
+Text:
+charges are to be calculated on pro-rata basis without further rounding off. However,
+
+[Block #6] Type: Text, Confidence: 0.54
+Text:
+the final amount of the bill is to be rounded off to tne nearest Rs. 10/-,
+
+[Block #7] Type: Text, Confidence: 0.58
+Text:
+Wherever, the land has been allotted to various agencies, the outer boundaries of
+
+[Block #8] Type: Text, Confidence: 0.67
+Text:
+the land allotted shall be the criteria for billing:
+
+[Block #9] Type: Text, Confidence: 0.65
+Text:
+As regards, built up area allotted (per
+
+[Block #10] Type: Text, Confidence: 0.67
+Text:
+account for the purposes of the billing
+
+[Block #11] Type: Text, Confidence: 0.66
+Text:
+The Annual Physical Audit of the leased or licensed Iand lareas shall be carried out
+
+[Block #12] Type: Text, Confidence: 0.86
+Text:
+on these parameters:
+
+[Block #13] Type: Text, Confidence: 0.56
+Text:
+ensure the compliance thereof,
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+Encl
+
+[Block #15] Type: Text, Confidence: 0.78
+Text:
+Annexure-A t0 J (11 pages)
+
+[Block #16] Type: Text, Confidence: 0.59
+Text:
+(Anil Gupla)
+
+[Block #17] Type: Text, Confidence: 0.82
+Text:
+Executive Director
+
+[Block #18] Type: Text, Confidence: 0.89
+Text:
+(Land Management)
+
+[Block #19] Type: Text, Confidence: 0.96
+Text:
+ED(Finance)
+
+[Block #20] Type: Text, Confidence: 0.64
+Text:
+ED(Finance)-Interal Audit,
+
+[Block #21] Type: Text, Confidence: 1.00
+Text:
+ED
+
+[Block #22] Type: Text, Confidence: 1.00
+Text:
+Commercial)
+
+[Block #23] Type: Text, Confidence: 0.69
+Text:
+ED(Engg)-NRWRISRIERINER
+
+[Block #24] Type: Text, Confidence: 0.85
+Text:
+ED(OPS)
+
+[Block #25] Type: Text, Confidence: 0.99
+Text:
+PS to Member
+
+[Block #26] Type: Text, Confidence: 0.92
+Text:
+PS to Member (Plg:
+
+[Block #27] Type: Text, Confidence: 0.86
+Text:
+PS to Member (Finance)
+
+[Block #28] Type: Text, Confidence: 0.89
+Text:
+10. PS to Member (ANS)
+
+[Block #29] Type: Text, Confidence: 0.82
+Text:
+11.PS to CVO
+
+[Block #30] Type: Text, Confidence: 0.72
+Text:
+12 GmT)- wth
+
+[Block #31] Type: Text, Confidence: 0.75
+Text:
+request t0 upload the same on AAl website
+
+[Block #32] Type: Text, Confidence: 0.82
+Text:
+14. Copy to file no AV.21012/58/2016-LM/440-677
+
+[Block #33] Type: Text, Confidence: 0.99
+Text:
+Please
+
+[Block #34] Type: Text, Confidence: 1.00
+Text:
+Copy
+
+[Block #35] Type: Text, Confidence: 0.66
+Text:
+Rev-
+
+
+--- Page 4 ---
+[Block #1] Type: Text, Confidence: 0.87
+Text:
+8
+
+[Block #2] Type: Text, Confidence: 0.84
+Text:
+8
+
+[Block #3] Type: Text, Confidence: 0.69
+Text:
+]
+
+[Block #4] Type: Text, Confidence: 0.65
+Text:
+1
+
+[Block #5] Type: Text, Confidence: 0.55
+Text:
+8
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+2
+
+[Block #7] Type: Text, Confidence: 0.99
+Text:
+3
+
+[Block #8] Type: Text, Confidence: 0.77
+Text:
+]
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+8
+
+[Block #10] Type: Text, Confidence: 0.98
+Text:
+8/8
+
+[Block #11] Type: Text, Confidence: 0.77
+Text:
+3
+
+[Block #12] Type: Text, Confidence: 0.50
+Text:
+el8
+
+[Block #13] Type: Text, Confidence: 0.60
+Text:
+J
+
+[Block #14] Type: Text, Confidence: 0.97
+Text:
+9
+
+[Block #15] Type: Text, Confidence: 0.53
+Text:
+1
+
+[Block #16] Type: Text, Confidence: 0.58
+Text:
+L
+
+[Block #17] Type: Text, Confidence: 0.66
+Text:
+1
+
+[Block #18] Type: Text, Confidence: 0.62
+Text:
+1
+
+[Block #19] Type: Table, Confidence: 1.00
+Bounding Box: [193.0, 117.0, 721.0, 966.0]
+Table Content: [Empty or not parsed]
+
+
+--- Page 5 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+8
+
+[Block #2] Type: Text, Confidence: 0.67
+Text:
+1
+
+[Block #3] Type: Text, Confidence: 0.74
+Text:
+1
+
+[Block #4] Type: Text, Confidence: 0.61
+Text:
+1
+
+[Block #5] Type: Text, Confidence: 0.65
+Text:
+0
+
+[Block #6] Type: Text, Confidence: 0.83
+Text:
+4
+
+[Block #7] Type: Text, Confidence: 0.84
+Text:
+L
+
+[Block #8] Type: Text, Confidence: 0.91
+Text:
+8
+
+[Block #9] Type: Text, Confidence: 0.79
+Text:
+88
+
+[Block #10] Type: Text, Confidence: 0.67
+Text:
+1
+
+[Block #11] Type: Text, Confidence: 0.57
+Text:
+8
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+8
+
+[Block #13] Type: Text, Confidence: 0.55
+Text:
+8
+
+[Block #14] Type: Text, Confidence: 0.69
+Text:
+U
+
+[Block #15] Type: Text, Confidence: 0.87
+Text:
+1
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+3
+
+[Block #17] Type: Text, Confidence: 1.00
+Text:
+9
+
+[Block #18] Type: Text, Confidence: 0.69
+Text:
+1
+
+[Block #19] Type: Text, Confidence: 0.99
+Text:
+8
+
+[Block #20] Type: Text, Confidence: 0.58
+Text:
+L
+
+[Block #21] Type: Table, Confidence: 1.00
+Bounding Box: [231.0, 115.0, 690.0, 988.0]
+Table Content: [Empty or not parsed]
+
+
+--- Page 6 ---
+[Block #1] Type: Text, Confidence: 0.75
+Text:
+8
+
+[Block #2] Type: Text, Confidence: 0.50
+Text:
+]
+
+[Block #3] Type: Text, Confidence: 0.71
+Text:
+1
+
+[Block #4] Type: Text, Confidence: 0.83
+Text:
+8
+
+[Block #5] Type: Text, Confidence: 0.61
+Text:
+88
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+8
+
+[Block #7] Type: Text, Confidence: 0.87
+Text:
+8
+
+[Block #8] Type: Text, Confidence: 0.90
+Text:
+8
+
+[Block #9] Type: Text, Confidence: 0.54
+Text:
+88
+
+[Block #10] Type: Text, Confidence: 0.53
+Text:
+8
+
+[Block #11] Type: Text, Confidence: 0.75
+Text:
+1
+
+[Block #12] Type: Text, Confidence: 0.89
+Text:
+9
+
+[Block #13] Type: Text, Confidence: 0.58
+Text:
+9
+
+[Block #14] Type: Text, Confidence: 0.80
+Text:
+1
+
+[Block #15] Type: Text, Confidence: 0.68
+Text:
+9
+
+[Block #16] Type: Text, Confidence: 0.59
+Text:
+Hu
+
+[Block #17] Type: Text, Confidence: 0.80
+Text:
+8
+
+[Block #18] Type: Text, Confidence: 0.58
+Text:
+J
+
+[Block #19] Type: Text, Confidence: 0.99
+Text:
+9
+
+[Block #20] Type: Text, Confidence: 0.55
+Text:
+1
+
+[Block #21] Type: Table, Confidence: 1.00
+Bounding Box: [186.0, 142.0, 714.0, 955.0]
+Table Content: [Empty or not parsed]
+
+
+--- Page 7 ---
+[Block #1] Type: Text, Confidence: 0.87
+Text:
+318
+
+[Block #2] Type: Text, Confidence: 0.79
+Text:
+3
+
+[Block #3] Type: Text, Confidence: 0.95
+Text:
+8
+
+[Block #4] Type: Text, Confidence: 0.57
+Text:
+1
+
+[Block #5] Type: Text, Confidence: 0.54
+Text:
+8
+
+[Block #6] Type: Text, Confidence: 0.84
+Text:
+]
+
+[Block #7] Type: Text, Confidence: 0.84
+Text:
+8/8
+
+[Block #8] Type: Text, Confidence: 0.52
+Text:
+9
+
+[Block #9] Type: Text, Confidence: 0.92
+Text:
+1
+
+[Block #10] Type: Text, Confidence: 0.83
+Text:
+3
+
+[Block #11] Type: Text, Confidence: 0.77
+Text:
+{
+
+[Block #12] Type: Text, Confidence: 0.91
+Text:
+9
+
+[Block #13] Type: Table, Confidence: 0.96
+Bounding Box: [196.0, 137.0, 418.0, 953.0]
+Table Content: [Empty or not parsed]
+
+
+--- Page 8 ---
+[Block #1] Type: Text, Confidence: 0.81
+Text:
+1
+
+[Block #2] Type: Text, Confidence: 0.65
+Text:
+5
+
+[Block #3] Type: Text, Confidence: 0.99
+Text:
+1
+
+[Block #4] Type: Text, Confidence: 0.55
+Text:
+1
+
+[Block #5] Type: Text, Confidence: 0.84
+Text:
+9
+
+[Block #6] Type: Text, Confidence: 0.69
+Text:
+1
+
+[Block #7] Type: Text, Confidence: 0.99
+Text:
+8
+
+[Block #8] Type: Text, Confidence: 0.98
+Text:
+9
+
+[Block #9] Type: Text, Confidence: 0.72
+Text:
+1
+
+[Block #10] Type: Table, Confidence: 1.00
+Bounding Box: [278.0, 113.0, 514.0, 987.0]
+Table Content: [Empty or not parsed]
+
+
+--- Page 9 ---
+[Block #1] Type: Text, Confidence: 0.52
+Text:
+1
+
+[Block #2] Type: Text, Confidence: 0.91
+Text:
+8
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+8
+
+[Block #4] Type: Text, Confidence: 0.89
+Text:
+1
+
+[Block #5] Type: Text, Confidence: 0.76
+Text:
+8/8
+
+[Block #6] Type: Text, Confidence: 0.87
+Text:
+€
+
+[Block #7] Type: Text, Confidence: 0.80
+Text:
+4
+
+[Block #8] Type: Text, Confidence: 0.65
+Text:
+3/8/8
+
+[Block #9] Type: Text, Confidence: 0.72
+Text:
+88
+
+[Block #10] Type: Text, Confidence: 0.82
+Text:
+8/8
+
+[Block #11] Type: Text, Confidence: 0.58
+Text:
+813
+
+[Block #12] Type: Text, Confidence: 0.70
+Text:
+]
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+8
+
+[Block #14] Type: Text, Confidence: 0.84
+Text:
+9
+
+[Block #15] Type: Text, Confidence: 0.92
+Text:
+1
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+9
+
+[Block #17] Type: Text, Confidence: 0.73
+Text:
+1
+
+[Block #18] Type: Table, Confidence: 1.00
+Bounding Box: [192.0, 136.0, 559.0, 949.0]
+Table Content: [Empty or not parsed]
+
+
+--- Page 10 ---
+[Block #1] Type: Text, Confidence: 0.92
+Text:
+HANGAR AND ANNEXE BUILDING LICENCE FEE CHARTS (in Rs: PSMPM)
+
+[Block #2] Type: Text, Confidence: 0.98
+Text:
+Southern Region[Chennai
+
+[Block #3] Type: Text, Confidence: 0.98
+Text:
+Annexure
+
+[Block #4] Type: Text, Confidence: 0.64
+Text:
+Annexe Bldg License Feg
+
+[Block #5] Type: Text, Confidence: 0.62
+Text:
+Hangar
+
+[Block #6] Type: Text, Confidence: 0.77
+Text:
+Annexe
+
+[Block #7] Type: Text, Confidence: 0.54
+Text:
+License Fee
+
+[Block #8] Type: Text, Confidence: 0.50
+Text:
+S.NO
+
+[Block #9] Type: Text, Confidence: 0.85
+Text:
+(Per Sqm Per Month
+
+[Block #10] Type: Text, Confidence: 0.97
+Text:
+Per Month
+
+[Block #11] Type: Text, Confidence: 0.75
+Text:
+01.04.22 t0 31.03.25
+
+[Block #12] Type: Text, Confidence: 0.56
+Text:
+01.04.25 t0 31.03.28
+
+[Block #13] Type: Text, Confidence: 0.52
+Text:
+Natti
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+540
+
+[Block #15] Type: Text, Confidence: 0.99
+Text:
+620
+
+[Block #16] Type: Text, Confidence: 0.87
+Text:
+Banglorg
+
+[Block #17] Type: Text, Confidence: 1.00
+Text:
+540
+
+[Block #18] Type: Text, Confidence: 1.00
+Text:
+620
+
+[Block #19] Type: Text, Confidence: 0.99
+Text:
+Belgaum
+
+[Block #20] Type: Text, Confidence: 0.98
+Text:
+770
+
+[Block #21] Type: Text, Confidence: 0.87
+Text:
+Calicut
+
+[Block #22] Type: Text, Confidence: 1.00
+Text:
+1370
+
+[Block #23] Type: Text, Confidence: 1.00
+Text:
+Chenna
+
+[Block #24] Type: Text, Confidence: 1.00
+Text:
+610
+
+[Block #25] Type: Text, Confidence: 0.96
+Text:
+1850
+
+[Block #26] Type: Text, Confidence: 0.95
+Text:
+Coimbatore
+
+[Block #27] Type: Text, Confidence: 0.58
+Text:
+490
+
+[Block #28] Type: Text, Confidence: 1.00
+Text:
+Donakonda
+
+[Block #29] Type: Text, Confidence: 1.00
+Text:
+Gulbarga
+
+[Block #30] Type: Text, Confidence: 0.78
+Text:
+Hubli
+
+[Block #31] Type: Text, Confidence: 0.78
+Text:
+Kadarabad
+
+[Block #32] Type: Text, Confidence: 1.00
+Text:
+Madurai
+
+[Block #33] Type: Text, Confidence: 0.70
+Text:
+Manglore
+
+[Block #34] Type: Text, Confidence: 0.92
+Text:
+670
+
+[Block #35] Type: Text, Confidence: 1.00
+Text:
+Msore
+
+[Block #36] Type: Text, Confidence: 1.00
+Text:
+670
+
+[Block #37] Type: Text, Confidence: 0.98
+Text:
+Nadirgul
+
+[Block #38] Type: Text, Confidence: 0.54
+Text:
+3
+
+[Block #39] Type: Text, Confidence: 1.00
+Text:
+Salem
+
+[Block #40] Type: Text, Confidence: 0.99
+Text:
+E
+
+[Block #41] Type: Text, Confidence: 0.85
+Text:
+Trivandrum
+
+[Block #42] Type: Text, Confidence: 0.93
+Text:
+Tuticorin
+
+[Block #43] Type: Text, Confidence: 0.99
+Text:
+Vellore
+
+[Block #44] Type: Text, Confidence: 0.61
+Text:
+Vijakwada
+
+[Block #45] Type: Text, Confidence: 1.00
+Text:
+670
+
+[Block #46] Type: Text, Confidence: 0.86
+Text:
+2
+
+[Block #47] Type: Text, Confidence: 0.97
+Text:
+Vishakhpatnam
+
+[Block #48] Type: Text, Confidence: 1.00
+Text:
+670
+
+[Block #49] Type: Text, Confidence: 1.00
+Text:
+Warrangal
+
+[Block #50] Type: Text, Confidence: 1.00
+Text:
+490
+
+[Block #51] Type: Table, Confidence: 1.00
+Bounding Box: [133.0, 177.0, 686.0, 659.0]
+Table Content: [Empty or not parsed]
+
+
+--- Page 11 ---
+[Block #1] Type: Text, Confidence: 0.75
+Text:
+HANGAR AND ANNEXE BUILDING LICENCE FEE CHARTS (in Rs. PSMPM)
+
+[Block #2] Type: Text, Confidence: 0.79
+Text:
+Western Region
+
+[Block #3] Type: Text, Confidence: 0.74
+Text:
+Annexure G
+
+[Block #4] Type: Text, Confidence: 0.80
+Text:
+Hangar
+
+[Block #5] Type: Text, Confidence: 0.53
+Text:
+Blde.License
+
+[Block #6] Type: Text, Confidence: 0.69
+Text:
+Hangar
+
+[Block #7] Type: Text, Confidence: 0.95
+Text:
+Annexe BldgLicense Fee
+
+[Block #8] Type: Text, Confidence: 0.96
+Text:
+SNO
+
+[Block #9] Type: Text, Confidence: 0.97
+Text:
+Airport
+
+[Block #10] Type: Text, Confidence: 0.63
+Text:
+Sqm Per Monthl
+
+[Block #11] Type: Text, Confidence: 0.55
+Text:
+01.04.25 t0 31.03.28
+
+[Block #12] Type: Text, Confidence: 0.98
+Text:
+Ahmedabad
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+1190
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+1370
+
+[Block #15] Type: Text, Confidence: 0.99
+Text:
+Akola
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+490
+
+[Block #17] Type: Text, Confidence: 0.97
+Text:
+Aurangabad
+
+[Block #18] Type: Text, Confidence: 0.97
+Text:
+Bhopal
+
+[Block #19] Type: Text, Confidence: 1.00
+Text:
+190
+
+[Block #20] Type: Text, Confidence: 0.97
+Text:
+1370
+
+[Block #21] Type: Text, Confidence: 1.00
+Text:
+620
+
+[Block #22] Type: Text, Confidence: 1.00
+Text:
+190
+
+[Block #23] Type: Text, Confidence: 0.93
+Text:
+Gondia
+
+[Block #24] Type: Text, Confidence: 0.63
+Text:
+Indore
+
+[Block #25] Type: Text, Confidence: 0.99
+Text:
+620
+
+[Block #26] Type: Text, Confidence: 0.96
+Text:
+Jalgoan
+
+[Block #27] Type: Text, Confidence: 0.80
+Text:
+Jamnagar
+
+[Block #28] Type: Text, Confidence: 1.00
+Text:
+540
+
+[Block #29] Type: Text, Confidence: 1.00
+Text:
+620
+
+[Block #30] Type: Text, Confidence: 0.67
+Text:
+1190
+
+[Block #31] Type: Text, Confidence: 1.00
+Text:
+540
+
+[Block #32] Type: Text, Confidence: 1.00
+Text:
+Porbander
+
+[Block #33] Type: Text, Confidence: 1.00
+Text:
+540
+
+[Block #34] Type: Text, Confidence: 0.88
+Text:
+Pune
+
+[Block #35] Type: Text, Confidence: 1.00
+Text:
+190
+
+[Block #36] Type: Text, Confidence: 1.00
+Text:
+670
+
+[Block #37] Type: Text, Confidence: 0.98
+Text:
+Solapur
+
+[Block #38] Type: Text, Confidence: 0.66
+Text:
+Vadodara
+
+[Block #39] Type: Text, Confidence: 1.00
+Text:
+670
+
+[Block #40] Type: Table, Confidence: 1.00
+Bounding Box: [135.0, 173.0, 692.0, 623.0]
+Table Content: [Empty or not parsed]
+
+
+--- Page 12 ---
+[Block #1] Type: Text, Confidence: 0.92
+Text:
+HANGAR AND ANNEXE BUILDING LICENCE FEE CHARTS (in Rs. PSMPM)
+
+[Block #2] Type: Text, Confidence: 0.75
+Text:
+Northern Region
+
+[Block #3] Type: Text, Confidence: 0.98
+Text:
+Annexure H
+
+[Block #4] Type: Text, Confidence: 0.52
+Text:
+Annexe Bldg:License Fee
+
+[Block #5] Type: Text, Confidence: 0.61
+Text:
+Hanbar
+
+[Block #6] Type: Text, Confidence: 0.63
+Text:
+Annexe Bldg: License
+
+[Block #7] Type: Text, Confidence: 0.92
+Text:
+S.NO
+
+[Block #8] Type: Text, Confidence: 0.92
+Text:
+Airport
+
+[Block #9] Type: Text, Confidence: 0.94
+Text:
+01.04.22 t0 31.03.25
+
+[Block #10] Type: Text, Confidence: 0.85
+Text:
+01.04.25 t0 31.03.28
+
+[Block #11] Type: Text, Confidence: 0.87
+Text:
+540
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+620
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+670
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+770
+
+[Block #15] Type: Text, Confidence: 0.85
+Text:
+Alllahabad
+
+[Block #16] Type: Text, Confidence: 0.99
+Text:
+540
+
+[Block #17] Type: Text, Confidence: 0.99
+Text:
+620
+
+[Block #18] Type: Text, Confidence: 0.69
+Text:
+190
+
+[Block #19] Type: Text, Confidence: 0.98
+Text:
+370
+
+[Block #20] Type: Text, Confidence: 1.00
+Text:
+Bhatinda
+
+[Block #21] Type: Text, Confidence: 1.00
+Text:
+620
+
+[Block #22] Type: Text, Confidence: 0.78
+Text:
+710
+
+[Block #23] Type: Text, Confidence: 0.99
+Text:
+500
+
+[Block #24] Type: Text, Confidence: 1.00
+Text:
+Chandigarh
+
+[Block #25] Type: Text, Confidence: 1.00
+Text:
+670
+
+[Block #26] Type: Text, Confidence: 0.66
+Text:
+770
+
+[Block #27] Type: Text, Confidence: 0.82
+Text:
+snn
+
+[Block #28] Type: Text, Confidence: 1.00
+Text:
+Gorakhpur
+
+[Block #29] Type: Text, Confidence: 1.00
+Text:
+540
+
+[Block #30] Type: Text, Confidence: 0.98
+Text:
+Gwalior
+
+[Block #31] Type: Text, Confidence: 1.00
+Text:
+540
+
+[Block #32] Type: Text, Confidence: 0.99
+Text:
+Hindon
+
+[Block #33] Type: Text, Confidence: 1.00
+Text:
+540
+
+[Block #34] Type: Text, Confidence: 0.99
+Text:
+Jaipur
+
+[Block #35] Type: Text, Confidence: 1.00
+Text:
+1190
+
+[Block #36] Type: Text, Confidence: 0.65
+Text:
+Jaisaimer
+
+[Block #37] Type: Text, Confidence: 1.00
+Text:
+540
+
+[Block #38] Type: Text, Confidence: 0.94
+Text:
+670
+
+[Block #39] Type: Text, Confidence: 0.97
+Text:
+Jodhpur
+
+[Block #40] Type: Text, Confidence: 1.00
+Text:
+540
+
+[Block #41] Type: Text, Confidence: 0.56
+Text:
+Kangra Gagga
+
+[Block #42] Type: Text, Confidence: 1.00
+Text:
+540
+
+[Block #43] Type: Text, Confidence: 1.00
+Text:
+Khajuraho
+
+[Block #44] Type: Text, Confidence: 0.53
+Text:
+520
+
+[Block #45] Type: Text, Confidence: 1.00
+Text:
+Khandwa
+
+[Block #46] Type: Text, Confidence: 0.99
+Text:
+Kishangarh
+
+[Block #47] Type: Text, Confidence: 0.97
+Text:
+500
+
+[Block #48] Type: Text, Confidence: 1.00
+Text:
+580
+
+[Block #49] Type: Text, Confidence: 1.00
+Text:
+Kota
+
+[Block #50] Type: Text, Confidence: 1.00
+Text:
+430
+
+[Block #51] Type: Text, Confidence: 1.00
+Text:
+490
+
+[Block #52] Type: Text, Confidence: 0.96
+Text:
+Kullu Manali
+
+[Block #53] Type: Text, Confidence: 0.81
+Text:
+540
+
+[Block #54] Type: Text, Confidence: 1.00
+Text:
+620
+
+[Block #55] Type: Text, Confidence: 1.00
+Text:
+670
+
+[Block #56] Type: Text, Confidence: 1.00
+Text:
+190
+
+[Block #57] Type: Text, Confidence: 0.98
+Text:
+2
+
+[Block #58] Type: Text, Confidence: 0.99
+Text:
+500
+
+[Block #59] Type: Text, Confidence: 1.00
+Text:
+430
+
+[Block #60] Type: Text, Confidence: 1.00
+Text:
+Pant Nagar
+
+[Block #61] Type: Text, Confidence: 0.57
+Text:
+540
+
+[Block #62] Type: Text, Confidence: 1.00
+Text:
+620
+
+[Block #63] Type: Text, Confidence: 1.00
+Text:
+540
+
+[Block #64] Type: Text, Confidence: 0.96
+Text:
+Safdarjung_
+
+[Block #65] Type: Text, Confidence: 1.00
+Text:
+670
+
+[Block #66] Type: Text, Confidence: 1.00
+Text:
+Satna
+
+[Block #67] Type: Text, Confidence: 1.00
+Text:
+540
+
+[Block #68] Type: Text, Confidence: 0.67
+Text:
+Srinagar
+
+[Block #69] Type: Text, Confidence: 0.84
+Text:
+78
+
+[Block #70] Type: Text, Confidence: 0.80
+Text:
+Udaipur
+
+[Block #71] Type: Text, Confidence: 0.96
+Text:
+670
+
+[Block #72] Type: Text, Confidence: 0.87
+Text:
+1190
+
+[Block #73] Type: Text, Confidence: 1.00
+Text:
+1370
+
+[Block #74] Type: Text, Confidence: 0.97
+Text:
+Fee
+
+[Block #75] Type: Table, Confidence: 1.00
+Bounding Box: [133.0, 179.0, 709.0, 791.0]
+Table Content: [Empty or not parsed]
+
+
+--- Page 13 ---
+[Block #1] Type: Text, Confidence: 0.71
+Text:
+HANGAR AND ANNEXE BUILDING LICENCE FEE CHARTS (in Rs. PSMPM)
+
+[Block #2] Type: Text, Confidence: 0.89
+Text:
+Eastern RegionL Kolkata
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+Annexure
+
+[Block #4] Type: Text, Confidence: 0.55
+Text:
+Hangar_
+
+[Block #5] Type: Text, Confidence: 0.57
+Text:
+Annexe Bldg: License Fee
+
+[Block #6] Type: Text, Confidence: 0.97
+Text:
+Hangar
+
+[Block #7] Type: Text, Confidence: 0.72
+Text:
+Bldg_License Fee
+
+[Block #8] Type: Text, Confidence: 0.52
+Text:
+NO;
+
+[Block #9] Type: Text, Confidence: 0.93
+Text:
+Airport
+
+[Block #10] Type: Text, Confidence: 0.56
+Text:
+Per sqm
+
+[Block #11] Type: Text, Confidence: 0.97
+Text:
+Month)
+
+[Block #12] Type: Text, Confidence: 0.83
+Text:
+Per Sqm Per Month
+
+[Block #13] Type: Text, Confidence: 0.98
+Text:
+670
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+430
+
+[Block #15] Type: Text, Confidence: 0.99
+Text:
+Balurghat
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+Behala
+
+[Block #17] Type: Text, Confidence: 0.70
+Text:
+Bhubaneshwat
+
+[Block #18] Type: Text, Confidence: 1.00
+Text:
+620
+
+[Block #19] Type: Text, Confidence: 0.99
+Text:
+Bilaspur
+
+[Block #20] Type: Text, Confidence: 1.00
+Text:
+430
+
+[Block #21] Type: Text, Confidence: 0.96
+Text:
+Cooch Behar
+
+[Block #22] Type: Text, Confidence: 0.76
+Text:
+430
+
+[Block #23] Type: Text, Confidence: 0.72
+Text:
+Gaua
+
+[Block #24] Type: Text, Confidence: 1.00
+Text:
+670
+
+[Block #25] Type: Text, Confidence: 0.71
+Text:
+530
+
+[Block #26] Type: Text, Confidence: 1.00
+Text:
+Jogabani
+
+[Block #27] Type: Text, Confidence: 0.65
+Text:
+Kolkata (NSCBIJ
+
+[Block #28] Type: Text, Confidence: 0.99
+Text:
+610
+
+[Block #29] Type: Text, Confidence: 1.00
+Text:
+Malda
+
+[Block #30] Type: Text, Confidence: 0.65
+Text:
+Muyonarpur
+
+[Block #31] Type: Text, Confidence: 0.51
+Text:
+500
+
+[Block #32] Type: Text, Confidence: 0.54
+Text:
+PomnBlair
+
+[Block #33] Type: Text, Confidence: 1.00
+Text:
+Ranchi
+
+[Block #34] Type: Text, Confidence: 1.00
+Text:
+620
+
+[Block #35] Type: Text, Confidence: 0.89
+Text:
+710
+
+[Block #36] Type: Text, Confidence: 1.00
+Text:
+430
+
+[Block #37] Type: Table, Confidence: 1.00
+Bounding Box: [126.0, 171.0, 696.0, 514.0]
+Table Content: [Empty or not parsed]
+
+
+--- Page 14 ---
+[Block #1] Type: Text, Confidence: 0.80
+Text:
+HANGAR AND ANNEXE BUILDING LICENCE FEE CHARTS (in Rs. PSMPM)
+
+[Block #2] Type: Text, Confidence: 0.98
+Text:
+North East Region
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+Annexure
+
+[Block #4] Type: Text, Confidence: 0.98
+Text:
+Hangar
+
+[Block #5] Type: Text, Confidence: 0.67
+Text:
+Annexe Bldg: License Fce
+
+[Block #6] Type: Text, Confidence: 0.98
+Text:
+Hangar
+
+[Block #7] Type: Text, Confidence: 0.65
+Text:
+Annexe
+
+[Block #8] Type: Text, Confidence: 0.76
+Text:
+License
+
+[Block #9] Type: Text, Confidence: 0.85
+Text:
+Airport
+
+[Block #10] Type: Text, Confidence: 0.99
+Text:
+Sam Per Month
+
+[Block #11] Type: Text, Confidence: 0.82
+Text:
+01.04.22 t0 31.03.25
+
+[Block #12] Type: Text, Confidence: 0.69
+Text:
+ABartala
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+540
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+620
+
+[Block #15] Type: Text, Confidence: 1.00
+Text:
+430
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+490
+
+[Block #17] Type: Text, Confidence: 1.00
+Text:
+Along
+
+[Block #18] Type: Text, Confidence: 1.00
+Text:
+430
+
+[Block #19] Type: Text, Confidence: 1.00
+Text:
+Barapani
+
+[Block #20] Type: Text, Confidence: 0.81
+Text:
+540
+
+[Block #21] Type: Text, Confidence: 0.94
+Text:
+520
+
+[Block #22] Type: Text, Confidence: 1.00
+Text:
+540
+
+[Block #23] Type: Text, Confidence: 0.99
+Text:
+620
+
+[Block #24] Type: Text, Confidence: 0.64
+Text:
+Dimapur
+
+[Block #25] Type: Text, Confidence: 1.00
+Text:
+540
+
+[Block #26] Type: Text, Confidence: 0.94
+Text:
+620
+
+[Block #27] Type: Text, Confidence: 0.99
+Text:
+Guwahati
+
+[Block #28] Type: Text, Confidence: 1.00
+Text:
+670
+
+[Block #29] Type: Text, Confidence: 0.78
+Text:
+770
+
+[Block #30] Type: Text, Confidence: 0.95
+Text:
+Imphal
+
+[Block #31] Type: Text, Confidence: 1.00
+Text:
+540
+
+[Block #32] Type: Text, Confidence: 1.00
+Text:
+620
+
+[Block #33] Type: Text, Confidence: 0.97
+Text:
+Jorhat
+
+[Block #34] Type: Text, Confidence: 1.00
+Text:
+540
+
+[Block #35] Type: Text, Confidence: 1.00
+Text:
+620
+
+[Block #36] Type: Text, Confidence: 0.64
+Text:
+Kailashahar
+
+[Block #37] Type: Text, Confidence: 0.80
+Text:
+430
+
+[Block #38] Type: Text, Confidence: 0.98
+Text:
+430
+
+[Block #39] Type: Text, Confidence: 1.00
+Text:
+490
+
+[Block #40] Type: Text, Confidence: 0.76
+Text:
+Khowai
+
+[Block #41] Type: Text, Confidence: 0.62
+Text:
+430
+
+[Block #42] Type: Text, Confidence: 0.99
+Text:
+Lilabari
+
+[Block #43] Type: Text, Confidence: 0.99
+Text:
+540
+
+[Block #44] Type: Text, Confidence: 1.00
+Text:
+620
+
+[Block #45] Type: Text, Confidence: 0.65
+Text:
+'90
+
+[Block #46] Type: Text, Confidence: 0.98
+Text:
+Silchar
+
+[Block #47] Type: Text, Confidence: 1.00
+Text:
+620
+
+[Block #48] Type: Text, Confidence: 0.70
+Text:
+540
+
+[Block #49] Type: Text, Confidence: 0.99
+Text:
+620
+
+[Block #50] Type: Text, Confidence: 0.95
+Text:
+Tezu
+
+[Block #51] Type: Text, Confidence: 1.00
+Text:
+540
+
+[Block #52] Type: Text, Confidence: 1.00
+Text:
+620
+
+[Block #53] Type: Text, Confidence: 1.00
+Text:
+430
+
+[Block #54] Type: Text, Confidence: 1.00
+Text:
+490
+
+[Block #55] Type: Text, Confidence: 0.55
+Text:
+W)xn
+
+[Block #56] Type: Table, Confidence: 1.00
+Bounding Box: [115.0, 160.0, 688.0, 545.0]
+Table Content: [Empty or not parsed]
+
+

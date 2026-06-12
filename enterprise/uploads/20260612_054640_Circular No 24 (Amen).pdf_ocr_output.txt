@@ -1,0 +1,352 @@
+=== OCR EXTRACTION LOGS ===
+File: 20260612_054640_Circular No 24 (Amen).pdf
+Total Pages: 2
+
+--- Page 1 ---
+[Block #1] Type: Text, Confidence: 0.81
+Text:
+AIRPORTS AUTHORITY OF INDIA
+
+[Block #2] Type: Text, Confidence: 0.77
+Text:
+Pest
+
+[Block #3] Type: Text, Confidence: 0.95
+Text:
+AMENDED CIRCULARNO: 24
+
+[Block #4] Type: Text, Confidence: 0.71
+Text:
+Regional Executive Director(s);
+
+[Block #5] Type: Text, Confidence: 0.59
+Text:
+Airport Director(s)
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+SRIWRINRIERINER
+
+[Block #7] Type: Text, Confidence: 0.69
+Text:
+Chennai AirportINSCBI Airport;
+
+[Block #8] Type: Text, Confidence: 0.60
+Text:
+ChennailMumbailDelhiiKolkatalGuwahati
+
+[Block #9] Type: Text, Confidence: 0.94
+Text:
+ChennailKolkata
+
+[Block #10] Type: Text, Confidence: 0.78
+Text:
+Land Management Dte. Circular No. 24 (Amended)
+
+[Block #11] Type: Text, Confidence: 0.89
+Text:
+Sub:
+
+[Block #12] Type: Text, Confidence: 0.85
+Text:
+Policy_Guidelines_for_revision
+
+[Block #13] Type: Text, Confidence: 0.54
+Text:
+of_charges_for_placement_of_Porta Cabin_at
+
+[Block #14] Type: Text, Confidence: 0.79
+Text:
+various Airports
+
+[Block #15] Type: Text, Confidence: 0.80
+Text:
+This is further to this otice communication of even no (173-179) dated 04.06.2022
+
+[Block #16] Type: Text, Confidence: 0.74
+Text:
+t0 30 sqm and additional area charge for 10 sam or part thereof as given in the table at para
+
+[Block #17] Type: Text, Confidence: 0.67
+Text:
+02 of the Said Circular no 24 are payable on per month basis (and not per square meter per
+
+[Block #18] Type: Text, Confidence: 0.82
+Text:
+cabin charges details are given as under:
+
+[Block #19] Type: Text, Confidence: 0.69
+Text:
+AAI Board in its 208" Meeting held on 13.05.2022 has approved the freezing
+
+[Block #20] Type: Text, Confidence: 0.57
+Text:
+of porta Cabin Charges for the period 01.04.2017 to 31.03.2022. Revised charges are
+
+[Block #21] Type: Text, Confidence: 0.64
+Text:
+from 01.04.2022 to 31.03.2028 as tabulated below.
+
+[Block #22] Type: Text, Confidence: 1.00
+Text:
+Period
+
+[Block #23] Type: Text, Confidence: 1.00
+Text:
+Porta
+
+[Block #24] Type: Text, Confidence: 0.69
+Text:
+Cabin
+
+[Block #25] Type: Text, Confidence: 1.00
+Text:
+Additional
+
+[Block #26] Type: Text, Confidence: 1.00
+Text:
+area
+
+[Block #27] Type: Text, Confidence: 1.00
+Text:
+charges
+
+[Block #28] Type: Text, Confidence: 0.84
+Text:
+No
+
+[Block #29] Type: Text, Confidence: 1.00
+Text:
+charges
+
+[Block #30] Type: Text, Confidence: 0.92
+Text:
+up
+
+[Block #31] Type: Text, Confidence: 0.71
+Text:
+to 30
+
+[Block #32] Type: Text, Confidence: 0.75
+Text:
+for 10 sqm or
+
+[Block #33] Type: Text, Confidence: 1.00
+Text:
+thereof
+
+[Block #34] Type: Text, Confidence: 1.00
+Text:
+sqm (per month)
+
+[Block #35] Type: Text, Confidence: 0.98
+Text:
+(per month)
+
+[Block #36] Type: Text, Confidence: 0.85
+Text:
+01.04.2022
+
+[Block #37] Type: Text, Confidence: 0.58
+Text:
+Rs,11000/-
+
+[Block #38] Type: Text, Confidence: 0.52
+Text:
+Rs 7150/-
+
+[Block #39] Type: Text, Confidence: 0.86
+Text:
+31.03.2025
+
+[Block #40] Type: Text, Confidence: 0.51
+Text:
+Rs.8,225/-
+
+[Block #41] Type: Text, Confidence: 0.84
+Text:
+31,03.2028
+
+[Block #42] Type: Text, Confidence: 0.67
+Text:
+The Porta Cabin charges are in addition to the land rental on land used for
+
+[Block #43] Type: Text, Confidence: 0.59
+Text:
+placing of Porta Cabin;
+
+[Block #44] Type: Text, Confidence: 0.77
+Text:
+In case Porta Cabin is placed in the land already allotted_
+
+[Block #45] Type: Text, Confidence: 1.00
+Text:
+then no separate
+
+[Block #46] Type: Text, Confidence: 0.77
+Text:
+Porta Cabin charges shall be levied, if FSI utilization is within
+
+[Block #47] Type: Text, Confidence: 0.97
+Text:
+(one):
+
+[Block #48] Type: Text, Confidence: 1.00
+Text:
+The above
+
+[Block #49] Type: Text, Confidence: 0.59
+Text:
+guidelinesIrevised charges shall be applicable with effect from 1s1
+
+[Block #50] Type: Text, Confidence: 0.65
+Text:
+day of April; 2022 on all existing and new allottees.
+
+[Block #51] Type: Text, Confidence: 0.66
+Text:
+Safdarjung Alrport; New Delhi-110003
+
+[Block #52] Type: Text, Confidence: 0.94
+Text:
+Phone : 011-24632950
+
+[Block #53] Type: Text, Confidence: 0.99
+Text:
+Rajiv Gandhi Bhawan
+
+[Block #54] Type: Text, Confidence: 0.62
+Text:
+24
+
+[Block #55] Type: Text, Confidence: 0.74
+Text:
+porta
+
+[Block #56] Type: Table, Confidence: 0.91
+Bounding Box: [216.0, 653.0, 676.0, 776.0]
+Table Content: [Empty or not parsed]
+
+
+--- Page 2 ---
+[Block #1] Type: Text, Confidence: 0.94
+Text:
+2 :
+
+[Block #2] Type: Text, Confidence: 0.75
+Text:
+The other terms & conditions
+
+[Block #3] Type: Text, Confidence: 0.86
+Text:
+as contained in CHQ. letter No. AV.21012/84/2004-
+
+[Block #4] Type: Text, Confidence: 0.74
+Text:
+LMNol.1 301-07/ 278-82 dated 12.03.2014 shall remain unchanged
+
+[Block #5] Type: Text, Confidence: 0.76
+Text:
+Inconvenience caused
+
+[Block #6] Type: Text, Confidence: 0.82
+Text:
+regretted.
+
+[Block #7] Type: Text, Confidence: 0.85
+Text:
+It is, therefore;
+
+[Block #8] Type: Text, Confidence: 0.75
+Text:
+requested that necessary action at your
+
+[Block #9] Type: Text, Confidence: 0.80
+Text:
+for implementation of
+
+[Block #10] Type: Text, Confidence: 0.74
+Text:
+above and all agencies operating at your respective airports may be informed accordingly:
+
+[Block #11] Type: Text, Confidence: 0.67
+Text:
+(V. Ramanathan)
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+General Manager
+
+[Block #13] Type: Text, Confidence: 0.63
+Text:
+Land Management
+
+[Block #14] Type: Text, Confidence: 0.96
+Text:
+Copy to:
+
+[Block #15] Type: Text, Confidence: 0.80
+Text:
+ED(Finance)-Rev:
+
+[Block #16] Type: Text, Confidence: 0.64
+Text:
+ED(Finance)-Internal Audit.
+
+[Block #17] Type: Text, Confidence: 0.85
+Text:
+ED (Commercial)
+
+[Block #18] Type: Text, Confidence: 1.00
+Text:
+ED (Land Management}
+
+[Block #19] Type: Text, Confidence: 0.95
+Text:
+ED(Engg)-NRWR SRIERINER
+
+[Block #20] Type: Text, Confidence: 0.99
+Text:
+ED(OPS)
+
+[Block #21] Type: Text, Confidence: 0.73
+Text:
+OSD to Chairman
+
+[Block #22] Type: Text, Confidence: 1.00
+Text:
+PS to Member (OPS)
+
+[Block #23] Type: Text, Confidence: 0.99
+Text:
+PS to Member (Planning)
+
+[Block #24] Type: Text, Confidence: 0.90
+Text:
+10.PS to Member (Finance)
+
+[Block #25] Type: Text, Confidence: 0.97
+Text:
+11.PS to Member (ANS)
+
+[Block #26] Type: Text, Confidence: 0.60
+Text:
+12. PS to CVO
+
+[Block #27] Type: Text, Confidence: 0.70
+Text:
+13. GM(IT)- with a request to upload the same on AAl website.
+
+[Block #28] Type: Text, Confidence: 0.90
+Text:
+14, AAILMLease-Admin Team: For necessary action please.
+
+[Block #29] Type: Text, Confidence: 1.00
+Text:
+end
+
+[Block #30] Type: Text, Confidence: 0.52
+Text:
+Copy -
+
+

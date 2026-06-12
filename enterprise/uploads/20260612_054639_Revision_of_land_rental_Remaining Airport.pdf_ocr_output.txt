@@ -1,0 +1,176 @@
+=== OCR EXTRACTION LOGS ===
+File: 20260612_054639_Revision_of_land_rental_Remaining Airport.pdf
+Total Pages: 1
+
+--- Page 1 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+o
+-?Et$ l"'$
+V
+qrfiq frtqrrrfl{ vrfufiEr
+"AIRPORTS AUTHORITJ OF INDIA
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+No.AAIiCHQ/LM/CIRyRENTREVtStON/2O224ZSq-Ztp August12,2022
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+The Regional Executive Director(s),
+Eastern Region/ Western Region
+Kolkata/Mumbai.
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+This is further to CHQ Circular No. 22 dated 04th Ju e, 2022 ori the above
+subject wherein inter-alia the revised Lease Rental/License Fee applicable at AAI
+Airports /AAl land effective from 01.O4.2022 were circulated.
+2. 
+However, due to non- receipt of the Circle/RR rates, revision of Lease Rental
+/license fee in respect of some of the airports were lefl out. Now, based on the Circle
+/RR rates provided to CHQ by the concerned Regions iAirports, the Licence
+Fee/Lease Rental effective lrom 01.04.2022 in respect of following 04 Airports has
+been determined as per the norms approved by AAI Board in its 208th meeting held
+on 13.05.2022:
+
+[Block #5] Type: Text, Confidence: 1.00
+Text:
+IAND RENTAT CHARTS (in Rs. PSMPA with FSI=One)
+Eastern Re ton
+
+[Block #6] Type: Text, Confidence: 1.00
+Text:
+3. 
+The other terms and conditions of Circular No. '22 dated 04th June, 2022 shall
+remain the same. 
+:
+4. 
+Please acknowledge the receipt and ensure compliance thereof.
+
+[Block #7] Type: Text, Confidence: 1.00
+Text:
+Yours faithfully,
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+{)=*
+" 
+(V. hamanathan)
+- Gerieral Manager (LM)
+\a\ ? \ !t.u r--
+
+[Block #9] Type: Text, Confidence: 1.00
+Text:
+Copy to:
+
+[Block #10] Type: Text, Confidence: 1.00
+Text:
+1 . ED(Finance)-Rev. /ED(Finance)-lnternal Audit. /ED (Commercial) /ED(Engg)-
+WR/ER/ED(OPS)
+2. OSD to Chairman
+3. PS to Member (Ops) /(Plg.) / (Finance) / (ANS) / CVO
+4. GM(|T)- with a request to uploadthe same on AAI website
+5. AAULM/Lease-Admin Team: For n.a. please.
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+01.04.22 to 31.o1.25
+01.04.25 to 31.03.28
+
+[Block #12] Type: Text, Confidence: 1.00
+Text:
+Non - operational Area
+OperationalArea
+Non - operdtional Area
+OperationalArea
+s.No.
+Airpg.t
+
+[Block #13] Type: Text, Confidence: 1.00
+Text:
+Unpaved
+Paved
+Unpaved
+Paved
+Unpaved
+Paved
+Unpeved
+Paved
+
+[Block #14] Type: Text, Confidence: 1.00
+Text:
+1
+Akola
+910.m
+1,090. m
+680.00
+820.00
+1,050.m , 7,2fi.6
+790.00
+9s0.@
+
+[Block #15] Type: Text, Confidence: 1.00
+Text:
+2
+Hirasar
+5m.00
+380.m
+450.00
+580.m
+700.00
+440.00
+530.00
+
+[Block #16] Type: Text, Confidence: 1.00
+Text:
+3
+Bagdogra
+1,170.m
+1,400. m
+880.00
+1,050.00
+1,350.m
+1,620.00
+1,010.00
+7,220.fi
+4
+Port Blair
+1,0@.m
+1,2m.m
+7s0.00
+900.00.
+1,150.m
+1,380.00
+860.00
+1,040.00
+
+[Block #17] Type: Text, Confidence: 1.00
+Text:
+(Etri{ Er{ qu T{ Fd- 110m3 6trn:011-24632950,
+SaftlarjurUAirpott, l.hy0€lhl-tlfilO3 
+Phone : 011-24ff12950
+
+[Block #18] Type: Text, Confidence: 1.00
+Text:
+tl-
+
+[Block #19] Type: Text, Confidence: 1.00
+Text:
+Sub:- Revision of License Fee/Lease Rental effective from 01.4.2022 of leftout
+airDorts as requested. bv concerned Reoions.
+
+[Block #20] Type: Text, Confidence: 1.00
+Text:
+Sir,
+
+[Block #21] Type: Text, Confidence: 1.00
+Text:
+600.00
+
+[Block #22] Type: Text, Confidence: 1.00
+Text:
+rft tlift r+t
+RdiYGandhl Bhsmn
+
+

@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  # Override vLLM to scale down to 0 replicas when using external/host-based LLM servers
+  vllm:
+    image: alpine:latest
+    entrypoint: ["echo", "vllm disabled (using external host vllm/ollama)"]
+    command: []
+    deploy:
+      replicas: 0

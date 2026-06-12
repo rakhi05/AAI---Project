@@ -1,0 +1,496 @@
+=== OCR EXTRACTION LOGS ===
+File: 20260612_053805_CoverageUnderCCSPensionRules1972_NPS06032026.pdf
+Total Pages: 4
+
+--- Page 1 ---
+[Block #1] Type: Text, Confidence: 0.76
+Text:
+(Web Circulation)
+
+[Block #2] Type: Text, Confidence: 0.99
+Text:
+Employees Provident Fund Organisation
+
+[Block #3] Type: Text, Confidence: 0.58
+Text:
+MINISTRY OF LABOUR & EMPLOYMENT, GOVERNAIENT OF INDIA
+
+[Block #4] Type: Text, Confidence: 0.67
+Text:
+NBCC Centre
+
+[Block #5] Type: Text, Confidence: 0.82
+Text:
+Block-2
+
+[Block #6] Type: Text, Confidence: 0.68
+Text:
+Website: WWW.epfindia gov.in, WWW epfindia nicin
+
+[Block #7] Type: Text, Confidence: 0.67
+Text:
+File No. HRD/58/2017/NSDL
+
+[Block #8] Type: Text, Confidence: 1.00
+Text:
+Dated:
+
+[Block #9] Type: Text, Confidence: 0.91
+Text:
+MAR 2026
+
+[Block #10] Type: Text, Confidence: 0.58
+Text:
+1524
+
+[Block #11] Type: Text, Confidence: 1.00
+Text:
+To
+
+[Block #12] Type: Text, Confidence: 0.66
+Text:
+AIl Additional CPFCs (HQ) Director (PDNASS)
+
+[Block #13] Type: Text, Confidence: 0.57
+Text:
+All Additional CPFCs (Zones)
+
+[Block #14] Type: Text, Confidence: 0.67
+Text:
+Additional CPFC (ASD) , Head Officel Additional CPFC (ZTIs) All RPFCSIOIC
+
+[Block #15] Type: Text, Confidence: 0.77
+Text:
+in charge of Regional Officesl District Offices
+
+[Block #16] Type: Text, Confidence: 0.98
+Text:
+Sub:
+
+[Block #17] Type: Text, Confidence: 0.76
+Text:
+Coverage under CCS (Pension) Rules, 1972 in certain category of cases-
+
+[Block #18] Type: Text, Confidence: 1.00
+Text:
+Ref:
+
+[Block #19] Type: Text, Confidence: 0.75
+Text:
+Circular no. HRDI58/2017INSDL dated 22.10.2020
+
+[Block #20] Type: Text, Confidence: 1.00
+Text:
+Madam
+
+[Block #21] Type: Text, Confidence: 0.83
+Text:
+Sir;
+
+[Block #22] Type: Text, Confidence: 0.64
+Text:
+Please refer to the subject cited above. In this regard, multiple references are
+
+[Block #23] Type: Text, Confidence: 0.77
+Text:
+being received from various offices seeking updation of nodal bank details on the NPS
+
+[Block #24] Type: Text, Confidence: 0.73
+Text:
+portal for payment of benefits to employees
+
+[Block #25] Type: Text, Confidence: 0.93
+Text:
+in case of death or other eligible cases
+
+[Block #26] Type: Text, Confidence: 0.73
+Text:
+In this context;
+
+[Block #27] Type: Text, Confidence: 0.72
+Text:
+it is observed that such requests are being sent to the Head
+
+[Block #28] Type: Text, Confidence: 0.83
+Text:
+Office without adhering to the
+
+[Block #29] Type: Text, Confidence: 0.97
+Text:
+guidelines issued vide above referred circular dated
+
+[Block #30] Type: Text, Confidence: 0.90
+Text:
+22.10.2020.
+
+[Block #31] Type: Text, Confidence: 0.85
+Text:
+Accordingly, to streamline the entire procedure
+
+[Block #32] Type: Text, Confidence: 1.00
+Text:
+the
+
+[Block #33] Type: Text, Confidence: 0.80
+Text:
+following guidelines are
+
+[Block #34] Type: Text, Confidence: 0.83
+Text:
+being issued in this matter:
+
+[Block #35] Type: Text, Confidence: 0.98
+Text:
+Procedure to be followed in respect of cases pertaining to Field Offices and the
+
+[Block #36] Type: Text, Confidence: 1.00
+Text:
+Head office
+
+[Block #37] Type: Text, Confidence: 1.00
+Text:
+Field
+
+[Block #38] Type: Text, Confidence: 0.99
+Text:
+Account Number
+
+[Block #39] Type: Text, Confidence: 0.98
+Text:
+[Step
+
+[Block #40] Type: Text, Confidence: 1.00
+Text:
+The
+
+[Block #41] Type: Text, Confidence: 1.00
+Text:
+total
+
+[Block #42] Type: Text, Confidence: 1.00
+Text:
+amount
+
+[Block #43] Type: Text, Confidence: 0.53
+Text:
+Employee s
+
+[Block #44] Type: Text, Confidence: 0.89
+Text:
+4A,
+
+[Block #45] Type: Text, Confidence: 0.99
+Text:
+as the case
+
+[Block #46] Type: Text, Confidence: 0.68
+Text:
+contribution
+
+[Block #47] Type: Text, Confidence: 1.00
+Text:
+along
+
+[Block #48] Type: Text, Confidence: 0.99
+Text:
+withmay be
+
+[Block #49] Type: Text, Confidence: 0.98
+Text:
+lappreciation thereon shall
+
+[Block #50] Type: Text, Confidence: 0.98
+Text:
+be credited tol
+
+[Block #51] Type: Text, Confidence: 0.83
+Text:
+Account No. 2 of the concerned Field Office
+
+[Block #52] Type: Text, Confidence: 0.72
+Text:
+Ifor cases pertaining to the Filed Office and
+
+[Block #53] Type: Text, Confidence: 0.78
+Text:
+lin Account
+
+[Block #54] Type: Text, Confidence: 0.66
+Text:
+no. 4A of the Head office
+
+[Block #55] Type: Text, Confidence: 0.72
+Text:
+for
+
+[Block #56] Type: Text, Confidence: 0.99
+Text:
+cases pertaining to the Head Office
+
+[Block #57] Type: Text, Confidence: 1.00
+Text:
+first
+
+[Block #58] Type: Table, Confidence: 1.00
+Bounding Box: [103.0, 873.0, 748.0, 1064.0]
+Table Content: [Empty or not parsed]
+
+
+--- Page 2 ---
+[Block #1] Type: Text, Confidence: 0.62
+Text:
+[Step 2 Thereafter; the amount of Employee's contribution and appreciation thereon shalll
+
+[Block #2] Type: Text, Confidence: 0.89
+Text:
+be transferred as here under:
+
+[Block #3] Type: Text, Confidence: 0.59
+Text:
+Step 2 (a) IIn non-death cases_
+
+[Block #4] Type: Text, Confidence: 0.83
+Text:
+this amount shall be
+
+[Block #5] Type: Text, Confidence: 0.63
+Text:
+Account No 8: 10996708436
+
+[Block #6] Type: Text, Confidence: 0.81
+Text:
+Itransferred to EPFO Head Office Account
+
+[Block #7] Type: Text, Confidence: 0.97
+Text:
+no. 8 and book entry will be done in the
+
+[Block #8] Type: Text, Confidence: 0.64
+Text:
+Name: Employees Provident
+
+[Block #9] Type: Text, Confidence: 0.67
+Text:
+FFund 8
+
+[Block #10] Type: Text, Confidence: 0.64
+Text:
+lindividual employee's SPF account along
+
+[Block #11] Type: Text, Confidence: 0.67
+Text:
+with upto date interest.
+
+[Block #12] Type: Text, Confidence: 0.94
+Text:
+Istep 2 (b) In death cases
+
+[Block #13] Type: Text, Confidence: 0.80
+Text:
+this amount shall be
+
+[Block #14] Type: Text, Confidence: 0.91
+Text:
+Nominee(s) account:
+
+[Block #15] Type: Text, Confidence: 0.71
+Text:
+ttransferred to the Nominee(s) / Legal heir;
+
+[Block #16] Type: Text, Confidence: 0.86
+Text:
+as per the PFRDA (Exists & Withdrawals)
+
+[Block #17] Type: Text, Confidence: 0.75
+Text:
+IStep 3
+
+[Block #18] Type: Text, Confidence: 0.98
+Text:
+The amount of
+
+[Block #19] Type: Text, Confidence: 0.57
+Text:
+Employer's contribution i.e [Account No 9: 10996708447
+
+[Block #20] Type: Text, Confidence: 0.65
+Text:
+Board s
+
+[Block #21] Type: Text, Confidence: 1.00
+Text:
+contribution
+
+[Block #22] Type: Text, Confidence: 1.00
+Text:
+and
+
+[Block #23] Type: Text, Confidence: 0.53
+Text:
+appreciationlIFSC Code: SBINOOO03OO
+
+[Block #24] Type: Text, Confidence: 0.74
+Text:
+thereon shall continue to be transferred
+
+[Block #25] Type: Text, Confidence: 0.84
+Text:
+tolName: Employees Provident
+
+[Block #26] Type: Text, Confidence: 1.00
+Text:
+und 9
+
+[Block #27] Type: Text, Confidence: 1.00
+Text:
+Account No
+
+[Block #28] Type: Text, Confidence: 0.73
+Text:
+9 (Pension-cum-Gratuity Fundl
+
+[Block #29] Type: Text, Confidence: 0.60
+Text:
+Account) of EPFO,
+
+[Block #30] Type: Text, Confidence: 0.84
+Text:
+already mentioned inl
+
+[Block #31] Type: Text, Confidence: 0.63
+Text:
+#the circular dated 22.10.2020.
+
+[Block #32] Type: Text, Confidence: 0.71
+Text:
+Further; in
+
+[Block #33] Type: Text, Confidence: 0.80
+Text:
+order to ensure reconciliation of the
+
+[Block #34] Type: Text, Confidence: 0.90
+Text:
+amounts transferred,
+
+[Block #35] Type: Text, Confidence: 1.00
+Text:
+proper
+
+[Block #36] Type: Text, Confidence: 0.70
+Text:
+narration shall be mentioned while transferring the
+
+[Block #37] Type: Text, Confidence: 0.52
+Text:
+amount from one account into
+
+[Block #38] Type: Text, Confidence: 0.79
+Text:
+another account A standard narration "Pension Conversion_Name of Employee_EID"
+
+[Block #39] Type: Text, Confidence: 0.97
+Text:
+shall be mentioned in the remarks column while transferring the amount: Also,
+
+[Block #40] Type: Text, Confidence: 0.96
+Text:
+self-
+
+[Block #41] Type: Text, Confidence: 0.54
+Text:
+contained note must be sent to the Banking Division, Head Office through email,
+
+[Block #42] Type: Text, Confidence: 0.83
+Text:
+mentioning all the details related to the transfer of amount in all such cases
+
+[Block #43] Type: Text, Confidence: 0.65
+Text:
+Accordingly, all Zonal Offices/Regional Offices are directed to strictly follow the
+
+[Block #44] Type: Text, Confidence: 0.63
+Text:
+above instructions:
+
+[Block #45] Type: Text, Confidence: 0.90
+Text:
+(Issues with the approval of the Competent Authority)
+
+[Block #46] Type: Text, Confidence: 0.61
+Text:
+3k
+
+[Block #47] Type: Text, Confidence: 1.00
+Text:
+(Om
+
+[Block #48] Type: Text, Confidence: 0.85
+Text:
+Regional PF Commissioner-I (ASD) (Link Officer)
+
+[Block #49] Type: Text, Confidence: 1.00
+Text:
+to:
+
+[Block #50] Type: Text, Confidence: 1.00
+Text:
+PPS to CPFC
+
+[Block #51] Type: Text, Confidence: 0.97
+Text:
+PPS to FA&CAO and CVO
+
+[Block #52] Type: Text, Confidence: 0.93
+Text:
+Hindi Section for Hindi version
+
+[Block #53] Type: Text, Confidence: 0.89
+Text:
+RPFC , NDC for web circulation
+
+[Block #54] Type: Text, Confidence: 1.00
+Text:
+Copy
+
+[Block #55] Type: Table, Confidence: 0.99
+Bounding Box: [117.0, 139.0, 735.0, 503.0]
+Table Content: [Empty or not parsed]
+
+
+--- Page 3 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+86062/2020/HRD
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+1
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+File No. HRD/58/2017/NSDL (Computer No. 1053)
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+Generated from eOffice by GAGANDEEP, ASO(HRD-II)-GD, ASO(HRD-II), CPFC on 06/03/2026 12:18 PM
+
+
+--- Page 4 ---
+[Block #1] Type: Text, Confidence: 1.00
+Text:
+86062/2020/HRD
+
+[Block #2] Type: Text, Confidence: 1.00
+Text:
+2
+
+[Block #3] Type: Text, Confidence: 1.00
+Text:
+File No. HRD/58/2017/NSDL (Computer No. 1053)
+
+[Block #4] Type: Text, Confidence: 1.00
+Text:
+Generated from eOffice by GAGANDEEP, ASO(HRD-II)-GD, ASO(HRD-II), CPFC on 06/03/2026 12:18 PM
+
+
