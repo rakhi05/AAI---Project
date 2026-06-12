@@ -568,28 +568,6 @@ const Home: React.FC = () => {
           <div className="flex flex-col items-center text-center mb-16">
             {/* Logo badge */}
             <div className="relative mb-8 animate-scale-in group flex items-center justify-center">
-              {/* Rotating Compass Dial Ring */}
-              <div className="absolute -inset-10 rounded-full border border-dashed pointer-events-none animate-spin-slow"
-                   style={{ borderColor: 'rgba(56, 189, 248, 0.18)' }} />
-              {/* Faint Outer Ring with degree indicators */}
-              <div className="absolute -inset-16 rounded-full border pointer-events-none"
-                   style={{ borderColor: 'rgba(56, 189, 248, 0.08)' }}>
-                {[0, 45, 90, 135, 180, 225, 270, 315].map(deg => (
-                  <div
-                    key={deg}
-                    className="absolute text-[8px] font-mono select-none"
-                    style={{
-                      color: 'rgba(56, 189, 248, 0.4)',
-                      top: '50%',
-                      left: '50%',
-                      transform: `translate(-50%, -50%) rotate(${deg}deg) translateY(-72px)`,
-                    }}
-                  >
-                    {deg === 0 ? 'N' : deg === 90 ? 'E' : deg === 180 ? 'S' : deg === 270 ? 'W' : `${deg}°`}
-                  </div>
-                ))}
-              </div>
-
               <div className="h-36 w-36 flex items-center justify-center rounded-[2rem] p-5 border transition-all duration-500 ease-out hover:scale-110 hover:rotate-3 hover:shadow-[0_0_60px_rgba(14,165,233,0.25)] hover:border-sky-550/40 cursor-pointer animate-float-slow z-10"
                 style={{
                   background: theme === 'dark' ? 'rgba(14,165,233,0.08)' : 'rgba(14,165,233,0.06)',
