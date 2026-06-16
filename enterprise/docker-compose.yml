@@ -65,6 +65,12 @@ services:
       - "host.docker.internal:host-gateway"
     deploy:
       replicas: 1
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
 
   # FastAPI Backend
   backend:
@@ -98,6 +104,12 @@ services:
       - "host.docker.internal:host-gateway"
     deploy:
       replicas: 1
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
 
   # vLLM Inference Server (GPU / CUDA)
   vllm:

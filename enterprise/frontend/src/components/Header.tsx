@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
-import { PencilIcon, XMarkIcon, ArrowRightIcon } from '@heroicons/react/24/outline';
+import { PencilIcon, XMarkIcon, ArrowRightIcon, SunIcon, MoonIcon } from '@heroicons/react/24/outline';
 import logo from '../assets/logo.svg';
 
 interface HeaderProps {
@@ -12,12 +12,12 @@ interface HeaderProps {
 }
 
 const Header: React.FC<HeaderProps> = ({
-  theme,
+  theme: propTheme,
   isEditing = false,
   onStartEditing,
   onCancelEditing,
 }) => {
-  const { user, logout } = useAuth();
+  const { user, logout, theme, toggleTheme } = useAuth();
 
   const getInitials = (name: string) =>
     name
@@ -55,7 +55,23 @@ const Header: React.FC<HeaderProps> = ({
 
         {/* Actions */}
         <div className="flex items-center gap-3">
-
+          {/* Theme Toggle Button */}
+          <button
+            onClick={toggleTheme}
+            className="p-2 rounded-xl border transition-all duration-200 hover:scale-105 active:scale-95 flex items-center justify-center"
+            style={{
+              borderColor: theme === 'dark' ? 'rgba(255,255,255,0.08)' : 'rgba(14,165,233,0.2)',
+              color: theme === 'dark' ? '#F59E0B' : '#0EA5E9',
+              background: theme === 'dark' ? 'rgba(255,255,255,0.02)' : 'rgba(14,165,233,0.03)',
+            }}
+            title={theme === 'dark' ? 'Switch to Light Theme' : 'Switch to Dark Theme'}
+          >
+            {theme === 'dark' ? (
+              <SunIcon className="w-4 h-4 text-amber-400" />
+            ) : (
+              <MoonIcon className="w-4 h-4 text-sky-500" />
+            )}
+          </button>
 
           {/* Admin Edit Controls */}
           {user?.is_admin && onStartEditing && onCancelEditing && (

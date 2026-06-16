@@ -1,0 +1,44 @@
+# AAI-RAG Configuration
+
+llm:
+  provider: ollama # Options: ollama, openai, vllm
+  temperature: 0.1
+  max_new_tokens: 300
+  ollama:
+    base_url: http://localhost:11434
+    model: llama3.2
+  openai:
+    api_key: ""
+    model: gpt-4o-mini
+  vllm:
+    base_url: ""
+    api_key: ""
+    model: ""
+
+device: null # Set to "cuda", "mps", "cpu", or null for automatic detection
+
+embedding:
+  model_name: sentence-transformers/all-MiniLM-L6-v2
+
+models:
+  table_detection: microsoft/table-transformer-detection
+  ocr_languages:
+    - en
+
+retrieval:
+  top_n: 5
+  index_dir: vector_store
+  index_name: faiss_index
+
+processing:
+  pdf_dpi: 200
+  processed_dir: processed_pdf_data
+
+app:
+  streamlit_port: 8501
+  log_level: INFO
+  log_format: '%(asctime)s - %(name)s - %(levelname)s - %(message)s'
+
+auth:
+  hf_token: ""
+  ngrok_token: ""

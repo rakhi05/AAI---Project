@@ -1,6 +1,7 @@
 # main.py
 
 import os
+os.environ["OMP_NUM_THREADS"] = "1"
 import argparse
 import logging
 import time
@@ -51,8 +52,8 @@ def initialize_models():
     success = True
     logger.info("Initializing core models...")
     try:
-        logger.info(f"Loading OCR reader for languages: {config.OCR_LANGUAGES} (GPU: {config.EMBEDDING_DEVICE == 'cuda'})...")
-        ocr_reader_instance = easyocr.Reader(config.OCR_LANGUAGES, gpu=(config.EMBEDDING_DEVICE == "cuda"))
+        logger.info(f"Loading OCR reader for languages: {config.OCR_LANGUAGES} (GPU: {config.EMBEDDING_DEVICE in ['cuda', 'mps']})...")
+        ocr_reader_instance = easyocr.Reader(config.OCR_LANGUAGES, gpu=(config.EMBEDDING_DEVICE in ["cuda", "mps"]))
         logger.info("OCR reader loaded.")
 
         logger.info(f"Loading table detection model: {config.TABLE_DETECTION_MODEL} (Device: {config.EMBEDDING_DEVICE})...")
@@ -217,11 +218,16 @@ def main():
             # For this example, we'll still send to LLM, which should handle empty context.
         
         # answer_generator.get_llm_answer needs llm_instance
-        final_answer = get_llm_answer(args.query, retrieved_data, llm_instance_global)
+        response_stream = get_llm_answer(args.query, retrieved_data, llm_instance_global)
         
         print("\n" + "="*20 + " Query Answer " + "="*20)
         print(f"Query: {args.query}")
-        print(f"\nAnswer:\n{final_answer}")
+        print(f"\nAnswer:")
+        final_answer = ""
+        for chunk in response_stream:
+            print(chunk, end="", flush=True)
+            final_answer += chunk
+        print()
         print("="*54)
 
         if retrieved_data:

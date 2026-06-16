@@ -2,3 +2,12 @@
 __pycache__
 data/
 processed_pdf_data/
+venv/
+node_modules/
+enterprise/frontend/node_modules/
+enterprise/frontend/build/
+enterprise/uploads/
+enterprise/.env
+enterprise/data/
+*.DS_Store
+enterprise.zip

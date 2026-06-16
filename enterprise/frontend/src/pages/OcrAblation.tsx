@@ -11,8 +11,11 @@ import {
   CheckCircleIcon,
   SignalIcon,
   ChevronLeftIcon,
+  SunIcon,
+  MoonIcon,
 } from '@heroicons/react/24/outline';
 import { documentsApi, ocrApi } from '../api/client';
+import { useAuth } from '../context/AuthContext';
 import toast from 'react-hot-toast';
 
 interface Document {
@@ -65,6 +68,7 @@ const STEPS = [
 
 const OcrAblation: React.FC = () => {
   const navigate = useNavigate();
+  const { theme, toggleTheme } = useAuth();
   const [documents, setDocuments] = useState<Document[]>([]);
   const [selectedDocId, setSelectedDocId] = useState<number | ''>('');
   const [pageNumber, setPageNumber] = useState<number | 'all'>(1);
@@ -334,11 +338,29 @@ const OcrAblation: React.FC = () => {
               ATC Lab · Comparative Analysis
             </p>
           </div>
-          {/* Live status pill */}
-          <div className="ml-auto flex items-center gap-2 px-3 py-1.5 rounded-full"
-            style={{ background: 'rgba(16,185,129,0.06)', border: '1px solid rgba(16,185,129,0.15)' }}>
-            <div className="gate-dot-green" />
-            <span className="text-[9px] font-black text-emerald-600 uppercase tracking-widest">ATC Ready</span>
+          {/* Live status pill & theme toggle */}
+          <div className="ml-auto flex items-center gap-3">
+            <button
+              onClick={toggleTheme}
+              className="p-2 rounded-xl border transition-all duration-200 hover:scale-105 active:scale-95 flex items-center justify-center"
+              style={{
+                borderColor: theme === 'dark' ? 'rgba(255,255,255,0.08)' : 'rgba(14,165,233,0.2)',
+                color: theme === 'dark' ? '#F59E0B' : '#0EA5E9',
+                background: theme === 'dark' ? 'rgba(255,255,255,0.02)' : 'rgba(14,165,233,0.03)',
+              }}
+              title={theme === 'dark' ? 'Switch to Light Theme' : 'Switch to Dark Theme'}
+            >
+              {theme === 'dark' ? (
+                <SunIcon className="w-4 h-4 text-amber-400" />
+              ) : (
+                <MoonIcon className="w-4 h-4 text-sky-500" />
+              )}
+            </button>
+            <div className="flex items-center gap-2 px-3 py-1.5 rounded-full"
+              style={{ background: 'rgba(16,185,129,0.06)', border: '1px solid rgba(16,185,129,0.15)' }}>
+              <div className="gate-dot-green" />
+              <span className="text-[9px] font-black text-emerald-600 uppercase tracking-widest">ATC Ready</span>
+            </div>
           </div>
         </div>
         <p className="text-xs text-slate-500 font-medium max-w-xl mt-2 leading-relaxed ml-12">

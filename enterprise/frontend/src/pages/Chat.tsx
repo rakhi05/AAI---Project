@@ -15,8 +15,11 @@ import {
   MagnifyingGlassIcon,
   ClipboardDocumentIcon,
   CheckIcon,
+  SunIcon,
+  MoonIcon,
 } from '@heroicons/react/24/outline';
 import { chatApi, conversationsApi } from '../api/client';
+import { useAuth } from '../context/AuthContext';
 import toast from 'react-hot-toast';
 import ReactMarkdown from 'react-markdown';
 import logo from '../assets/logo.svg';
@@ -73,6 +76,7 @@ const ThinkingBlock: React.FC<{ thinking: string; isStillThinking: boolean }> = 
 const Chat: React.FC = () => {
   const { conversationId } = useParams<{ conversationId?: string }>();
   const navigate = useNavigate();
+  const { theme, toggleTheme } = useAuth();
   const [messages, setMessages] = useState<Message[]>([]);
   const [input, setInput] = useState('');
   const [isLoading, setIsLoading] = useState(false);
@@ -240,7 +244,7 @@ const Chat: React.FC = () => {
   }) => (
     <div className="absolute bottom-full left-0 mb-3 w-64 rounded-2xl py-2 z-50 animate-scale-in border overflow-hidden bg-white dark:bg-[#0d1f36] border-slate-200 dark:border-white/10 shadow-2xl backdrop-blur-xl">
       <p className="px-4 py-2 text-[9px] font-black uppercase tracking-widest text-slate-500 dark:text-slate-400 border-b border-slate-100 dark:border-white/5 mb-1.5">{label}</p>
-      <div className="max-h-60 overflow-y-auto scroll-premium">
+      <div className="max-h-[380px] overflow-y-auto scroll-premium">
         {items.map(m => (
           <button key={m.id} type="button" onClick={() => onSelect(m.id)}
             className={`w-full text-left px-4 py-2.5 text-xs font-bold flex items-center justify-between transition-colors duration-150 hover:bg-slate-50 dark:hover:bg-white/5 ${selected === m.id ? 'text-sky-600 dark:text-sky-400 bg-sky-500/5 dark:bg-sky-500/10' : 'text-slate-650 dark:text-slate-350'
@@ -300,16 +304,16 @@ const Chat: React.FC = () => {
             {filteredConversations.map((conv, idx) => (
               <button key={conv.id} onClick={() => navigate(`/chat/${conv.id}`)}
                 className={`w-full text-left px-3.5 py-3 rounded-xl transition-all duration-200 flex items-center gap-3 border animate-slide-in-left group ${convId === conv.id
-                    ? 'bg-sky-500/10 dark:bg-sky-500/15 border-sky-500/25 dark:border-sky-500/20'
-                    : 'bg-transparent border-transparent'
+                  ? 'bg-sky-500/10 dark:bg-sky-500/15 border-sky-500/25 dark:border-sky-500/20'
+                  : 'bg-transparent border-transparent'
                   }`}
                 style={{ animationDelay: `${idx * 40}ms` }}
                 onMouseEnter={e => { if (convId !== conv.id) (e.currentTarget as HTMLElement).style.background = 'rgba(0,0,0,0.02)'; }}
                 onMouseLeave={e => { if (convId !== conv.id) (e.currentTarget as HTMLElement).style.background = 'transparent'; }}>
                 <ChatBubbleLeftRightIcon className="w-4 h-4 shrink-0 transition-transform duration-200 group-hover:scale-110" style={{ color: convId === conv.id ? '#0EA5E9' : '#94A3B8' }} />
                 <p className={`text-xs font-bold truncate flex-1 tracking-wide transition-colors ${convId === conv.id
-                    ? 'text-sky-600 dark:text-sky-400'
-                    : 'text-slate-600 dark:text-slate-400 group-hover:text-slate-800 dark:group-hover:text-slate-200'
+                  ? 'text-sky-600 dark:text-sky-400'
+                  : 'text-slate-600 dark:text-slate-400 group-hover:text-slate-800 dark:group-hover:text-slate-200'
                   }`}>
                   {conv.title}
                 </p>
@@ -358,13 +362,31 @@ const Chat: React.FC = () => {
               </p>
             </div>
           </div>
-          {convId && (
-            <button onClick={() => loadConversation(convId)}
-              className="p-2.5 text-slate-400 hover:text-sky-600 dark:hover:text-sky-400 hover:bg-slate-100 dark:hover:bg-white/5 rounded-xl transition-all"
-              title="Reload chat">
-              <ArrowPathIcon className="w-4.5 h-4.5" />
+          <div className="flex items-center gap-2">
+            <button
+              onClick={toggleTheme}
+              className="p-2 rounded-xl border transition-all duration-200 hover:scale-105 active:scale-95 flex items-center justify-center"
+              style={{
+                borderColor: theme === 'dark' ? 'rgba(255,255,255,0.08)' : 'rgba(14,165,233,0.2)',
+                color: theme === 'dark' ? '#F59E0B' : '#0EA5E9',
+                background: theme === 'dark' ? 'rgba(255,255,255,0.02)' : 'rgba(14,165,233,0.03)',
+              }}
+              title={theme === 'dark' ? 'Switch to Light Theme' : 'Switch to Dark Theme'}
+            >
+              {theme === 'dark' ? (
+                <SunIcon className="w-4 h-4 text-amber-400" />
+              ) : (
+                <MoonIcon className="w-4 h-4 text-sky-500" />
+              )}
             </button>
-          )}
+            {convId && (
+              <button onClick={() => loadConversation(convId)}
+                className="p-2.5 text-slate-400 hover:text-sky-600 dark:hover:text-sky-400 hover:bg-slate-100 dark:hover:bg-white/5 rounded-xl transition-all"
+                title="Reload chat">
+                <ArrowPathIcon className="w-4.5 h-4.5" />
+              </button>
+            )}
+          </div>
         </div>
 
         {/* ── Messages Feed ── */}
@@ -531,7 +553,7 @@ const Chat: React.FC = () => {
         {/* ── Floating Action Input Panel ── */}
         <div className="p-4 shrink-0 bg-gradient-to-t from-slate-50 dark:from-[#070e1a] to-slate-50/0 dark:to-[#070e1a]/0">
           <form onSubmit={handleSubmit}
-            className="max-w-4xl mx-auto rounded-2xl border bg-white dark:bg-[#0f1c30]/90 border-slate-200 dark:border-white/10 shadow-lg dark:shadow-black/30 backdrop-blur-xl focus-within:border-sky-500/50 dark:focus-within:border-sky-500/40 focus-within:ring-4 focus-within:ring-sky-500/5 transition-all duration-200 overflow-hidden">
+            className="max-w-4xl mx-auto rounded-2xl border bg-white dark:bg-[#0f1c30]/90 border-slate-200 dark:border-white/10 shadow-lg dark:shadow-black/30 backdrop-blur-xl focus-within:border-sky-500/50 dark:focus-within:border-sky-500/40 focus-within:ring-4 focus-within:ring-sky-500/5 transition-all duration-200">
 
             {/* Input area text block */}
             <textarea
@@ -545,11 +567,12 @@ const Chat: React.FC = () => {
             />
 
             {/* Panel status / quick controls */}
-            <div className="flex items-center justify-between px-4 py-3 bg-slate-50/50 dark:bg-slate-900/30 border-t border-slate-150 dark:border-white/5">
-              <div className="flex items-center gap-2.5">
+            <div className="flex items-center justify-between px-4 py-3 bg-slate-50/50 dark:bg-slate-900/30 border-t border-slate-150 dark:border-white/5 rounded-b-2xl">
+              <div className="flex items-end gap-2.5">
 
                 {/* Model dropdown container A */}
-                <div className="relative model-dropdown-container">
+                <div className="flex flex-col gap-1 relative model-dropdown-container">
+                  <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400 pl-1.5">Chat Model</span>
                   <button type="button" onClick={() => { setIsChatModelOpen(!isChatModelOpen); setIsTableModelOpen(false); }}
                     className="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[11px] font-bold border transition-all duration-150 bg-sky-500/5 dark:bg-sky-500/10 border-sky-500/20 dark:border-sky-500/20 text-sky-600 dark:text-sky-400 hover:bg-sky-500/10">
                     <SparklesIcon className="w-3.5 h-3.5" />
@@ -560,7 +583,8 @@ const Chat: React.FC = () => {
                 </div>
 
                 {/* Model dropdown container B */}
-                <div className="relative model-dropdown-container">
+                <div className="flex flex-col gap-1 relative model-dropdown-container">
+                  <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400 pl-1.5">OCR Provider</span>
                   <button type="button" onClick={() => { setIsTableModelOpen(!isTableModelOpen); setIsChatModelOpen(false); }}
                     className="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[11px] font-bold border transition-all duration-150 bg-teal-500/5 dark:bg-teal-500/10 border-teal-500/20 dark:border-teal-500/20 text-teal-600 dark:text-teal-400 hover:bg-teal-500/10">
                     <DocumentTextIcon className="w-3.5 h-3.5" />
@@ -571,19 +595,22 @@ const Chat: React.FC = () => {
                 </div>
 
                 {/* Thinking Mode quick controls */}
-                <div className="flex items-center rounded-full p-0.5 border bg-slate-100/80 dark:bg-slate-900/80 border-slate-200/60 dark:border-white/5">
-                  {(['off', 'auto', 'on'] as const).map(mode => (
-                    <button key={mode} type="button" onClick={() => setThinkingMode(mode)}
-                      className={`px-2.5 py-1 rounded-full text-[9px] font-black uppercase tracking-wider transition-all duration-200 ${thinkingMode === mode
+                <div className="flex flex-col gap-1">
+                  <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400 pl-1.5">Thinking</span>
+                  <div className="flex items-center rounded-full p-0.5 border bg-slate-100/80 dark:bg-slate-900/80 border-slate-200/60 dark:border-white/5">
+                    {(['off', 'auto', 'on'] as const).map(mode => (
+                      <button key={mode} type="button" onClick={() => setThinkingMode(mode)}
+                        className={`px-2.5 py-1 rounded-full text-[9px] font-black uppercase tracking-wider transition-all duration-200 ${thinkingMode === mode
                           ? 'bg-sky-500 text-white shadow-md shadow-sky-500/20'
-                          : 'text-slate-400 dark:text-slate-550 hover:text-slate-600 dark:hover:text-slate-350'
-                        }`}
-                    >
-                      {mode}
-                    </button>
-                  ))}
-                  <div className="flex items-center gap-1 pl-2.5 pr-2.5 border-l border-slate-200 dark:border-white/5">
-                    <CpuChipIcon className="w-3.5 h-3.5 transition-colors duration-200" style={{ color: thinkingMode === 'off' ? '#94A3B8' : '#0EA5E9' }} />
+                          : 'text-slate-400 dark:text-slate-550 hover:text-slate-650 dark:hover:text-slate-350'
+                          }`}
+                      >
+                        {mode}
+                      </button>
+                    ))}
+                    <div className="flex items-center gap-1 pl-2.5 pr-2.5 border-l border-slate-200 dark:border-white/5">
+                      <CpuChipIcon className="w-3.5 h-3.5 transition-colors duration-200" style={{ color: thinkingMode === 'off' ? '#94A3B8' : '#0EA5E9' }} />
+                    </div>
                   </div>
                 </div>
 
@@ -596,6 +623,8 @@ const Chat: React.FC = () => {
               </button>
             </div>
           </form>
+
+
 
           <p className="text-[10px] text-slate-400 dark:text-slate-500 text-center mt-3 font-semibold tracking-wide">
             Sovereign Deploy · AI @ Airports Authority of India · Standard Compliance

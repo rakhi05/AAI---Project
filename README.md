@@ -1,145 +1,131 @@
-# PDF Document RAG Query System
+# Advanced PDF Document RAG & OCR Ablation System
 
-## Overview
+An enterprise-grade Retrieval-Augmented Generation (RAG) and Document Parsing system designed for high-performance PDF processing, table detection, comparative OCR ablation, and semantic search. 
 
-This project implements a Retrieval Augmented Generation (RAG) system designed to answer questions about a collection of PDF documents. It processes PDFs (including image-based ones with tables), extracts text and table content using OCR and table detection models, builds a searchable vector index, and then uses a Large Language Model (LLM) to generate answers based on the most relevant retrieved information from your documents.
+This repository bridges two environments:
+1. **Developer CLI & Streamlit Toolkit**: Lightweight scripts for rapid local prototyping and evaluation.
+2. **Production Enterprise Stack**: A distributed microservices architecture using React, FastAPI, Weaviate vector database, PostgreSQL, Redis, and Celery asynchronous task queues.
 
-The system provides both a command-line interface (`main.py`) for processing and querying, and a Streamlit web application (`app.py`) for a more interactive experience.
+---
 
-## Features
+## 🚀 Key Features
 
-* **PDF Parsing**: Handles text-based and image-based PDFs.
-* **Table Extraction**: Detects and extracts text from tables within PDFs.
-* **OCR Integration**: Uses EasyOCR for text extraction from images and scanned portions of PDFs.
-* **Vector Indexing**: Creates a FAISS vector index from document chunks for efficient similarity search.
-* **Modular Design**: Code is structured into logical modules for parsing, indexing, retrieval, and answer generation.
-* **Configurable**: Key parameters (model names, paths, API keys) are managed through a configuration file and environment variables.
-* **Two Interfaces**:
-    * `main.py`: A command-line tool for batch processing, indexing, and querying.
-    * `app.py`: A Streamlit web application for interactive use.
-* **Caching**: Streamlit app caches loaded models and index data for improved performance.
+* **Universal OCR & PDF Parsing**: Handles text-native, hybrid, and scanned image-based PDFs using **EasyOCR** for text recognition and layout boundaries.
+* **Comparative OCR Ablation Engine**: A dual-pane workspace enabling side-by-side performance profiling of multiple layouts and text models (**Table Transformer**, **EasyOCR**, **Nougat Math/Table OCR**, and **Surya OCR Layout**).
+* **Dynamic Hugging Face Model Installation**: A built-in management interface that lets users specify a custom Hugging Face model repository ID to download, cache, and immediately deploy in standard digestion or ablation.
+* **Premium Interactive Split-View Document Reader**: A responsive glassmorphic PDF reader that lets users switch between *continuous document scrolls* and *blockwise structured chunk panels* with matching OCR confidence indicators.
+* **Semantic Vector Search**: Powered by **Weaviate** and **SentenceTransformers** for high-precision document chunk embeddings.
+* **Distributed Async Architecture**: Redis and Celery handles long-running ingestion, dynamic hardware scaling, and page parsing task queues asynchronously without blocking client requests.
+* **Hardware-Aware Acceleration**: Fully compatible with GPU environments, supporting dynamic device targeting across **CPU**, **CUDA (NVIDIA)**, and **MPS (Apple Silicon)**.
 
-## Project Structure
+---
 
-The project is organized into the following Python modules:
+## 🏗️ Architecture Stack
 
-* `config.py`: Handles all configurations, including API keys and model parameters.
-* `pdf_parser.py`: Converts PDFs to images, detects tables, and performs OCR to extract structured content.
-* `vector_indexer.py`: Creates, saves, and loads the FAISS vector index from processed PDF content.
-* `retriever.py`: Retrieves relevant text chunks from the index based on a user query.
-* `answer_generator.py`: Formats prompts and interacts with an LLM to generate answers.
-* `main.py`: Command-line interface to orchestrate the RAG pipeline.
-* `app.py`: Streamlit web application for an interactive user interface.
-* `requirements.txt`: Lists all Python dependencies.
-* `.env` (user-created): For storing sensitive API keys locally.
+| Layer | Component | Technology | Purpose |
+| :--- | :--- | :--- | :--- |
+| **Frontend** | UI Shell | React 18, TypeScript, Tailwind CSS | Frosted-glass UI with real-time SSE progress streaming, multi-page layout tabs, and responsive layout sidebars. |
+| **API Backend** | Server Gateway | FastAPI, Python 3.10 | Handles API routes, streaming token generation, dynamic model downloads, and task dispatching. |
+| **Database** | Metadata Store | PostgreSQL | Manages user authentication (JWT + bcrypt), document indices, chat conversation history, and model cache keys. |
+| **Vector Index** | Semantic Memory | Weaviate | Stores chunks, structural layouts, bounding boxes, and embeddings for high-dimensional vector search. |
+| **Queue & Cache** | Message Broker | Redis | Operates Celery task queuing and background event caching. |
+| **Task Workers** | Processing Queue | Celery (Solo / Multi pool) | Executes offline PDF rendering, chunking, layout/table model evaluation, and index updates. |
 
-## Prerequisites
+---
 
-* Python 3.8+
-* An active Hugging Face account and an API Token (`HF_TOKEN`) for accessing LLMs on the Hugging Face Hub.
-* System dependencies for `pdf2image` (like `poppler-utils` on Linux):
-    ```bash
-    sudo apt-get update && sudo apt-get install -y poppler-utils
-    ```
-    (For other OS, please refer to `pdf2image` documentation.)
+## 📂 Project Structure
 
-## Setup Instructions
+```bash
+├── enterprise/
+│   ├── backend/                # FastAPI Application Server
+│   │   ├── main.py             # App router, SSE progress, and API endpoints
+│   │   ├── config.py           # Configuration parameters and settings
+│   │   ├── models.py           # SQLAlchemy database schemas
+│   │   ├── services/           # OCR ablation wrappers and Weaviate index handlers
+│   │   └── tasks/              # Celery task definitions (pdf_processor.py)
+│   ├── frontend/               # React SPA Dashboard
+│   │   ├── src/pages/          # Chat, Documents, Landing, and OcrAblation views
+│   │   ├── src/api/client.ts   # Axios API client bindings
+│   │   └── Dockerfile          # Production multi-stage Nginx build configuration
+│   ├── nginx/                  # Nginx Reverse Proxy routing (/api and frontend)
+│   └── docker-compose.yml      # Multi-container orchestration configurations
+│
+├── config.py                   # Local CLI configuration settings
+├── pdf_parser.py               # Local EasyOCR and table detection modules
+├── vector_indexer.py           # Local FAISS index building and loading script
+├── retriever.py                # Local search similarity logic
+├── answer_generator.py         # Local prompt formatting and LLM completion utility
+├── main.py                     # Developer CLI entry point
+├── app.py                      # Streamlit UI Playground
+└── requirements.txt            # Local Python dependencies
+```
 
-1.  **Clone the Repository (if applicable)**:
-    ```bash
-    git clone <your-repository-url>
-    cd <your-repository-name>
-    ```
+---
 
-2.  **Create a Virtual Environment (Recommended)**:
-    ```bash
-    python -m venv venv
-    source venv/bin/activate  # On Windows: venv\Scripts\activate
-    ```
+## 🛠️ Setup & Running
 
-3.  **Install Dependencies**:
-    ```bash
-    pip install -r requirements.txt
-    ```
+### Option A: Running the Developer CLI / Streamlit App
 
-4.  **Set Up Environment Variables**:
-    Create a file named `.env` in the root directory of the project. Add your Hugging Face API token to this file:
-    ```env
-    HF_TOKEN="your_actual_huggingface_api_token"
-    # NGROK_AUTH_TOKEN="your_ngrok_auth_token" # If you plan to use ngrok with Streamlit
-    ```
-    Replace `"your_actual_huggingface_api_token"` with your real token.
+#### 1. System Prerequisites
+Ensure you have `poppler-utils` installed for PDF rendering (`pdf2image`):
+* **Linux (Ubuntu/Debian)**: `sudo apt-get update && sudo apt-get install -y poppler-utils`
+* **macOS**: `brew install poppler`
 
-## Running the Application
+#### 2. Local Setup
+Create a virtual environment and install requirements:
+```bash
+python -m venv venv
+source venv/bin/activate  # Windows: venv\Scripts\activate
+pip install -r requirements.txt
+```
 
-You can interact with the RAG system using either the command-line interface or the Streamlit web application.
+#### 3. Environment Variables
+Create a `.env` file in the root directory:
+```env
+HF_TOKEN="your_huggingface_api_token"
+```
 
-### 1. Command-Line Interface (`main.py`)
+#### 4. Run CLI and Streamlit
+* **Run CLI query**:
+  ```bash
+  python main.py /path/to/pdf_directory --query "What is the main topic?"
+  ```
+* **Launch Streamlit Web App**:
+  ```bash
+  streamlit run app.py
+  ```
 
-The `main.py` script is used for processing a directory of PDFs, building/loading an index, and answering queries from the terminal.
+---
 
-**Usage Examples:**
+### Option B: Deploying the Enterprise Stack (Docker)
 
-* **Process PDFs, build/load index, and ask a query:**
-    ```bash
-    python main.py /path/to/your/pdf_directory --query "What is the main topic discussed?"
-    ```
+#### 1. Configure the Environment
+Navigate to the `enterprise/` directory and configure settings:
+```bash
+cd enterprise
+cp .env.example .env
+# Set JWT_SECRET, HF_TOKEN, and target hardware device environment settings
+```
 
-* **Force re-processing and re-indexing of PDFs:**
-    (Useful if PDF content has changed or you want to rebuild the index from scratch)
-    ```bash
-    python main.py /path/to/your/pdf_directory --reindex
-    ```
+#### 2. Start Services
+Boot the PostgreSQL database, Redis broker, Weaviate vector engine, FastAPI server, Celery worker, and Nginx reverse proxy:
+```bash
+docker-compose up -d --build
+```
+* Access the main web dashboard at `http://localhost:3000` (routed via Nginx proxy).
+* Explore the interactive FastAPI OpenAPI documentation at `http://localhost:8000/docs`.
 
-* **Specify a custom directory for storing the index:**
-    ```bash
-    python main.py /path/to/your/pdf_directory --query "A specific question" --index_dir /custom/path/for/index_files
-    ```
+---
 
-* **View all command-line options:**
-    ```bash
-    python main.py --help
-    ```
+## 📈 Ablation Model Setup & Ingestion
 
-### 2. Streamlit Web Interface (`app.py`)
+### Dynamic Model Download
+Using the **OCR Ablation screen** under the Left Column sidebar:
+1. Input any object-detection repository ID from Hugging Face (e.g., `facebook/detr-resnet-50` or `microsoft/table-transformer-structure-recognition`).
+2. Select your device (CPU, CUDA, or MPS) and click **Install Model**.
+3. Once completed, select your new model from the **Table / Layout Model** dropdown in the dashboard controls to run evaluation comparisons immediately on your PDF pages!
 
-The `app.py` script launches a web application for a more interactive experience.
-
-**To run the Streamlit app:**
-
-1.  Ensure you are in the project's root directory and your virtual environment is activated.
-2.  Run the following command:
-    ```bash
-    streamlit run app.py
-    ```
-3.  This will typically open the application in your default web browser (e.g., at `http://localhost:8501`).
-
-**Using the Streamlit App:**
-
-1.  **Enter PDF Directory Path**: In the sidebar, input the full path to the directory containing your PDF files.
-2.  **Load and Process**: Click the "Load and Process PDF Directory" button. You can check "Force Re-index PDFs" if needed. The app will process the PDFs and build/load the vector index. Progress and status messages will be displayed.
-3.  **Enter Query**: Once the directory is processed, a text input field will appear. Type your question about the documents.
-4.  **View Answer**: The LLM's answer will be displayed, along with snippets from the source documents that were used as context.
-
-## Configuration
-
-* **General Settings**: Most application settings (default model names, paths, LLM parameters) are defined in `config.py`. You can modify these defaults if needed.
-* **API Keys**: Sensitive API keys (like `HF_TOKEN`) should **only** be set in the `.env` file or as environment variables. They are loaded by `config.py`. **Do not hardcode API keys directly into Python files.**
-
-## Potential Future Enhancements
-
-* Support for other document types (e.g., .txt, .docx).
-* More advanced chunking strategies for text.
-* Sophisticated re-ranking of retrieved documents before sending to LLM.
-* Asynchronous processing for the Streamlit app to handle long-running PDF processing tasks more gracefully.
-* Option to select different embedding or LLM models from the UI.
-* More robust error handling and user feedback.
-* Integration with a database for persistent storage of processed data and metadata.
-
-## Contributing
-
-Contributions are welcome! Please feel free to fork the repository, make changes, and submit a pull request. For major changes, please open an issue first to discuss what you would like to change.
-
-## License
-
-This project is licensed under the MIT License. See the `LICENSE` file (if you create one) for details.
+### Auto-Logging
+All output results processed in standard library digestion or comparative ablation are systematically exported to the document volume:
+* **Standard Logs**: `{pdf_path}_ocr_output.json` (machine-readable layout) and `{pdf_path}_ocr_output.txt` (structured text content).
+* **Ablation Logs**: `{pdf_path}_ocr_ablation_output.json` and `{pdf_path}_ocr_ablation_output.txt` (side-by-side performance logs of all 4 engines).

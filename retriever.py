@@ -54,7 +54,8 @@ def retrieve_relevant_chunks(query_text,
     try:
         logger.info(f"Embedding query: '{query_text[:100]}...'")
         query_embedding = embedding_model.encode(query_text, convert_to_tensor=False)
-        query_embedding_np = np.array(query_embedding).astype('float32').reshape(1, -1)
+        # Fix for Mac: ensure C-contiguous array to prevent segfault
+        query_embedding_np = np.ascontiguousarray(np.array(query_embedding).astype('float32')).reshape(1, -1)
 
         logger.info(f"Searching FAISS index for top {top_n} chunks...")
         # D are distances (L2 distance for IndexFlatL2), I are the indices/IDs of the vectors

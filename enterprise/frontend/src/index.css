@@ -39,7 +39,7 @@
 
   body {
     font-family: 'Inter', 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    @apply bg-gradient-to-tr from-[#d3dbe3] via-[#b8c6d4] to-[#9eafc1] dark:from-[#070e1a] dark:via-[#0a1628] dark:to-[#0d2137] text-slate-900 dark:text-slate-100 antialiased selection:bg-sky-100 selection:text-sky-900 dark:selection:bg-sky-900/30 dark:selection:text-sky-200;
+    @apply bg-gradient-to-tr from-[#f8fafc] via-[#f1f5f9] to-[#cbd5e1] dark:from-[#070e1a] dark:via-[#0a1628] dark:to-[#0d2137] text-slate-900 dark:text-slate-100 antialiased selection:bg-sky-100 selection:text-sky-900 dark:selection:bg-sky-900/30 dark:selection:text-sky-200;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -1099,10 +1099,16 @@
 
 .runway-grid-texture {
   background-image: 
-    linear-gradient(to right, rgba(56, 189, 248, 0.20) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(56, 189, 248, 0.20) 1px, transparent 1px);
+    linear-gradient(to right, rgba(15, 23, 42, 0.12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.12) 1px, transparent 1px);
   background-size: 40px 80px;
   animation: runway-scroll 2s linear infinite;
+}
+
+.dark .runway-grid-texture {
+  background-image: 
+    linear-gradient(to right, rgba(56, 189, 248, 0.20) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.20) 1px, transparent 1px);
 }
 
 /* Runway center stripes scrolling */
@@ -1118,12 +1124,22 @@
 .runway-centerline-texture {
   background: repeating-linear-gradient(
     to bottom,
+    rgba(15, 23, 42, 0.45) 0px,
+    rgba(15, 23, 42, 0.45) 40px,
+    transparent 40px,
+    transparent 120px
+  );
+  animation: centerline-scroll 1.2s linear infinite;
+}
+
+.dark .runway-centerline-texture {
+  background: repeating-linear-gradient(
+    to bottom,
     rgba(56, 189, 248, 0.5) 0px,
     rgba(56, 189, 248, 0.5) 40px,
     transparent 40px,
     transparent 120px
   );
-  animation: centerline-scroll 1.2s linear infinite;
 }
 
 /* Runway lights blinking */

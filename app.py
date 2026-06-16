@@ -1,6 +1,7 @@
 # app.py
 import os
 os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
+os.environ["OMP_NUM_THREADS"] = "1"
 import torch
 
 # Fix for PyTorch-Streamlit compatibility issue
@@ -55,11 +56,11 @@ def st_log(level, message, exc_info=False):
         logger.debug(message)
 
 
-@st.cache_resource 
+# @st.cache_resource 
 def load_core_models():
     models = {}
     try:
-        models['ocr'] = easyocr.Reader(config.OCR_LANGUAGES, gpu=(config.EMBEDDING_DEVICE == "cuda"))
+        models['ocr'] = easyocr.Reader(config.OCR_LANGUAGES, gpu=(config.EMBEDDING_DEVICE in ["cuda", "mps"]))
         models['table_detector'] = hf_pipeline("object-detection", model=config.TABLE_DETECTION_MODEL, device=config.EMBEDDING_DEVICE)
         models['embedding'] = SentenceTransformer(config.EMBEDDING_MODEL_NAME, device=config.EMBEDDING_DEVICE)
         models['llm'] = initialize_llm()
@@ -161,6 +162,10 @@ def process_pdfs_and_get_index(pdf_directory, force_reindex, core_models):
 st.set_page_config(page_title="EPFO Circular Chatbot", layout="wide")
 st.title("AAI Circular Chatbot")
 
+# --- Initialize Chat History ---
+if "messages" not in st.session_state:
+    st.session_state.messages = []
+
 # --- Sidebar with Sample Queries ---
 st.sidebar.header("Sample Queries")
 sample_queries = [
@@ -168,7 +173,12 @@ sample_queries = [
 ]
 for q in sample_queries:
     if st.sidebar.button(q, key=f"sample_{q}"):
-        st.session_state["query_input"] = q
+        st.session_state["sample_query"] = q
+
+# Display chat messages
+for message in st.session_state.messages:
+    with st.chat_message(message["role"]):
+        st.markdown(message["content"])
 
 # Load models (cached)
 core_models_loaded = load_core_models()
@@ -206,37 +216,49 @@ if core_models_loaded:
     faiss_index, indexed_texts, indexed_metadata = get_cached_index_data(pdf_dir_key)
 
     if faiss_index and indexed_texts and indexed_metadata:
-        query = st.text_input("Enter your query:", key="query_input")
+        # Check for sample query from sidebar
+        if "sample_query" in st.session_state:
+            st.session_state["chat_input"] = st.session_state.pop("sample_query")
+        
+        # Chat input
+        prompt = st.chat_input("Ask a question about the documents...", key="chat_input")
 
-        if query:
+        if prompt:
             if core_models_loaded['embedding'] and core_models_loaded['llm']:
-                with st.spinner("Searching for relevant documents and generating answer..."):
-                    retrieved_data = retrieve_relevant_chunks(query,
-                                                              faiss_index,
-                                                              indexed_texts,
-                                                              indexed_metadata,
-                                                              core_models_loaded['embedding'],
-                                                              top_n=config.TOP_N_RETRIEVAL)
-                    
-                    final_answer = get_llm_answer(query, retrieved_data, core_models_loaded['llm'])
+                # Add user message to chat
+                st.session_state.messages.append({"role": "user", "content": prompt})
+                with st.chat_message("user"):
+                    st.markdown(prompt)
 
-                    st.markdown("### Answer")
-                    st.markdown(final_answer)
-
-                    if retrieved_data:
-                        st.markdown("---")
-                        st.markdown("### Retrieved Contextual Sources")
-                        for i, item in enumerate(retrieved_data):
-                            source_pdf = item['metadata'].get('source_pdf_original_filename', 'N/A')
-                            source_pdf_url = item['metadata'].get('source_pdf', 'N/A')
-                            doc_display = source_pdf
-                            with st.expander(f"Source {i+1}: {doc_display}"):
-                                st.markdown(f"[View Source PDF]({source_pdf_url})")
-                                st.caption(f"Text:")
-                                st.markdown(f"> {item['text']}")
-                                
-                    else:
-                        st.info("No specific context chunks were retrieved to formulate the answer, or the answer is general knowledge.")
+                # Generate response
+                with st.chat_message("assistant"):
+                    with st.spinner("Searching for relevant documents and generating answer..."):
+                        retrieved_data = retrieve_relevant_chunks(prompt,
+                                                                  faiss_index,
+                                                                  indexed_texts,
+                                                                  indexed_metadata,
+                                                                  core_models_loaded['embedding'],
+                                                                  top_n=config.TOP_N_RETRIEVAL)
+                        
+                        # Build chat history for context (exclude the last user message since it's the current query)
+                        chat_history = st.session_state.messages[:-1] if len(st.session_state.messages) > 1 else None
+                        
+                        response_stream = get_llm_answer(prompt, retrieved_data, core_models_loaded['llm'], chat_history)
+                        
+                        final_answer = st.write_stream(response_stream)
+                        
+                        # Show sources in expander
+                        if retrieved_data:
+                            with st.expander("View Sources"):
+                                for i, item in enumerate(retrieved_data):
+                                    source_pdf = item['metadata'].get('source_pdf_original_filename', 'N/A')
+                                    source_pdf_url = item['metadata'].get('source_pdf', 'N/A')
+                                    st.markdown(f"**Source {i+1}:** {source_pdf}")
+                                    st.caption(f"{item['text'][:200]}...")
+                
+                # Add assistant response to chat history
+                st.session_state.messages.append({"role": "assistant", "content": final_answer})
+                
             else:
                 st.warning("Index not available or models not loaded for the current directory. Please check your data directory.")
     else:

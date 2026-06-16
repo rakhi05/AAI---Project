@@ -239,7 +239,8 @@ def create_faiss_index(texts_for_embedding, list_of_metadata, embedding_model):
     try:
         logger.info(f"Generating embeddings for {len(texts_for_embedding)} text blocks...")
         embeddings = embedding_model.encode(texts_for_embedding, convert_to_tensor=False, show_progress_bar=True)
-        embeddings_np = np.array(embeddings).astype('float32') 
+        # Fix for Mac: ensure C-contiguous array to prevent segfault
+        embeddings_np = np.ascontiguousarray(np.array(embeddings).astype('float32'))
         
         if embeddings_np.ndim == 1: 
             embeddings_np = embeddings_np.reshape(1, -1)
@@ -250,8 +251,9 @@ def create_faiss_index(texts_for_embedding, list_of_metadata, embedding_model):
 
         dimension = embeddings_np.shape[1]
         index = faiss.IndexFlatL2(dimension)
-        index_id_map = faiss.IndexIDMap(index) 
-        ids = np.arange(len(texts_for_embedding))
+        index_id_map = faiss.IndexIDMap(index)
+        # Fix for Mac: ensure C-contiguous IDs array
+        ids = np.ascontiguousarray(np.arange(len(texts_for_embedding), dtype='int64'))
         index_id_map.add_with_ids(embeddings_np, ids)
         logger.info(f"FAISS index created with {index_id_map.ntotal} vectors.")
         return index_id_map

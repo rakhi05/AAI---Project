@@ -10,11 +10,13 @@ import {
   HomeIcon,
   CpuChipIcon,
   SignalIcon,
+  SunIcon,
+  MoonIcon,
 } from '@heroicons/react/24/outline';
 import logo from '../assets/logo.svg';
 
 const Layout: React.FC = () => {
-  const { user, logout, isLoading } = useAuth();
+  const { user, logout, isLoading, theme, toggleTheme } = useAuth();
   const location = useLocation();
   const navigate = useNavigate();
   const [isCollapsed, setIsCollapsed] = useState(
@@ -25,10 +27,6 @@ const Layout: React.FC = () => {
   useEffect(() => {
     const t = setInterval(() => setTime(new Date()), 1000);
     return () => clearInterval(t);
-  }, []);
-
-  useEffect(() => {
-    document.documentElement.classList.add('dark');
   }, []);
 
   if (isLoading) {
@@ -240,6 +238,22 @@ const Layout: React.FC = () => {
           </div>
 
 
+
+          {/* Theme Toggle */}
+          <button
+            onClick={toggleTheme}
+            className={`flex items-center rounded-xl text-slate-400 hover:text-sky-400 hover:bg-white/5 w-full text-xs font-medium
+              transition-all duration-200 mb-2
+              ${isCollapsed ? 'justify-center py-2.5' : 'gap-3 px-3 py-2.5'}`}
+            title={theme === 'dark' ? 'Switch to Light Theme' : 'Switch to Dark Theme'}
+          >
+            {theme === 'dark' ? (
+              <SunIcon className="w-4 h-4 text-amber-400 shrink-0" />
+            ) : (
+              <MoonIcon className="w-4 h-4 text-sky-400 shrink-0" />
+            )}
+            {!isCollapsed && <span>{theme === 'dark' ? 'Light Theme' : 'Dark Theme'}</span>}
+          </button>
 
           {/* Logout */}
           <button

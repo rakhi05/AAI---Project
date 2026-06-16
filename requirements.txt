@@ -1,9 +1,7 @@
 # requirements.txt
 
 # Core Langchain and Hugging Face
-langchain
-langchain-community
-langchain-huggingface
+openai
 transformers[torch] # Includes PyTorch; use transformers[tensorflow] or transformers[flax] if preferred
 torch 
 sentence-transformers
@@ -18,6 +16,7 @@ opencv-python-headless # Or opencv-python if you need full GUI features elsewher
 faiss-cpu # Or faiss-gpu
 numpy
 python-dotenv 
+pyyaml
 streamlit 
 reportlab
 timm

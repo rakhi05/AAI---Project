@@ -1,113 +1,89 @@
 # answer_generator.py
-
 import logging
-from langchain_huggingface import HuggingFaceEndpoint
-from langchain_huggingface.chat_models import ChatHuggingFace
-from langchain_core.messages import HumanMessage             
 import config
+from openai import OpenAI 
 
 logger = logging.getLogger(__name__)
 logging.basicConfig(level=config.LOG_LEVEL, format=config.LOG_FORMAT)
+def initialize_llm():
+    provider = config.LLM_PROVIDER
 
-def format_prompt(query, retrieved_chunks_data):
+    if provider == "ollama":
+        logger.info(f"Initializing Ollama LLM: {config.OLLAMA_MODEL} @ {config.OLLAMA_BASE_URL}")
+        client = OpenAI(base_url=f"{config.OLLAMA_BASE_URL}/v1", api_key="ollama")
+        return client, config.OLLAMA_MODEL
+
+    elif provider == "openai":
+        if not config.OPENAI_API_KEY:
+            raise ValueError("OPENAI_API_KEY is not set.")
+        logger.info(f"Initializing OpenAI LLM: {config.OPENAI_MODEL}")
+        client = OpenAI(api_key=config.OPENAI_API_KEY)
+        return client, config.OPENAI_MODEL
+
+    elif provider == "vllm":
+        logger.info(f"Initializing vLLM: {config.VLLM_MODEL} @ {config.VLLM_BASE_URL}")
+        client = OpenAI(base_url=config.VLLM_BASE_URL, api_key=config.VLLM_API_KEY)
+        return client, config.VLLM_MODEL
+
+    else:
+        raise ValueError(f"Unknown LLM_PROVIDER: '{provider}'. Choose ollama, openai, or vllm.")
+
+
+def format_prompt(query, retrieved_chunks_data, chat_history=None):
     if not retrieved_chunks_data:
         context_str = "No relevant information found in the documents."
     else:
-        context_parts = []
-        for i, chunk_data in enumerate(retrieved_chunks_data):
-            source_info = f"[Source PDF: {chunk_data['metadata'].get('source_pdf', 'N/A')}, Page: {chunk_data['metadata'].get('page_number', 'N/A')}]"
-            context_parts.append(f"Context Chunk {i+1} {source_info}:\n{chunk_data['text']}")
-        context_str = "\n\n".join(context_parts)
+        parts = []
+        for i, chunk in enumerate(retrieved_chunks_data):
+            src = chunk['metadata'].get('source_pdf', 'N/A')
+            pg  = chunk['metadata'].get('page_number', 'N/A')
+            parts.append(f"Chunk {i+1} [Source: {src}, Page: {pg}]:{chunk['text']}")
+        context_str = "".join(parts)
 
-    prompt = f"""
-You are a helpful AI assistant. Answer the question based on the following context extracted from relevant documents.
-The context may contain tables that span multiple original pages but are now presented as a single merged text.
-Synthesize information from the entire provided context to answer comprehensively.
-If the context does not contain the answer, state that the information is not found in the provided documents.
+    system_message = ("You are a helpful AI assistant. Answer the question based on the following context extracted from relevant documents. "
+    "The context may contain tables that span multiple original pages but are now presented as a single merged text. "
+    "Synthesize information from the entire provided context to answer comprehensively. If required, refer all the extracted tables before arriving at the answer."
+    "If the context does not contain the answer, state that the information is not found in the provided documents.")
+    
+    # Build messages list
+    messages = [{"role": "system", "content": f"{system_message}\n\nContext:\n{context_str}"}]
+    
+    # Add chat history if provided
+    if chat_history:
+        messages.extend(chat_history)
+    
+    # Add current query
+    messages.append({"role": "user", "content": query})
+    
+    return messages
 
-Context from documents:
------------------------
-{context_str}
------------------------
 
-Question: {query}
-
-Helpful Answer:
-"""
-    return prompt
-
-def get_llm_answer(query, retrieved_chunks_data, llm_instance):
+def get_llm_answer(query, retrieved_chunks_data, llm_instance, chat_history=None):
+    """
+    llm_instance is now a (client, model_name) tuple returned by initialize_llm().
+    chat_history is a list of {"role": "user"|"assistant", "content": str} dicts.
+    """
     if not query:
-        logger.warning("Query is empty. Cannot generate answer.")
-        return "No query provided."
+        yield "No query provided."
+        return
     if llm_instance is None:
-        logger.error("LLM instance is not provided. Cannot generate answer.")
-        return "LLM not available."
+        yield "LLM not available."
+        return
 
-    prompt_string = format_prompt(query, retrieved_chunks_data) 
-    logger.debug(f"Formatted Prompt String for Chat LLM:\n{prompt_string}")
-
-    try:
-        logger.info(f"Sending prompt to Chat LLM for query: '{query[:100]}...'")
-        
-        messages = [HumanMessage(content=prompt_string)]
-        response_message = llm_instance.invoke(messages) 
-        
-        logger.info("Received response from Chat LLM.")
-        
-        if hasattr(response_message, 'content'):
-            return response_message.content
-        else:
-            logger.error(f"Unexpected response type from Chat LLM: {type(response_message)}. Full response: {response_message}")
-            return str(response_message) 
-
-    except Exception as e:
-        logger.error(f"Error during Chat LLM invocation: {e}", exc_info=True)
-        return "An error occurred while trying to generate an answer from the language model."
-
-
-def initialize_llm():
-    if not config.HF_TOKEN:
-        logger.error("Hugging Face API token (HF_TOKEN) is not set. LLM cannot be initialized.")
-        raise ValueError("HF_TOKEN not found. LLM initialization failed.")
+    client, model = llm_instance
+    messages = format_prompt(query, retrieved_chunks_data, chat_history)
 
     try:
-        logger.info(f"Initializing Chat LLM via HuggingFaceEndpoint: {config.LLM_REPO_ID}, Task: {config.LLM_TASK}")
-        endpoint = HuggingFaceEndpoint(
-            repo_id=config.LLM_REPO_ID,
-            task=config.LLM_TASK, # Make sure this is "conversational" in config.py
+        response = client.chat.completions.create(
+            model=model,
+            messages=messages,
             temperature=config.LLM_TEMPERATURE,
-            max_new_tokens=config.LLM_MAX_NEW_TOKENS,
-            huggingfacehub_api_token=config.HF_TOKEN
+            max_tokens=config.LLM_MAX_NEW_TOKENS,
+            stream=True
         )
-        chat_model = ChatHuggingFace(llm=endpoint) # Try this first.
-        logger.info("ChatHuggingFace LLM initialized successfully.")
-        return chat_model
+        for chunk in response:
+            if chunk.choices and chunk.choices[0].delta.content is not None:
+                yield chunk.choices[0].delta.content
     except Exception as e:
-        logger.error(f"Failed to initialize Chat LLM: {e}", exc_info=True)
-        raise
-
-
-if __name__ == '__main__':
-    # ... (This section remains the same for testing answer_generator.py directly) ...
-    logger.info("Starting Answer Generator example...")
-    try:
-        llm_service = initialize_llm()
-    except ValueError as e:
-        logger.error(f"LLM Initialization Error: {e}")
-        llm_service = None
-    except Exception as e:
-        logger.error(f"A general error occurred during LLM Initialization: {e}")
-        llm_service = None
-
-    if llm_service:
-        example_query = "What are the main challenges in adopting renewable energy?"
-        example_retrieved_data = [
-            {"text": "Sample context about energy challenges.", "metadata": {"source_pdf": "dummy.pdf", "page_number": 1}}
-        ]
-        logger.info(f"Generating answer for query: '{example_query}'")
-        answer = get_llm_answer(example_query, example_retrieved_data, llm_service)
-        logger.info(f"\n--- Generated Answer ---\n{answer}\n------------------------")
-    else:
-        logger.warning("LLM service not available. Skipping answer generation examples.")
-    logger.info("Answer Generator example finished.")
+        logger.error(f"LLM invocation error: {e}", exc_info=True)
+        yield "An error occurred while generating an answer."

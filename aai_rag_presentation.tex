@@ -1,0 +1,162 @@
+\documentclass[aspectratio=169, xcolor=table]{beamer}
+
+% Theme selection
+\usetheme{Madrid}
+\usecolortheme{whale}
+
+% Packages
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{tcolorbox}
+\usepackage{tikz}
+\usepackage{amsmath}
+
+% Setup title page
+\title[RAG in Government]{Empowering Government Operations}
+\subtitle{Leveraging Retrieval-Augmented Generation (RAG) LLMs for Circulars \& Beyond}
+\author[Airports Authority of India]{Airports Authority of India (AAI) Initiative}
+\date{\today}
+
+\begin{document}
+
+% Title Slide
+\begin{frame}
+    \titlepage
+\end{frame}
+
+% Slide 1: The Challenge
+\begin{frame}{The Challenge: Information Retrieval in Government}
+    \begin{itemize}
+        \setlength\itemsep{1em}
+        \item \textbf{Volume of Documents:} Government organizations like AAI generate thousands of circulars, notifications, and policy documents annually.
+        \item \textbf{Complex Navigation:} Retrieving specific clauses about allowances, seniority, or lease rules from years of accumulated PDFs is incredibly time-consuming.
+        \item \textbf{Keyword Limitations:} Traditional search engines fail when users do not know the exact keywords (e.g., searching for ``DA hike for executives'' might miss documents titled ``Dearness Allowance Installment'').
+        \item \textbf{Dependency on Domain Experts:} Administrative efficiency bottlenecks form when only a few veterans know exactly where policy exceptions are documented.
+    \end{itemize}
+\end{frame}
+
+% Slide 2: The Solution: RAG
+\begin{frame}{The Solution: Retrieval-Augmented Generation (RAG)}
+    \begin{block}{What is RAG?}
+        RAG perfectly combines the reasoning capabilities of Large Language Models (LLMs) with a secure, searchable database of your own internal documents.
+    \end{block}
+    
+    \vspace{0.5em}
+    \textbf{How it works:}
+    \begin{enumerate}
+        \item \textbf{Ingestion:} Government circulars (PDFs) are parsed, broken into chunks, and securely stored in a Vector Database.
+        \item \textbf{Retrieval:} When a user asks a question, the system finds the most relevant paragraphs.
+        \item \textbf{Generation:} The LLM reads only those relevant paragraphs and generates a precise, natural language answer.
+    \end{enumerate}
+    
+    \begin{alertblock}{Zero Hallucination Guarantee}
+    The LLM is strictly instructed to \textit{only} answer based on the retrieved circulars, ensuring factual accuracy.
+    \end{alertblock}
+\end{frame}
+
+% Slide 3: Motivation for AAI - QA from Circulars
+\begin{frame}{Primary Motivation: Question-Answering for AAI Circulars}
+    \begin{columns}
+        \column{0.6\textwidth}
+        \begin{itemize}
+            \item \textbf{Instant Policy Clarification:} Immediate answers to queries like \textit{``Summarize the latest rules on revised lease accommodation.''}
+            \item \textbf{Exact Citations:} The system provides the exact page number and document name of the circular, building trust.
+            \item \textbf{Complex Table Parsing:} Capable of understanding tabular data (e.g., Dearness Allowance instalments) nested deep within PDFs.
+            \item \textbf{Empowering Employees:} Self-service portals reduce the burden on HR and administrative departments.
+        \end{itemize}
+        
+        \column{0.4\textwidth}
+        \begin{tcolorbox}[colback=blue!5,colframe=blue!40!black,title=Example Query]
+            \textit{``What is the new DA percentage for board level executives as of April?''} \\
+            \vspace{0.5em}
+            \textbf{System:} Retrieves Circular No. 123, Page 2 $\rightarrow$ Generates direct numeric answer.
+        \end{tcolorbox}
+    \end{columns}
+\end{frame}
+
+% Slide 4: Security and Enterprise Deployment
+\begin{frame}{Data Security \& Enterprise Sovereign AI}
+    \textbf{Addressing Government Security Concerns:}
+    \vspace{1em}
+    \begin{itemize}
+        \setlength\itemsep{1em}
+        \item \textbf{100\% On-Premise / Private Cloud:} Models like Llama-3 (via vLLM) can be hosted entirely within the AAI intranet. No data ever leaves the organization.
+        \item \textbf{Role-Based Access Control (RBAC):} The RAG pipeline respects document permissions. A user only receives answers based on circulars they are authorized to view.
+        \item \textbf{Audit Trails:} Every query and retrieved source is logged, allowing administrators to monitor system usage and identify common organizational friction points.
+    \end{itemize}
+\end{frame}
+
+% Slide 5: Beyond Circulars - Expanding RAG at AAI
+\begin{frame}{Beyond Circulars: Other RAG Use Cases at AAI}
+    \begin{itemize}
+        \setlength\itemsep{1em}
+        \item \textbf{RTI Response Drafting:} Automatically sift through historical records and suggest draft responses for Right To Information (RTI) queries, minimizing manual workload.
+        \item \textbf{Airport Operational Manuals:} Provide Ground Staff and Air Traffic Control with an instant conversational interface to complex standard operating procedures (SOPs).
+        \item \textbf{Procurement \& Tender Analysis:} Compare incoming vendor bids against historical tender documents and AAI procurement guidelines to detect anomalies.
+        \item \textbf{Legal Case Preparation:} Assist the legal cell by rapidly surfacing past precedents, contracts, and dispute resolutions.
+    \end{itemize}
+\end{frame}
+
+% Slide 6: Broader AI Applications in AAI
+\begin{frame}{Broader AI Applications in AAI Operations}
+    \begin{columns}
+        \column{0.5\textwidth}
+        \textbf{Terminal \& Passenger Flow}
+        \begin{itemize}
+            \item \textbf{Predictive Maintenance:} AI-driven health monitoring for critical infrastructure like baggage handling systems and runway lighting.
+            \item \textbf{Crowd Management:} Computer vision and forecasting models to optimize security check queues and terminal resource allocation in real-time.
+        \end{itemize}
+        
+        \column{0.5\textwidth}
+        \textbf{Security \& Resource Optimization}
+        \begin{itemize}
+            \item \textbf{Video Analytics:} Automated anomaly detection (e.g., unattended baggage, perimeter breaches) on existing CCTV network feeds.
+            \item \textbf{Energy Efficiency:} Smart HVAC and lighting AI systems adjusting terminal climate control based on real-time flight schedules and footfall.
+        \end{itemize}
+    \end{columns}
+\end{frame}
+
+% Slide 7: Technical Constraints & Hardware Requirements
+\begin{frame}{Technical Constraints \& Hardware Setup}
+    \textbf{Scaling for 50--100 Concurrent Users}
+    \vspace{1em}
+    \begin{columns}
+        \column{0.5\textwidth}
+        \textbf{Inference Infrastructure (LLM Core)}
+        \begin{itemize}
+            \item \textbf{High-Throughput Serving:} Frameworks like vLLM require Continuous Batching to handle simultaneous user prompts.
+            \item \textbf{GPU Requirements:} To serve a \textasciitilde{}8B to 70B parameter model with low latency (under 2s), a cluster of 2x to 4x NVIDIA A100 (80GB) or H100 GPUs is recommended.
+            \item \textbf{Network:} High memory bandwidth (NVLink) between GPUs is crucial for fast generation.
+        \end{itemize}
+        
+        \column{0.5\textwidth}
+        \textbf{Retrieval \& Application Layer}
+        \begin{itemize}
+            \item \textbf{Vector Database:} High-memory CPU instances (e.g., 64GB+ RAM) for Milvus/Pinecone indices to ensure rapid document retrieval.
+            \item \textbf{Microservices:} FastAPI horizontally scaled across Kubernetes (K8s) pods to route concurrent requests without blocking.
+            \item \textbf{Semantic Caching:} Deploying Redis to instantly return answers for previously asked or identical queries.
+        \end{itemize}
+    \end{columns}
+\end{frame}
+
+% Slide 8: Conclusion
+\begin{frame}{Conclusion \& Way Forward}
+    \begin{block}{The Vision}
+        Transforming internal knowledge management from a static repository into an \textbf{interactive, intelligent assistant}.
+    \end{block}
+    
+    \vspace{1em}
+    \textbf{Next Steps for Deployment:}
+    \begin{enumerate}
+        \item Microservices architecture (FastAPI + Streamlit) ensures horizontal scalability.
+        \item High-Throughput Inference (vLLM) to handle hundreds of concurrent employee queries.
+        \item Continuous ingestion pipelines to automatically index new circulars as they are published.
+    \end{enumerate}
+    
+    \vspace{1em}
+    \centering
+    \Large \textbf{Thank You}
+\end{frame}
+
+\end{document}

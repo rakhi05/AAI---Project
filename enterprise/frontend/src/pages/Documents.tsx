@@ -11,8 +11,11 @@ import {
   CloudArrowUpIcon,
   ExclamationCircleIcon,
   ChevronLeftIcon,
+  SunIcon,
+  MoonIcon,
 } from '@heroicons/react/24/outline';
-import { documentsApi } from '../api/client';
+import { documentsApi, API_URL } from '../api/client';
+import { useAuth } from '../context/AuthContext';
 import toast from 'react-hot-toast';
 
 interface Document {
@@ -41,6 +44,7 @@ const fmt = (n: number) => n > 1024 * 1024 ? `${(n / 1024 / 1024).toFixed(1)} MB
 
 const Documents: React.FC = () => {
   const navigate = useNavigate();
+  const { theme, toggleTheme } = useAuth();
   const [documents, setDocuments] = useState<Document[]>([]);
   const [isLoading, setIsLoading] = useState(true);
   const [isDragging, setIsDragging] = useState(false);
@@ -105,6 +109,11 @@ const Documents: React.FC = () => {
   };
 
   const handleViewOcr = async (doc: Document) => {
+    // Open the original PDF in a new tab
+    const token = localStorage.getItem('token');
+    const pdfUrl = `${API_URL}/documents/${doc.id}/pdf?token=${token}`;
+    window.open(pdfUrl, '_blank');
+
     setSelectedDoc(doc);
     setOcrData(null);
     setActivePage(0);
@@ -150,6 +159,22 @@ const Documents: React.FC = () => {
               className="pl-9 pr-4 py-2 rounded-xl text-xs font-medium focus:outline-none transition-all duration-200 w-[200px] bg-slate-50 dark:bg-white/5 border border-slate-200/80 dark:border-white/10 text-slate-700 dark:text-slate-200 focus:border-sky-500/50 dark:focus:border-sky-500/50 focus:ring-4 focus:ring-sky-500/10 focus:bg-white dark:focus:bg-[#112240]"
             />
           </div>
+          <button
+            onClick={toggleTheme}
+            className="p-2 rounded-xl border transition-all duration-200 hover:scale-105 active:scale-95 flex items-center justify-center"
+            style={{
+              borderColor: theme === 'dark' ? 'rgba(255,255,255,0.08)' : 'rgba(14,165,233,0.2)',
+              color: theme === 'dark' ? '#F59E0B' : '#0EA5E9',
+              background: theme === 'dark' ? 'rgba(255,255,255,0.02)' : 'rgba(14,165,233,0.03)',
+            }}
+            title={theme === 'dark' ? 'Switch to Light Theme' : 'Switch to Dark Theme'}
+          >
+            {theme === 'dark' ? (
+              <SunIcon className="w-4 h-4 text-amber-400" />
+            ) : (
+              <MoonIcon className="w-4 h-4 text-sky-500" />
+            )}
+          </button>
           <button onClick={loadDocs}
             className="p-2 rounded-xl border text-slate-400 hover:text-sky-500 hover:border-sky-200 transition-all bg-white dark:bg-[#112240] border-slate-200/80 dark:border-white/10"
             title="Refresh">
@@ -280,7 +305,7 @@ const Documents: React.FC = () => {
                         {doc.status === 'completed' && (
                           <button onClick={() => handleViewOcr(doc)}
                             className="p-1.5 rounded-lg border text-slate-400 hover:text-sky-500 hover:border-sky-300 hover:bg-sky-500/10 border-slate-200/80 dark:border-white/10 transition-all"
-                            title="View OCR">
+                            title="View Document">
                             <EyeIcon className="w-3.5 h-3.5" />
                           </button>
                         )}

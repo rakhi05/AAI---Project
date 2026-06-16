@@ -135,11 +135,23 @@ We provide automated setup scripts for both Windows (`setup_enterprise_rag.bat`)
 
 For Linux, WSL2, or macOS hosts, use the interactive bash script.
 
+#### Prerequisites for a New System
+1. **Docker & Docker Compose**: Ensure Docker and Docker Compose are installed.
+2. **User Permissions**: Make sure your user belongs to the `docker` group to run docker commands without `sudo` (e.g., `sudo usermod -aG docker $USER`). Otherwise, you may need to run the script with administrative privileges.
+
 #### Usage
-Run the script to perform a complete interactive setup:
-```bash
-./setup_enterprise_rag.sh
-```
+1. Open a terminal and navigate to the project directory:
+   ```bash
+   cd "/path/to/enterprise"
+   ```
+2. Grant execute permissions to the script:
+   ```bash
+   chmod +x setup_enterprise_rag.sh
+   ```
+3. Run the interactive setup:
+   ```bash
+   ./setup_enterprise_rag.sh
+   ```
 
 #### CLI Administration Options
 The script also functions as a lifecycle manager for the application:
@@ -164,11 +176,28 @@ The script also functions as a lifecycle manager for the application:
 
 For native Windows host environments, use the interactive Command Prompt/PowerShell batch file.
 
+#### Prerequisites for a New System
+1. **Docker Desktop**: Install [Docker Desktop for Windows](https://docs.docker.com/desktop/install/windows-install/) and ensure the WSL2 backend is enabled. Start Docker Desktop and verify it is running.
+2. **PowerShell Script Execution Policy**: The setup batch file uses PowerShell internally to generate a random `JWT_SECRET` and check API health. If you are on a new Windows installation, PowerShell script execution is disabled by default. 
+   To enable it, open **PowerShell as Administrator** and run:
+   ```powershell
+   Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope LocalMachine
+   ```
+   *Note: If you do not have administrator rights, you can allow execution for your current user scope instead:*
+   ```powershell
+   Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+   ```
+
 #### Usage
-Run the batch file to perform a complete interactive setup:
-```powershell
-.\setup_enterprise_rag.bat
-```
+1. Open **Command Prompt (cmd)** or **PowerShell** and navigate to the project directory:
+   ```powershell
+   cd "C:\Users\Prateek\Desktop\AAI\AAI-RAG-VLLMTEST-BRANCH-vllmtest\enterprise"
+   ```
+2. Run the batch file:
+   ```powershell
+   .\setup_enterprise_rag.bat
+   ```
+   *(Alternatively, you can double-click the `setup_enterprise_rag.bat` file in File Explorer).*
 
 #### Script Execution Steps:
 1. **Prerequisite Verification**: Checks for Docker CLI, running Docker daemon, local Python (for local dev warning), Node.js (for local dev warning), and local Ollama (for external mode helper).
