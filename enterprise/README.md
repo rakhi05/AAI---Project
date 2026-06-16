@@ -135,12 +135,34 @@ We provide automated setup scripts for both Windows (`setup_enterprise_rag.bat`)
 
 For Linux, WSL2, or macOS hosts, use the interactive bash script.
 
-#### Prerequisites for a New System
-1. **Docker & Docker Compose**: Ensure Docker and Docker Compose are installed.
-2. **User Permissions**: Make sure your user belongs to the `docker` group to run docker commands without `sudo` (e.g., `sudo usermod -aG docker $USER`). Otherwise, you may need to run the script with administrative privileges.
+#### Prerequisites for a New System (macOS / Linux)
+1. **Docker Desktop**: Install [Docker Desktop for Mac](https://docs.docker.com/desktop/install/mac-install/) (supports Apple Silicon M1/M2/M3 or Intel). Ensure the Docker daemon is running.
+2. **Node.js & npm (v18+)**: Required on the host machine to build the React application bundles before containerization. You can check if they are installed via:
+   ```bash
+   node -v
+   npm -v
+   ```
+   *(If not installed, run `brew install node` using Homebrew or download it from the official [Node.js site](https://nodejs.org/)).*
+3. **User Permissions (Linux only)**: Make sure your user belongs to the `docker` group (e.g., `sudo usermod -aG docker $USER`). On macOS, this is handled automatically by Docker Desktop.
+
+#### Mandatory Frontend Build Step (Required for macOS / New Systems)
+Since the compiled React production assets (JavaScript and CSS bundles) are excluded from the git repository via `.gitignore`, you **must compile them locally** on your host machine before building the Docker containers:
+
+1. Open your terminal and navigate to the frontend directory:
+   ```bash
+   cd "/path/to/enterprise/frontend"
+   ```
+2. Install npm dependencies:
+   ```bash
+   npm install
+   ```
+3. Generate the build folder:
+   ```bash
+   npm run build
+   ```
 
 #### Usage
-1. Open a terminal and navigate to the project directory:
+1. Navigate back to the `enterprise` root directory:
    ```bash
    cd "/path/to/enterprise"
    ```
