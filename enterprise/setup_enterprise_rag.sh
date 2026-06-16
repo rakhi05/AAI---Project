@@ -354,7 +354,14 @@ create_admin_user() {
 
 # Display access information
 show_access_info() {
-    local ip_address=$(hostname -I | awk '{print $1}')
+    local ip_address
+    if command_exists ipconfig; then
+        # macOS compatibility fallback
+        ip_address=$(ipconfig getifaddr en0 2>/dev/null || ipconfig getifaddr en1 2>/dev/null || echo "localhost")
+    else
+        # Linux compatibility fallback
+        ip_address=$(hostname -I 2>/dev/null | awk '{print $1}' || echo "localhost")
+    fi
     
     echo ""
     echo "╔══════════════════════════════════════════════════════════════╗"
