@@ -60,11 +60,13 @@ async def startup_event():
     os.makedirs(settings.UPLOAD_DIR, exist_ok=True)
     db = SessionLocal()
     try:
-        user = db.query(User).filter(User.email == "lakshay7k@gmail.com").first()
-        if user and not user.is_admin:
-            user.is_admin = True
-            db.commit()
-            logger.info("Promoted existing user lakshay7k@gmail.com to admin")
+        admin_emails = [e.strip().lower() for e in settings.ADMIN_EMAILS.split(",")]
+        for email in admin_emails:
+            user = db.query(User).filter(User.email == email).first()
+            if user and not user.is_admin:
+                user.is_admin = True
+                db.commit()
+                logger.info(f"Promoted existing user {email} to admin")
     except Exception as e:
         logger.error(f"Failed to check/promote admin on startup: {e}")
     finally:
@@ -84,7 +86,8 @@ async def register(user: UserCreate, db: Session = Depends(get_db)):
         raise HTTPException(status_code=400, detail="Email already registered")
     
     hashed_password = get_password_hash(user.password)
-    is_admin = user.email.lower() == "lakshay7k@gmail.com"
+    admin_emails = [e.strip().lower() for e in settings.ADMIN_EMAILS.split(",")]
+    is_admin = user.email.lower() in admin_emails
     new_user = User(
         email=user.email,
         hashed_password=hashed_password,
@@ -149,6 +152,10 @@ async def upload_document(
     db.add(document)
     db.commit()
     db.refresh(document)
+    
+    import torch
+    if device == "cpu" and torch.cuda.is_available():
+        device = "cuda"
     
     # Queue processing task
     task = process_pdf_task.delay(document.id, file_path, table_model, device)
@@ -512,6 +519,9 @@ async def ocr_ablate(
     doc_id = request_data.get("document_id")
     page_num = request_data.get("page_number", 1)
     device = request_data.get("device", "cpu")
+    import torch
+    if device == "cpu" and torch.cuda.is_available():
+        device = "cuda"
     table_model = request_data.get("table_model", "microsoft/table-transformer-detection")
     if not doc_id:
         raise HTTPException(status_code=400, detail="document_id is required")
@@ -612,22 +622,23 @@ async def ocr_ablate(
                                 "bbox": [[float(coord) for coord in pt] for pt in bbox] if isinstance(bbox, (list, tuple)) else bbox
                             })
 
-                    detector = get_table_detector(table_model, device)
-                    table_detections = detector(image)
                     tables = []
-                    for table in table_detections:
-                        if table['score'] > 0.4:
-                            box = table['box']
-                            if isinstance(box, dict):
-                                bbox_coords = [float(box.get('xmin', 0)), float(box.get('ymin', 0)), float(box.get('xmax', 0)), float(box.get('ymax', 0))]
-                            elif isinstance(box, (list, tuple)):
-                                bbox_coords = [float(coord) for coord in box]
-                            else:
-                                bbox_coords = box
-                            tables.append({
-                                "bbox": bbox_coords,
-                                "confidence": float(table['score'])
-                            })
+                    if table_model not in ["easyocr", "nougat"]:
+                        detector = get_table_detector(table_model, device)
+                        table_detections = detector(image)
+                        for table in table_detections:
+                            if table['score'] > 0.4:
+                                box = table['box']
+                                if isinstance(box, dict):
+                                    bbox_coords = [float(box.get('xmin', 0)), float(box.get('ymin', 0)), float(box.get('xmax', 0)), float(box.get('ymax', 0))]
+                                elif isinstance(box, (list, tuple)):
+                                    bbox_coords = [float(coord) for coord in box]
+                                else:
+                                    bbox_coords = box
+                                tables.append({
+                                    "bbox": bbox_coords,
+                                    "confidence": float(table['score'])
+                                })
 
                     t1 = time.time()
                     results["table_transformer"] = {
@@ -1269,15 +1280,38 @@ async def get_landing_content():
 
 @app.post("/landing")
 async def save_landing_content(
-    content: dict,
+    payload: dict,
     db: Session = Depends(get_db),
     current_user: User = Depends(get_current_admin_user)
 ):
+    # Support both wrapped and raw payloads
+    content = payload
+    pin = None
+    password = None
+    
+    if "content" in payload:
+        content = payload["content"]
+        pin = payload.get("pin")
+        password = payload.get("password")
+        
+    from auth import verify_password
+    is_verified = False
+    
+    if pin and pin == settings.ADMIN_PIN:
+        is_verified = True
+    elif password and verify_password(password, current_user.hashed_password):
+        is_verified = True
+    else:
+        raise HTTPException(
+            status_code=status.HTTP_403_FORBIDDEN,
+            detail="Verification credentials (PIN or Password) are required to publish changes."
+        )
+        
     try:
         os.makedirs(os.path.dirname(LANDING_CONTENT_PATH), exist_ok=True)
         with open(LANDING_CONTENT_PATH, "w") as f:
             json.dump(content, f, indent=2)
-        return {"status": "success", "message": "Landing page content saved"}
+        return {"status": "success", "message": "Landing page content saved successfully"}
     except Exception as e:
         logger.error(f"Failed to save landing content: {e}")
         raise HTTPException(status_code=500, detail="Failed to save landing page content")

@@ -87,10 +87,13 @@ const OcrAblation: React.FC = () => {
     if (saved) {
       try {
         const parsed = JSON.parse(saved);
-        if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+        if (Array.isArray(parsed) && parsed.length > 0) {
+          if (!parsed.includes('easyocr')) parsed.push('easyocr');
+          return parsed;
+        }
       } catch (e) { console.error(e); }
     }
-    return ['microsoft/table-transformer-detection', 'microsoft/table-transformer-structure-recognition'];
+    return ['microsoft/table-transformer-detection', 'microsoft/table-transformer-structure-recognition', 'easyocr'];
   });
   const [selectedTableModel, setSelectedTableModel] = useState<string>('microsoft/table-transformer-detection');
   const [customModelName, setCustomModelName] = useState('');
@@ -529,7 +532,8 @@ const OcrAblation: React.FC = () => {
                           <option key={m} value={m}>
                             {m === 'microsoft/table-transformer-detection' ? 'Table Transformer Det (Default)'
                               : m === 'microsoft/table-transformer-structure-recognition' ? 'Table Transformer Struct'
-                                : m}
+                                : m === 'easyocr' ? 'EasyOCR Only (Non-Table / No Tables)'
+                                  : m}
                           </option>
                         ))}
                       </select>

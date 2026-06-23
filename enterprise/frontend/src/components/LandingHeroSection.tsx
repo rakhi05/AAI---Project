@@ -63,16 +63,31 @@ const LandingHeroSection: React.FC<LandingHeroSectionProps> = ({
         </div>
 
         <h1
-          className="text-5xl md:text-6xl font-black tracking-tight mb-4 leading-normal py-2 px-4 transition-all duration-500 hover:scale-105 hover:-translate-y-1 cursor-default select-none animate-text-gradient"
-          style={{
-            background: 'linear-gradient(90deg, #0ea5e9, #34d399, #0ea5e9)',
-            backgroundSize: '200% auto',
-            WebkitBackgroundClip: 'text',
-            WebkitTextFillColor: 'transparent',
-            backgroundClip: 'text',
-          }}
+          className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight mb-4 leading-normal py-2 px-4 transition-all duration-500 hover:scale-105 hover:-translate-y-1 cursor-default select-none whitespace-nowrap"
         >
-          AI @ AAI
+          <span
+            className="animate-text-gradient inline-block"
+            style={{
+              background: 'linear-gradient(90deg, #0ea5e9, #8b5cf6, #ec4899, #f59e0b, #34d399, #0ea5e9)',
+              backgroundSize: '400% auto',
+              WebkitBackgroundClip: 'text',
+              WebkitTextFillColor: 'transparent',
+              backgroundClip: 'text',
+            }}
+          >
+            AI{' '}
+            <span
+              className="mx-0.5"
+              style={{
+                fontSize: '0.82em',
+                fontWeight: 'bold',
+                verticalAlign: '0.07em',
+              }}
+            >
+              @
+            </span>{' '}
+            AAI
+          </span>
         </h1>
 
         {isEditing ? (

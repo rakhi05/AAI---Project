@@ -11,7 +11,7 @@ interface User {
 interface AuthContextType {
   user: User | null;
   token: string | null;
-  login: (email: string, password: string) => Promise<void>;
+  login: (email: string, password: string) => Promise<User>;
   register: (email: string, password: string, full_name: string) => Promise<void>;
   logout: () => void;
   isLoading: boolean;
@@ -53,8 +53,10 @@ export const AuthProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
     try {
       const response = await axios.get(`${API_URL}/auth/me`);
       setUser(response.data);
+      return response.data;
     } catch (error) {
       logout();
+      throw error;
     } finally {
       setIsLoading(false);
     }
@@ -66,7 +68,7 @@ export const AuthProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
     setToken(access_token);
     localStorage.setItem('token', access_token);
     axios.defaults.headers.common['Authorization'] = `Bearer ${access_token}`;
-    await fetchUser();
+    return await fetchUser();
   };
 
   const register = async (email: string, password: string, full_name: string) => {

@@ -14,7 +14,7 @@ import {
   SunIcon,
   MoonIcon,
 } from '@heroicons/react/24/outline';
-import { documentsApi, API_URL } from '../api/client';
+import { documentsApi, ocrApi, API_URL } from '../api/client';
 import { useAuth } from '../context/AuthContext';
 import toast from 'react-hot-toast';
 
@@ -55,6 +55,9 @@ const Documents: React.FC = () => {
   const [isLoadingOcr, setIsLoadingOcr] = useState(false);
   const [activePage, setActivePage] = useState(0);
   const [searchTerm, setSearchTerm] = useState('');
+  const [selectedTableModel, setSelectedTableModel] = useState<string>('microsoft/table-transformer-detection');
+  const [selectedDevice, setSelectedDevice] = useState<string>('cpu');
+  const [availableDevices, setAvailableDevices] = useState<string[]>(['cpu']);
   const fileInputRef = useRef<HTMLInputElement>(null);
   const dropRef = useRef<HTMLDivElement>(null);
 
@@ -64,11 +67,24 @@ const Documents: React.FC = () => {
     finally { setIsLoading(false); }
   }, []);
 
+  const loadDevices = useCallback(async () => {
+    try {
+      const r = await ocrApi.getDevices();
+      setAvailableDevices(r.data.devices);
+      if (r.data.devices.includes('cuda')) {
+        setSelectedDevice('cuda');
+      } else if (r.data.devices.includes('mps')) {
+        setSelectedDevice('mps');
+      }
+    } catch { console.error('Failed to load devices'); }
+  }, []);
+
   useEffect(() => {
     loadDocs();
+    loadDevices();
     const interval = setInterval(loadDocs, 15000);
     return () => clearInterval(interval);
-  }, [loadDocs]);
+  }, [loadDocs, loadDevices]);
 
   const handleDragOver = (e: React.DragEvent) => { e.preventDefault(); setIsDragging(true); };
   const handleDragLeave = (e: React.DragEvent) => { e.preventDefault(); if (!dropRef.current?.contains(e.relatedTarget as Node)) setIsDragging(false); };
@@ -89,7 +105,7 @@ const Documents: React.FC = () => {
     const toastId = toast.loading(`Uploading ${files.length} file(s)...`);
     try {
       for (let i = 0; i < files.length; i++) {
-        await documentsApi.upload(files[i]);
+        await documentsApi.upload(files[i], selectedTableModel, selectedDevice);
         setUploadProgress(Math.round(((i + 1) / files.length) * 100));
       }
       toast.success(`${files.length} file(s) uploaded!`, { id: toastId });
@@ -194,6 +210,44 @@ const Documents: React.FC = () => {
       <div className="flex flex-1 overflow-hidden">
         {/* ── Left: Upload + Table ── */}
         <div className="flex-1 flex flex-col overflow-hidden p-6 gap-4 min-w-0">
+
+          {/* Settings Bar */}
+          <div className="shrink-0 p-4 rounded-2xl border bg-white/70 dark:bg-[#112240]/40 border-slate-200/80 dark:border-white/10 flex flex-wrap gap-4 items-center justify-between">
+            <div className="flex flex-wrap gap-4 items-center">
+              <div>
+                <label className="block text-[9px] font-black text-slate-400 uppercase tracking-widest mb-1.5">
+                  Layout & Table Analyzer
+                </label>
+                <select
+                  value={selectedTableModel}
+                  onChange={e => setSelectedTableModel(e.target.value)}
+                  className="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-700 dark:text-slate-200 bg-white dark:bg-[#112240] border border-slate-200 dark:border-white/10 focus:outline-none transition-all duration-200 focus:border-sky-500/50 appearance-none cursor-pointer"
+                >
+                  <option value="microsoft/table-transformer-detection">Table Transformer + EasyOCR (Default)</option>
+                  <option value="easyocr">EasyOCR Only (Non-Table / No Tables)</option>
+                  <option value="surya">Surya Layout (Layout-Aware)</option>
+                  <option value="nougat">Nougat (Math / Scientific)</option>
+                </select>
+              </div>
+              <div>
+                <label className="block text-[9px] font-black text-slate-400 uppercase tracking-widest mb-1.5">
+                  Compute Device
+                </label>
+                <select
+                  value={selectedDevice}
+                  onChange={e => setSelectedDevice(e.target.value)}
+                  className="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-700 dark:text-slate-200 bg-white dark:bg-[#112240] border border-slate-200 dark:border-white/10 focus:outline-none transition-all duration-200 focus:border-sky-500/50 appearance-none cursor-pointer"
+                >
+                  <option value="cpu">CPU (Intel / AMD)</option>
+                  {availableDevices.includes('cuda') && <option value="cuda">CUDA (NVIDIA GPU)</option>}
+                  {availableDevices.includes('mps') && <option value="mps">MPS (Apple Silicon)</option>}
+                </select>
+              </div>
+            </div>
+            <div className="text-[10px] text-slate-400 font-bold uppercase tracking-wider hidden sm:block">
+              ⚡ Ingestion Profile
+            </div>
+          </div>
 
           {/* Upload Zone */}
           <div ref={dropRef} onDragOver={handleDragOver} onDragLeave={handleDragLeave} onDrop={handleDrop}

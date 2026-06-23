@@ -74,32 +74,19 @@ const Header: React.FC<HeaderProps> = ({
           </button>
 
           {/* Admin Edit Controls */}
-          {user?.is_admin && onStartEditing && onCancelEditing && (
-            <button
-              onClick={isEditing ? onCancelEditing : onStartEditing}
+          {user?.is_admin && (
+            <Link
+              to="/admin/dashboard"
               className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold border transition-all"
-              style={
-                isEditing
-                  ? { borderColor: 'rgba(239,68,68,0.3)', color: '#EF4444', background: 'rgba(239,68,68,0.06)' }
-                  : {
-                    borderColor: theme === 'dark' ? 'rgba(255,255,255,0.08)' : 'rgba(14,165,233,0.2)',
-                    color: theme === 'dark' ? '#94A3B8' : '#0EA5E9',
-                    background: 'transparent',
-                  }
-              }
+              style={{
+                borderColor: theme === 'dark' ? 'rgba(255,255,255,0.08)' : 'rgba(14,165,233,0.2)',
+                color: theme === 'dark' ? '#94A3B8' : '#0EA5E9',
+                background: 'transparent',
+              }}
             >
-              {isEditing ? (
-                <>
-                  <XMarkIcon className="w-3.5 h-3.5" />
-                  <span>Exit Edit</span>
-                </>
-              ) : (
-                <>
-                  <PencilIcon className="w-3.5 h-3.5" />
-                  <span>Edit Page</span>
-                </>
-              )}
-            </button>
+              <PencilIcon className="w-3.5 h-3.5" />
+              <span>Visual Editor</span>
+            </Link>
           )}
 
           {/* User Profile / Access Actions */}

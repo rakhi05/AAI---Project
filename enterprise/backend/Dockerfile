@@ -13,10 +13,12 @@ RUN apt-get update && apt-get install -y \
     libgomp1 \
     && rm -rf /var/lib/apt/lists/*
 
-# Copy requirements and install Python dependencies
+# Install PyTorch CPU first to keep build size small and fast
+RUN pip install --no-cache-dir --retries 10 --timeout 120 torch==2.3.1 torchvision==0.18.1 --index-url https://download.pytorch.org/whl/cpu
+
+# Copy requirements and install other Python dependencies
 COPY requirements.txt .
-RUN pip install --no-cache-dir --default-timeout=1000 torch==2.1.2 torchvision --index-url https://download.pytorch.org/whl/cu121
-RUN pip install --no-cache-dir -r requirements.txt
+RUN pip install --no-cache-dir -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cu121
 
 # Copy application code
 COPY . .

@@ -180,6 +180,154 @@ def save_ocr_output_logs(pdf_path: str, pages_data: List[Dict[str, Any]]):
     except Exception as e:
         logger.error(f"Failed to save OCR logs for {pdf_path}: {e}")
 
+def sort_ocr_blocks(blocks: List[Dict], page_width: float) -> List[Dict]:
+    """Sort text blocks to preserve column order in multi-column layouts"""
+    if not blocks:
+        return []
+    
+    if not page_width or page_width <= 0:
+        return sorted(blocks, key=lambda b: min(pt[1] for pt in b["bbox"]))
+        
+    def get_bounds(bbox):
+        xs = [pt[0] for pt in bbox]
+        ys = [pt[1] for pt in bbox]
+        return min(xs), max(xs), min(ys), max(ys)
+        
+    mid_x = page_width / 2.0
+    left_boundary = mid_x - (page_width * 0.05)
+    right_boundary = mid_x + (page_width * 0.05)
+    
+    left_count = 0
+    right_count = 0
+    crossing_count = 0
+    
+    for b in blocks:
+        xmin, xmax, _, _ = get_bounds(b["bbox"])
+        if xmax <= right_boundary:
+            left_count += 1
+        elif xmin >= left_boundary:
+            right_count += 1
+        else:
+            crossing_count += 1
+            
+    is_double_column = (left_count > 2 and right_count > 2 and 
+                        (left_count + right_count) > 2 * crossing_count)
+                        
+    if not is_double_column:
+        # Sort top-to-bottom, left-to-right
+        return sorted(blocks, key=lambda b: (min(pt[1] for pt in b["bbox"]), min(pt[0] for pt in b["bbox"])))
+        
+    headers = []
+    footers = []
+    left_col = []
+    right_col = []
+    
+    # Estimate min/max vertical coordinates to determine page height boundaries
+    ys = []
+    for b in blocks:
+        _, _, ymin, ymax = get_bounds(b["bbox"])
+        ys.extend([ymin, ymax])
+    min_y = min(ys) if ys else 0
+    max_y = max(ys) if ys else 1000
+    page_height = max_y - min_y
+    
+    header_limit = min_y + (page_height * 0.12)
+    footer_limit = max_y - (page_height * 0.12)
+    
+    for b in blocks:
+        xmin, xmax, ymin, ymax = get_bounds(b["bbox"])
+        
+        # Header/Footer check
+        if ymax < header_limit and (xmax - xmin) > page_width * 0.5:
+            headers.append(b)
+        elif ymin > footer_limit and (xmax - xmin) > page_width * 0.5:
+            footers.append(b)
+        # Column checks
+        elif xmax <= mid_x + (page_width * 0.05):
+            left_col.append(b)
+        elif xmin >= mid_x - (page_width * 0.05):
+            right_col.append(b)
+        else:
+            center_x = (xmin + xmax) / 2.0
+            if center_x < mid_x:
+                left_col.append(b)
+            else:
+                right_col.append(b)
+                
+    headers_sorted = sorted(headers, key=lambda b: (min(pt[1] for pt in b["bbox"]), min(pt[0] for pt in b["bbox"])))
+    footers_sorted = sorted(footers, key=lambda b: (min(pt[1] for pt in b["bbox"]), min(pt[0] for pt in b["bbox"])))
+    left_sorted = sorted(left_col, key=lambda b: min(pt[1] for pt in b["bbox"]))
+    right_sorted = sorted(right_col, key=lambda b: min(pt[1] for pt in b["bbox"]))
+    
+    return headers_sorted + left_sorted + right_sorted + footers_sorted
+
+def extract_table_cells_and_format(table_bbox: List[float], inside_blocks: List[Dict]) -> tuple:
+    """Group EasyOCR text blocks within a table bounding box into rows and format as a Markdown table"""
+    if not inside_blocks:
+        return [], []
+        
+    def get_y_center(b):
+        ys = [pt[1] for pt in b["bbox"]]
+        return (min(ys) + max(ys)) / 2.0
+        
+    inside_blocks_sorted = sorted(inside_blocks, key=get_y_center)
+    
+    heights = []
+    for b in inside_blocks_sorted:
+        ys = [pt[1] for pt in b["bbox"]]
+        heights.append(max(ys) - min(ys))
+    avg_height = sum(heights) / len(heights) if heights else 15
+    row_threshold = avg_height * 0.8
+    
+    rows = []
+    current_row = []
+    current_y_center = None
+    
+    for b in inside_blocks_sorted:
+        y_center = get_y_center(b)
+        if not current_row:
+            current_row.append(b)
+            current_y_center = y_center
+        else:
+            if abs(y_center - current_y_center) < row_threshold:
+                current_row.append(b)
+                current_y_center = sum(get_y_center(x) for x in current_row) / len(current_row)
+            else:
+                rows.append(current_row)
+                current_row = [b]
+                current_y_center = y_center
+    if current_row:
+        rows.append(current_row)
+        
+    markdown_rows = []
+    if not rows:
+        return [], []
+        
+    num_cols = max(len(r) for r in rows)
+    if num_cols == 0:
+        return [], []
+        
+    sorted_rows = []
+    for r in rows:
+        sorted_r = sorted(r, key=lambda b: min(pt[0] for pt in b["bbox"]))
+        sorted_rows.append([b["text"].replace("|", "\\|") for b in sorted_r])
+        
+    header_cells = sorted_rows[0]
+    if len(header_cells) < num_cols:
+        header_cells += [""] * (num_cols - len(header_cells))
+    markdown_rows.append("| " + " | ".join(header_cells) + " |")
+    
+    markdown_rows.append("| " + " | ".join(["---"] * num_cols) + " |")
+    
+    start_idx = 1 if len(sorted_rows) > 1 else 0
+    for r in sorted_rows[start_idx:]:
+        cells = r
+        if len(cells) < num_cols:
+            cells += [""] * (num_cols - len(cells))
+        markdown_rows.append("| " + " | ".join(cells) + " |")
+        
+    return markdown_rows, inside_blocks
+
 def extract_content_from_pdf(pdf_path: str, table_model: str = None, task_instance = None, document_id: int = None, db = None, device: str = "cpu") -> List[Dict[str, Any]]:
     """Extract text, tables, and OCR content from PDF, using native digital text fallback if available"""
     pages_data = []
@@ -268,8 +416,9 @@ def extract_content_from_pdf(pdf_path: str, table_model: str = None, task_instan
                     model_data = ablation_results[chosen_model]
                     
                     # Read blocks
+                    all_ocr_blocks = []
                     for b in model_data.get("blocks", []):
-                        page_content.append({
+                        all_ocr_blocks.append({
                             "type": "plain_text",
                             "text": b.get("text", ""),
                             "confidence": float(b.get("confidence", 1.0)),
@@ -277,18 +426,58 @@ def extract_content_from_pdf(pdf_path: str, table_model: str = None, task_instan
                         })
                     
                     # Read tables
+                    detected_tables = []
                     for t in model_data.get("tables", []):
-                        page_content.append({
+                        detected_tables.append({
                             "type": "table",
                             "bbox": t.get("bbox", []),
                             "confidence": float(t.get("confidence", 1.0)),
                             "extracted_text_list": t.get("extracted_text_list", [])
                         })
                         
+                    # Process table cells reconstruction and layout sorting
+                    final_tables = []
+                    consumed_indices = set()
+                    for table in detected_tables:
+                        t_xmin, t_ymin, t_xmax, t_ymax = table["bbox"]
+                        table_blocks = []
+                        for idx, b in enumerate(all_ocr_blocks):
+                            xs = [pt[0] for pt in b["bbox"]]
+                            ys = [pt[1] for pt in b["bbox"]]
+                            if not xs or not ys:
+                                continue
+                            b_xmin, b_xmax, b_ymin, b_ymax = min(xs), max(xs), min(ys), max(ys)
+                            b_cx = (b_xmin + b_xmax) / 2.0
+                            b_cy = (b_ymin + b_ymax) / 2.0
+                            
+                            if t_xmin <= b_cx <= t_xmax and t_ymin <= b_cy <= t_ymax:
+                                table_blocks.append(b)
+                                consumed_indices.add(idx)
+                                
+                        markdown_rows, _ = extract_table_cells_and_format(table["bbox"], table_blocks)
+                        table["extracted_text_list"] = markdown_rows
+                        final_tables.append(table)
+                        
+                    remaining_blocks = [b for idx, b in enumerate(all_ocr_blocks) if idx not in consumed_indices]
+                    
+                    p_obj = doc.load_page(page_idx)
+                    p_width = float(p_obj.rect.width) if p_obj else 612.0
+                    sorted_remaining = sort_ocr_blocks(remaining_blocks, p_width)
+                    
+                    def get_ymin(item):
+                        if item.get("type") == "table":
+                            return item["bbox"][1]
+                        else:
+                            ys = [pt[1] for pt in item["bbox"]]
+                            return min(ys) if ys else 0
+                            
+                    combined = sorted_remaining + final_tables
+                    combined.sort(key=get_ymin)
+                    
                     pages_data.append({
                         "page_number": page_num,
                         "source_pdf": pdf_path,
-                        "content": page_content
+                        "content": combined
                     })
                     continue  # Skip native / OCR logic for this page
             
@@ -363,12 +552,13 @@ def extract_content_from_pdf(pdf_path: str, table_model: str = None, task_instan
                         table_results = []
                 
                 # Process OCR results
+                all_ocr_blocks = []
                 for detection in ocr_results:
                     bbox, text, conf = detection[0], detection[1], detection[2]
                     if conf > 0.5 and text.strip():
                         # Convert bbox coords to standard python types if they are numpy/etc
                         serializable_bbox = [[float(coord) for coord in pt] for pt in bbox] if isinstance(bbox, (list, tuple)) else bbox
-                        page_content.append({
+                        all_ocr_blocks.append({
                             "type": "plain_text",
                             "text": text,
                             "confidence": float(conf),
@@ -376,6 +566,7 @@ def extract_content_from_pdf(pdf_path: str, table_model: str = None, task_instan
                         })
                 
                 # Process detected tables (simplified)
+                detected_tables = []
                 for table in table_results:
                     if table['score'] > 0.4:
                         box = table['box']
@@ -385,12 +576,52 @@ def extract_content_from_pdf(pdf_path: str, table_model: str = None, task_instan
                             bbox_coords = [float(coord) for coord in box]
                         else:
                             bbox_coords = box
-                        page_content.append({
+                        detected_tables.append({
                             "type": "table",
                             "bbox": bbox_coords,
                             "confidence": float(table['score']),
-                            "extracted_text_list": []  # Placeholder
+                            "extracted_text_list": []
                         })
+                        
+                # Perform cell extraction and layout sorting
+                final_tables = []
+                consumed_indices = set()
+                for table in detected_tables:
+                    t_xmin, t_ymin, t_xmax, t_ymax = table["bbox"]
+                    table_blocks = []
+                    for idx, b in enumerate(all_ocr_blocks):
+                        xs = [pt[0] for pt in b["bbox"]]
+                        ys = [pt[1] for pt in b["bbox"]]
+                        if not xs or not ys:
+                            continue
+                        b_xmin, b_xmax, b_ymin, b_ymax = min(xs), max(xs), min(ys), max(ys)
+                        b_cx = (b_xmin + b_xmax) / 2.0
+                        b_cy = (b_ymin + b_ymax) / 2.0
+                        
+                        if t_xmin <= b_cx <= t_xmax and t_ymin <= b_cy <= t_ymax:
+                            table_blocks.append(b)
+                            consumed_indices.add(idx)
+                            
+                    markdown_rows, _ = extract_table_cells_and_format(table["bbox"], table_blocks)
+                    table["extracted_text_list"] = markdown_rows
+                    final_tables.append(table)
+                    
+                remaining_blocks = [b for idx, b in enumerate(all_ocr_blocks) if idx not in consumed_indices]
+                
+                page_width = float(pix.width) if pix else 612.0
+                sorted_remaining = sort_ocr_blocks(remaining_blocks, page_width)
+                
+                def get_ymin(item):
+                    if item.get("type") == "table":
+                        return item["bbox"][1]
+                    else:
+                        ys = [pt[1] for pt in item["bbox"]]
+                        return min(ys) if ys else 0
+                        
+                combined = sorted_remaining + final_tables
+                combined.sort(key=get_ymin)
+                
+                page_content = combined
                 
                 # Free up memory immediately
                 pix = None
@@ -415,7 +646,7 @@ def extract_content_from_pdf(pdf_path: str, table_model: str = None, task_instan
     return pages_data
 
 def group_content_to_blocks(pages_data: List[Dict]) -> List[Dict]:
-    """Group extracted content into contextual blocks"""
+    """Group extracted content into contextual blocks, treating tables as separate blocks"""
     blocks = []
     
     for page_data in pages_data:
@@ -423,10 +654,8 @@ def group_content_to_blocks(pages_data: List[Dict]) -> List[Dict]:
         current_group = []
         
         for item in page_content:
-            current_group.append(item)
-            
-            # Simple grouping logic
-            if item.get('type') == 'table' or len(current_group) > 5:
+            if item.get('type') == 'table':
+                # Flush the current group before starting a table block
                 if current_group:
                     text_parts = [
                         i['text'] for i in current_group 
@@ -444,8 +673,44 @@ def group_content_to_blocks(pages_data: List[Dict]) -> List[Dict]:
                             }
                         })
                     current_group = []
-        
-        # Don't forget remaining items
+                
+                # Add table block as its own separate chunk
+                extracted_text_list = item.get('extracted_text_list', [])
+                if extracted_text_list:
+                    table_md = '\n'.join(extracted_text_list)
+                    blocks.append({
+                        'text': table_md,
+                        'source_pdf': page_data['source_pdf'],
+                        'page_number': page_data['page_number'],
+                        'type': 'table',
+                        'metadata': {
+                            'page': page_data['page_number'],
+                            'source': os.path.basename(page_data['source_pdf'])
+                        }
+                    })
+                continue
+                
+            current_group.append(item)
+            if len(current_group) > 5:
+                if current_group:
+                    text_parts = [
+                        i['text'] for i in current_group 
+                        if i.get('type') == 'plain_text'
+                    ]
+                    if text_parts:
+                        blocks.append({
+                            'text': ' '.join(text_parts),
+                            'source_pdf': page_data['source_pdf'],
+                            'page_number': page_data['page_number'],
+                            'type': 'text',
+                            'metadata': {
+                                'page': page_data['page_number'],
+                                'source': os.path.basename(page_data['source_pdf'])
+                            }
+                        })
+                    current_group = []
+                    
+        # Flush remaining items
         if current_group:
             text_parts = [
                 i['text'] for i in current_group 
@@ -462,7 +727,7 @@ def group_content_to_blocks(pages_data: List[Dict]) -> List[Dict]:
                         'source': os.path.basename(page_data['source_pdf'])
                     }
                 })
-    
+                
     return blocks
 
 def update_db_progress(db, document_id: int, progress: int, status_text: str = None):
@@ -481,6 +746,11 @@ def update_db_progress(db, document_id: int, progress: int, status_text: str = N
 @celery_app.task(bind=True, max_retries=3)
 def process_pdf_task(self, document_id: int, file_path: str, table_model: str = None, device: str = "cpu"):
     """Celery task to process PDF document"""
+    import torch
+    if device == "cpu" and torch.cuda.is_available():
+        logger.info("CUDA is available. Auto-promoting OCR processing device from cpu to cuda.")
+        device = "cuda"
+
     # Resolve file path compatibility between host and docker container
     if not os.path.exists(file_path):
         basename = os.path.basename(file_path)

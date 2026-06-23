@@ -8,8 +8,8 @@ redis==5.0.1
 celery==5.3.6
 weaviate-client==3.26.2
 sentence-transformers==2.2.2
-transformers==4.37.0
-torch==2.1.2
+transformers>=4.41.0
+# torch==2.3.1 (installed separately in Dockerfile to use GPU wheels)
 easyocr==1.7.0
 pdf2image==1.17.0
 PyMuPDF==1.23.8
@@ -17,7 +17,7 @@ Pillow==10.2.0
 numpy==1.26.3
 python-jose[cryptography]==3.3.0
 bcrypt==4.1.2
-pydantic==2.5.3
+pydantic>=2.7.1
 pydantic-settings==2.1.0
 python-dotenv==1.0.0
 httpx==0.26.0
@@ -29,5 +29,5 @@ tqdm==4.66.1
 
 huggingface-hub==0.25.2
 beautifulsoup4==4.12.3
-# surya-ocr is optional — install manually if Surya OCR ablation mode is needed
-# surya-ocr==0.6.0
+python-Levenshtein==0.25.1
+surya-ocr==0.6.0

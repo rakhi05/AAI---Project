@@ -114,6 +114,8 @@ def get_easyocr(device: str = "cpu"):
 
 def get_table_detector(model_name: str = "microsoft/table-transformer-detection", device: str = "cpu"):
     global _table_detectors
+    if model_name in ["easyocr", "nougat"]:
+        return model_name
     cache_key = (model_name, device)
     if cache_key not in _table_detectors:
         from transformers import pipeline
@@ -184,22 +186,23 @@ def run_ocr_ablation(file_path: str, page_number: int, device: str = "cpu", tabl
                     "bbox": [[float(coord) for coord in pt] for pt in bbox] if isinstance(bbox, (list, tuple)) else bbox
                 })
 
-        detector = get_table_detector(table_model, device)
-        table_detections = detector(image)
         tables = []
-        for table in table_detections:
-            if table['score'] > 0.4:
-                box = table['box']
-                if isinstance(box, dict):
-                    bbox_coords = [float(box.get('xmin', 0)), float(box.get('ymin', 0)), float(box.get('xmax', 0)), float(box.get('ymax', 0))]
-                elif isinstance(box, (list, tuple)):
-                    bbox_coords = [float(coord) for coord in box]
-                else:
-                    bbox_coords = box
-                tables.append({
-                    "bbox": bbox_coords,
-                    "confidence": float(table['score'])
-                })
+        if table_model not in ["easyocr", "nougat"]:
+            detector = get_table_detector(table_model, device)
+            table_detections = detector(image)
+            for table in table_detections:
+                if table['score'] > 0.4:
+                    box = table['box']
+                    if isinstance(box, dict):
+                        bbox_coords = [float(box.get('xmin', 0)), float(box.get('ymin', 0)), float(box.get('xmax', 0)), float(box.get('ymax', 0))]
+                    elif isinstance(box, (list, tuple)):
+                        bbox_coords = [float(coord) for coord in box]
+                    else:
+                        bbox_coords = box
+                    tables.append({
+                        "bbox": bbox_coords,
+                        "confidence": float(table['score'])
+                    })
 
         t1 = time.time()
         results["table_transformer"] = {

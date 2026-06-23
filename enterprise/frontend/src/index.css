@@ -1067,20 +1067,23 @@
 @keyframes text-gradient-move {
   0% {
     background-position: 0% 50%;
+    transform: translateX(-10px);
   }
 
   50% {
     background-position: 100% 50%;
+    transform: translateX(10px);
   }
 
   100% {
     background-position: 0% 50%;
+    transform: translateX(-10px);
   }
 }
 
 .animate-text-gradient {
-  background-size: 200% auto;
-  animation: text-gradient-move 5s ease infinite;
+  background-size: 400% auto;
+  animation: text-gradient-move 6s ease-in-out infinite;
 }
 
 /* ══════════════════════════════════════════════
@@ -1218,8 +1221,32 @@
   animation: spin-slow 120s linear infinite;
 }
 
+/* ═══════════════════════════════════════════════════════════
+   VISUAL BUILDER PREVIEW OVERRIDES
+═══════════════════════════════════════════════════════════ */
+.editor-preview-mode .reveal {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+}
 
+.editor-preview-mode .animate-scale-in {
+  opacity: 1 !important;
+  transform: none !important;
+  animation: none !important;
+}
 
+.editor-preview-mode .animate-fade-in-up {
+  opacity: 1 !important;
+  transform: none !important;
+  animation: none !important;
+}
 
+.editor-preview-mode .animate-fade-in {
+  opacity: 1 !important;
+  animation: none !important;
+}
 
-
+.editor-preview-mode .animate-text-gradient {
+  animation: none !important;
+}

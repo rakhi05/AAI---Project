@@ -29,6 +29,10 @@ class Settings(BaseSettings):
     JWT_ALGORITHM: str = "HS256"
     JWT_EXPIRATION_HOURS: int = 24
     
+    # Admin Settings
+    ADMIN_PIN: str = "8888"
+    ADMIN_EMAILS: str = "lakshay7k@gmail.com,admin@aai.aero,editor@aai.aero"
+    
     # File Upload
     MAX_FILE_SIZE_MB: int = 50
     UPLOAD_DIR: str = "./uploads"
