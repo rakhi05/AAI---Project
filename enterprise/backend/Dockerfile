@@ -13,8 +13,8 @@ RUN apt-get update && apt-get install -y \
     libgomp1 \
     && rm -rf /var/lib/apt/lists/*
 
-# Install PyTorch CPU first to keep build size small and fast
-RUN pip install --no-cache-dir --retries 10 --timeout 120 torch==2.3.1 torchvision==0.18.1 --index-url https://download.pytorch.org/whl/cpu
+# Install PyTorch with CUDA support
+RUN pip install --no-cache-dir --default-timeout=1000 torch==2.3.1 torchvision==0.18.1 --index-url https://download.pytorch.org/whl/cu121
 
 # Copy requirements and install other Python dependencies
 COPY requirements.txt .
@@ -27,4 +27,4 @@ COPY . .
 EXPOSE 8000
 
 # Run with uvicorn
-CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "4"]
+CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "1"]

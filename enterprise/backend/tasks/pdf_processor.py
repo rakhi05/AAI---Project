@@ -730,11 +730,13 @@ def group_content_to_blocks(pages_data: List[Dict]) -> List[Dict]:
                 
     return blocks
 
-def update_db_progress(db, document_id: int, progress: int, status_text: str = None):
+def update_db_progress(db, document_id: int, progress: int, status_text: str = None, status: str = None):
     try:
         task = db.query(ProcessingTask).filter(ProcessingTask.document_id == document_id).first()
         if task:
             task.progress = progress
+            if status:
+                task.status = status
             if status_text:
                 if not task.result:
                     task.result = {}
@@ -750,6 +752,8 @@ def process_pdf_task(self, document_id: int, file_path: str, table_model: str = 
     if device == "cpu" and torch.cuda.is_available():
         logger.info("CUDA is available. Auto-promoting OCR processing device from cpu to cuda.")
         device = "cuda"
+
+    is_celery = self is not None and hasattr(self, "request") and self.request.id is not None
 
     # Resolve file path compatibility between host and docker container
     if not os.path.exists(file_path):
@@ -771,8 +775,9 @@ def process_pdf_task(self, document_id: int, file_path: str, table_model: str = 
     db = Session()
     
     # Update task status
-    self.update_state(state='PROGRESS', meta={'progress': 10, 'status': 'Starting extraction'})
-    update_db_progress(db, document_id, 10, 'Starting extraction')
+    if is_celery:
+        self.update_state(state='PROGRESS', meta={'progress': 10, 'status': 'Starting extraction'})
+    update_db_progress(db, document_id, 10, 'Starting extraction', status="processing")
     
     try:
         # Get document
@@ -785,17 +790,20 @@ def process_pdf_task(self, document_id: int, file_path: str, table_model: str = 
         db.commit()
         
         # Extract content
-        self.update_state(state='PROGRESS', meta={'progress': 30, 'status': 'Extracting content from PDF'})
+        if is_celery:
+            self.update_state(state='PROGRESS', meta={'progress': 30, 'status': 'Extracting content from PDF'})
         update_db_progress(db, document_id, 30, 'Extracting content from PDF')
-        pages_data = extract_content_from_pdf(file_path, table_model, task_instance=self, document_id=document_id, db=db, device=device)
+        pages_data = extract_content_from_pdf(file_path, table_model, task_instance=self if is_celery else None, document_id=document_id, db=db, device=device)
         
         # Group into blocks
-        self.update_state(state='PROGRESS', meta={'progress': 60, 'status': 'Grouping content into chunks'})
+        if is_celery:
+            self.update_state(state='PROGRESS', meta={'progress': 60, 'status': 'Grouping content into chunks'})
         update_db_progress(db, document_id, 65, 'Grouping content into chunks')
         blocks = group_content_to_blocks(pages_data)
         
         # Add to Weaviate
-        self.update_state(state='PROGRESS', meta={'progress': 80, 'status': 'Indexing in vector database'})
+        if is_celery:
+            self.update_state(state='PROGRESS', meta={'progress': 80, 'status': 'Indexing in vector database'})
         update_db_progress(db, document_id, 80, 'Indexing in vector database')
         weaviate_service = get_weaviate_service()
         weaviate_service.delete_document_chunks(document_id)
@@ -811,12 +819,13 @@ def process_pdf_task(self, document_id: int, file_path: str, table_model: str = 
         db.commit()
         
         # Update task
-        self.update_state(state='SUCCESS', meta={
-            'progress': 100, 
-            'status': 'Completed',
-            'chunk_count': len(blocks)
-        })
-        update_db_progress(db, document_id, 100, 'Completed')
+        if is_celery:
+            self.update_state(state='SUCCESS', meta={
+                'progress': 100, 
+                'status': 'Completed',
+                'chunk_count': len(blocks)
+            })
+        update_db_progress(db, document_id, 100, 'Completed', status="completed")
         
         return {
             'document_id': document_id,
@@ -833,9 +842,15 @@ def process_pdf_task(self, document_id: int, file_path: str, table_model: str = 
             document.status = "failed"
             document.error_message = str(exc)
             db.commit()
+            
+        # Update task status
+        update_db_progress(db, document_id, 100, f"Failed: {str(exc)}", status="failed")
         
         # Retry with countdown
-        self.retry(exc=exc, countdown=60)
+        if is_celery:
+            self.retry(exc=exc, countdown=60)
+        else:
+            raise exc
         
     finally:
         db.close()

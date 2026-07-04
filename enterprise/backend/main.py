@@ -47,7 +47,7 @@ app = FastAPI(
 # CORS
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # Configure for production
+    allow_origin_regex=r"https?://(localhost|127\.0\.0\.1)(:[0-9]+)?",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -153,18 +153,42 @@ async def upload_document(
     db.commit()
     db.refresh(document)
     
+    import fitz
+    import time
+    page_count = 1
+    try:
+        doc = fitz.open(file_path)
+        page_count = len(doc)
+        doc.close()
+    except Exception as e:
+        logger.error(f"Failed to read page count for upload: {e}")
+
     import torch
     if device == "cpu" and torch.cuda.is_available():
         device = "cuda"
     
-    # Queue processing task
-    task = process_pdf_task.delay(document.id, file_path, table_model, device)
-    
-    # Create task record
-    processing_task = ProcessingTask(
-        document_id=document.id,
-        celery_task_id=task.id
-    )
+    # Auto-switch between Local BackgroundTask (<= 2 pages) and Celery Worker (> 2 pages)
+    if page_count <= 2:
+        logger.info(f"Document has {page_count} page(s). Processing synchronously on the Backend (Computer Service).")
+        background_tasks.add_task(process_pdf_task, document.id, file_path, table_model, device)
+        
+        processing_task = ProcessingTask(
+            document_id=document.id,
+            celery_task_id=f"local_{document.id}_{int(time.time())}",
+            status="processing",
+            progress=10
+        )
+    else:
+        logger.info(f"Document has {page_count} page(s). Delegating to Celery Worker (Worker Service).")
+        task = process_pdf_task.delay(document.id, file_path, table_model, device)
+        
+        processing_task = ProcessingTask(
+            document_id=document.id,
+            celery_task_id=task.id,
+            status="pending",
+            progress=10
+        )
+
     db.add(processing_task)
     db.commit()
     
@@ -332,10 +356,20 @@ async def get_document_status(
     celery_status = None
     progress = 0
     if task and task.celery_task_id:
-        celery_result = AsyncResult(task.celery_task_id, app=celery_app)
-        celery_status = celery_result.status
-        if celery_result.info and isinstance(celery_result.info, dict):
-            progress = celery_result.info.get('progress', 0)
+        if task.celery_task_id.startswith("local_"):
+            progress = task.progress or 0
+            status_map = {
+                "pending": "PENDING",
+                "processing": "PROGRESS",
+                "completed": "SUCCESS",
+                "failed": "FAILURE"
+            }
+            celery_status = status_map.get(task.status, task.status.upper() if task.status else "PENDING")
+        else:
+            celery_result = AsyncResult(task.celery_task_id, app=celery_app)
+            celery_status = celery_result.status
+            if celery_result.info and isinstance(celery_result.info, dict):
+                progress = celery_result.info.get('progress', 0)
     
     return {
         "document_id": document_id,

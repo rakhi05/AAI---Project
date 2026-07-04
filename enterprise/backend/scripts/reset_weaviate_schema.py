@@ -1,4 +1,10 @@
+import sys
+import os
 import weaviate
+
+# Add parent directory to path so we can import modules
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 from database import SessionLocal, Document, ProcessingTask
 from tasks.pdf_processor import process_pdf_task
 from config import get_settings

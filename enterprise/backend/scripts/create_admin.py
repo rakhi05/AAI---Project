@@ -2,7 +2,7 @@ import sys
 import os
 
 # Add parent directory to path so we can import modules
-sys.path.append(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from database import SessionLocal, User
 from auth import get_password_hash

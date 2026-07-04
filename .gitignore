@@ -11,3 +11,5 @@ enterprise/.env
 enterprise/data/
 *.DS_Store
 enterprise.zip
+.idea/
+.claude/
